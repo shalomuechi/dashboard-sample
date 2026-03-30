@@ -5,6 +5,7 @@ import { ConclusionCard } from '@/components/dashboard/ConclusionCard';
 import { KpiCards } from '@/components/dashboard/KpiCards';
 import { RevenueExpenseDonut } from '@/components/dashboard/RevenueExpenseDonut';
 import { WaterfallChart } from '@/components/dashboard/WaterfallChart';
+import { FundFlowDiagram } from '@/components/dashboard/FundFlowDiagram';
 import { BigTransactions } from '@/components/dashboard/BigTransactions';
 import { EventFeed } from '@/components/dashboard/EventFeed';
 import type { Event } from '@/components/dashboard/EventFeed';
@@ -54,6 +55,7 @@ export default function DashboardPage() {
   const briefing = useMemo(() => generateBriefing(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
   const healthScore = useMemo(() => calculateHealthScore(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
 
+  const [highlightedMonth, setHighlightedMonth] = useState<string | null>(null);
   const [selectedMonth, setSelectedMonth] = useState<string | null>(null);
   const selectedSummary = selectedMonth ? monthlySummary.find(m => m.month === selectedMonth) : null;
 
@@ -101,13 +103,15 @@ export default function DashboardPage() {
 
       <WaterfallChart current={currentMonth} />
 
+      <FundFlowDiagram current={currentMonth} />
+
       <EventFeed events={events} />
 
       {/* Layer 2: 年次トレンド */}
       <div className={styles.trendSection}>
-        <RevenueTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} />
-        <ExpenseTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} />
-        <ProfitTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} />
+        <RevenueTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
+        <ExpenseTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
+        <ProfitTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
 
         <BalanceChart
           monthlySummary={monthlySummary}
@@ -115,6 +119,8 @@ export default function DashboardPage() {
           forecastStatuses={simResult.statuses}
           params={params}
           onMonthClick={setSelectedMonth}
+          highlightedMonth={highlightedMonth}
+          onMonthHover={setHighlightedMonth}
         />
 
         <div className={styles.annualControls}>
