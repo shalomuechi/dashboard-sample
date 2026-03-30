@@ -10,7 +10,7 @@
 
 .timeline {
   display: flex;
-  gap: 2px;
+  gap: 4px;
   overflow-x: auto;
   padding-bottom: 0.5rem;
 }
@@ -19,31 +19,34 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-width: 72px;
+  min-width: 80px;
   flex: 1;
   cursor: pointer;
-  padding: 0 0.25rem;
 }
 
-.month:hover { opacity: 0.8; }
+.month:hover { opacity: 0.85; }
 
-.forecast { opacity: 0.6; }
-.forecast .bar { border-style: dashed; }
+.forecast { opacity: 0.5; }
+.forecast .bar { border: 2px dashed; }
+.forecast .bar.safe { border-color: var(--success); background: transparent; }
+.forecast .bar.caution { border-color: var(--warning); background: transparent; }
+.forecast .bar.danger { border-color: var(--danger); background: transparent; }
 
 .current .monthLabel { font-weight: 700; color: var(--primary); }
 
+/* バーエリア: 固定高さ、下揃え */
 .barWrapper {
   width: 100%;
-  height: 80px;
+  height: 100px;
   display: flex;
   align-items: flex-end;
   justify-content: center;
   position: relative;
-  margin-bottom: 0.25rem;
 }
 
 .bar {
-  width: 70%;
+  width: 60%;
+  min-height: 8px;
   border-radius: 2px 2px 0 0;
   transition: height 0.3s ease;
 }
@@ -54,29 +57,43 @@
 
 .dangerLine {
   position: absolute;
-  left: 0;
-  right: 0;
-  height: 1px;
+  left: 5%;
+  right: 5%;
+  height: 0;
   border-top: 1.5px dashed var(--danger);
 }
 
-.monthLabel { font-size: 0.6875rem; color: var(--secondary); margin-bottom: 0.125rem; }
+/* ラベルエリア: 固定高さで揃える */
+.labels {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 5.5rem;
+  padding-top: 0.375rem;
+}
 
-.balanceLabel { font-size: 0.625rem; font-weight: 600; color: var(--foreground); margin-bottom: 0.25rem; }
+.monthLabel { font-size: 0.6875rem; color: var(--secondary); }
 
-.events { display: flex; flex-direction: column; gap: 0.125rem; align-items: center; }
+.balanceLabel { font-size: 0.625rem; font-weight: 600; color: var(--foreground); margin-top: 0.125rem; }
+
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  align-items: center;
+  margin-top: 0.25rem;
+}
 
 .event {
   font-size: 0.5625rem;
   font-weight: 600;
-  padding: 0.0625rem 0.25rem;
-  border-radius: 2px;
+  padding: 0.125rem 0.375rem;
   white-space: nowrap;
 }
 
-.event.safe { background: var(--success-light); color: var(--success); }
-.event.caution { background: var(--warning-light); color: var(--warning); }
-.event.danger { background: var(--danger-light); color: var(--danger); }
+.event.safe { color: var(--success); }
+.event.caution { color: var(--warning); }
+.event.danger { color: var(--danger); }
 
 .action {
   display: flex;
@@ -85,7 +102,6 @@
   margin-top: 0.25rem;
   padding: 0.25rem 0.375rem;
   background: var(--primary-light);
-  border-radius: 2px;
   font-size: 0.5625rem;
   font-weight: 500;
   color: var(--primary);

@@ -137,21 +137,23 @@ export function RiskTimeline({ monthlySummary, simResult, params, onMonthClick }
                   <div className={styles.dangerLine} style={{ bottom: `${(params.dangerThreshold / maxBalance) * 100}%` }} />
                 )}
               </div>
-              <div className={styles.monthLabel}>{m.label}</div>
-              <div className={styles.balanceLabel}>{formatAmount(m.balance)}</div>
-              {m.events.length > 0 && (
-                <div className={styles.events}>
-                  {m.events.map((e, i) => (
-                    <span key={i} className={`${styles.event} ${styles[m.status]}`}>{e}</span>
-                  ))}
-                </div>
-              )}
-              {m.action && (
-                <div className={styles.action}>
-                  <Lightbulb className={styles.actionIcon} />
-                  <span>{m.action}</span>
-                </div>
-              )}
+              <div className={styles.labels}>
+                <div className={styles.monthLabel}>{m.label}</div>
+                <div className={styles.balanceLabel}>{formatAmount(m.balance)}</div>
+                {m.events.length > 0 && (
+                  <div className={styles.events}>
+                    {m.events.map((e, i) => (
+                      <span key={i} className={`${styles.event} ${styles[m.status]}`}>{e}</span>
+                    ))}
+                  </div>
+                )}
+                {m.action && (
+                  <div className={styles.action}>
+                    <Lightbulb className={styles.actionIcon} />
+                    <span>{m.action}</span>
+                  </div>
+                )}
+              </div>
             </div>
           );
         })}
