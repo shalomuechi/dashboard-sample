@@ -53,9 +53,9 @@ export function CashflowPipeline({ current, monthlySummary }: CashflowPipelinePr
   const profitPct = ((profit / revenue) * 100).toFixed(1);
 
   // SVG dimensions (left 3/4 area)
-  const width = 680;
+  const width = 720;
   const height = 340;
-  const padding = { top: 40, bottom: 40, left: 20, right: 10 };
+  const padding = { top: 50, bottom: 40, left: 60, right: 10 };
   const pipeTop = padding.top;
   const pipeBottom = height - padding.bottom;
   const pipeHeight = pipeBottom - pipeTop;
