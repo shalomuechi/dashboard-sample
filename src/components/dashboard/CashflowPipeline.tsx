@@ -77,9 +77,6 @@ export function CashflowPipeline({ current, monthlySummary }: CashflowPipelinePr
   const profitHeight = pipeBottom - profitTop;
   const profitX = padding.left + segmentWidth * (segmentCount + 0.5);
 
-  // 選択/ホバーのハイライト判定
-  const active = selectedSegment || hoveredSegment;
-
   function handleClick(label: string) {
     setSelectedSegment(prev => prev === label ? null : label);
   }
@@ -140,7 +137,6 @@ export function CashflowPipeline({ current, monthlySummary }: CashflowPipelinePr
             <g onClick={() => handleClick('売上')} style={{ cursor: 'pointer' }}>
               <rect x={padding.left} y={pipeTop} width={segmentWidth * 0.4} height={pipeHeight}
                 fill="#10b981" rx={4}
-                opacity={!active || selectedSegment === '売上' ? 1 : 0.3}
                 stroke={selectedSegment === '売上' ? '#059669' : 'none'} strokeWidth={2}
               />
               <text x={padding.left + segmentWidth * 0.2} y={pipeTop - 8} textAnchor="middle" className={styles.svgLabelTop}>売上</text>
@@ -168,23 +164,21 @@ export function CashflowPipeline({ current, monthlySummary }: CashflowPipelinePr
                   <rect x={branch.x + 4} y={branch.branchTop}
                     width={segmentWidth * 0.6} height={Math.max(branch.branchHeight, 2)}
                     fill={branch.color} rx={2}
-                    opacity={isHighlighted ? 1 : (!active ? 0.8 : 0.2)}
+                    opacity={0.8}
                     stroke={isSelected ? branch.color : 'none'} strokeWidth={2} strokeOpacity={0.5}
                   />
                   <text x={branch.x + 4 + segmentWidth * 0.3}
                     y={branch.branchTop + Math.max(branch.branchHeight, 2) / 2}
                     textAnchor="middle" dominantBaseline="middle"
                     className={styles.svgBranchLabel}
-                    opacity={isHighlighted ? 1 : (!active ? 0.9 : 0.3)}
                   >{branch.label}</text>
                   <text x={branch.x + 4 + segmentWidth * 0.3}
                     y={branch.branchTop + Math.max(branch.branchHeight, 2) + 14}
                     textAnchor="middle" className={styles.svgBranchAmount}
-                    opacity={isHighlighted ? 1 : (!active ? 0.7 : 0.2)}
                   >{formatAmount(branch.amount)} ({branch.pct}%)</text>
                   {pipeRemainingHeight > 0 && (
                     <rect x={branch.x} y={pipeRemainingTop} width={nextX - branch.x} height={pipeRemainingHeight}
-                      fill="#10b981" opacity={!active ? 0.15 : 0.05} rx={0}
+                      fill="#10b981" opacity={0.15} rx={0}
                     />
                   )}
                   <line x1={branch.x} y1={branch.branchTop} x2={branch.x + 4} y2={branch.branchTop}
@@ -198,7 +192,6 @@ export function CashflowPipeline({ current, monthlySummary }: CashflowPipelinePr
             <g onClick={() => handleClick('営業利益')} style={{ cursor: 'pointer' }}>
               <rect x={profitX} y={profitTop} width={segmentWidth * 0.4} height={Math.max(profitHeight, 4)}
                 fill={profit >= 0 ? '#6366f1' : '#ef4444'} rx={4}
-                opacity={!active || selectedSegment === '営業利益' ? 1 : 0.3}
                 stroke={selectedSegment === '営業利益' ? '#4f46e5' : 'none'} strokeWidth={2}
               />
               <text x={profitX + segmentWidth * 0.2} y={profitTop - 8} textAnchor="middle" className={styles.svgLabelTop}>営業利益</text>
