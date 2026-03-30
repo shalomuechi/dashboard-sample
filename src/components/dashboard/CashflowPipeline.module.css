@@ -1,0 +1,55 @@
+.container {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.title { font-size: 0.875rem; font-weight: 600; color: var(--foreground); margin-bottom: 0.5rem; }
+
+.svg { width: 100%; height: auto; }
+
+.svgLabelTop {
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--secondary);
+}
+
+.svgAmount {
+  font-size: 13px;
+  font-weight: 700;
+  fill: var(--foreground);
+}
+
+.svgBranchLabel {
+  font-size: 10px;
+  font-weight: 600;
+  fill: white;
+  pointer-events: none;
+}
+
+.svgBranchAmount {
+  font-size: 9px;
+  font-weight: 500;
+  fill: var(--secondary);
+  pointer-events: none;
+}
+
+.detail {
+  position: absolute;
+  bottom: 0.75rem;
+  right: 0.75rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--background);
+  border-radius: var(--radius);
+  border: 1px solid var(--card-border);
+}
+
+.detailLabel { font-size: 0.8125rem; font-weight: 600; color: var(--foreground); }
+.detailAmount { font-size: 0.9375rem; font-weight: 700; color: var(--foreground); }
+.detailPct { font-size: 0.75rem; color: var(--secondary); }

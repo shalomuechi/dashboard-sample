@@ -4,7 +4,7 @@ import { useState, useRef, useMemo } from 'react';
 import { ConclusionCard } from '@/components/dashboard/ConclusionCard';
 import { KpiCards } from '@/components/dashboard/KpiCards';
 import { RevenueExpenseDonut } from '@/components/dashboard/RevenueExpenseDonut';
-import { WaterfallChart } from '@/components/dashboard/WaterfallChart';
+import { CashflowPipeline } from '@/components/dashboard/CashflowPipeline';
 import { FundFlowDiagram } from '@/components/dashboard/FundFlowDiagram';
 import { BigTransactions } from '@/components/dashboard/BigTransactions';
 import { EventFeed } from '@/components/dashboard/EventFeed';
@@ -101,7 +101,7 @@ export default function DashboardPage() {
 
       <RevenueExpenseDonut current={currentMonth} />
 
-      <WaterfallChart current={currentMonth} />
+      <CashflowPipeline current={currentMonth} />
 
       <FundFlowDiagram current={currentMonth} />
 
