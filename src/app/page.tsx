@@ -15,8 +15,13 @@ import { BalanceChart } from '@/components/dashboard/BalanceChart';
 import { RunwayDisplay } from '@/components/dashboard/RunwayDisplay';
 import { SimulationPanel } from '@/components/dashboard/SimulationPanel';
 import { MonthDetailModal } from '@/components/dashboard/MonthDetailModal';
+import { AiBriefing } from '@/components/dashboard/AiBriefing';
+import { HealthRadar } from '@/components/dashboard/HealthRadar';
+import { RiskTimeline } from '@/components/dashboard/RiskTimeline';
+import { ServiceHeatmap } from '@/components/dashboard/ServiceHeatmap';
 import { getMonthlySummary, getParameters, getBigTransactions, getAccountBalances } from '@/lib/api';
 import { runSimulation } from '@/lib/simulation';
+import { generateBriefing, generateTimeline, calculateHealthScore } from '@/lib/insights';
 import type { SimulationInput } from '@/lib/types';
 import styles from './page.module.css';
 
@@ -42,6 +47,10 @@ export default function DashboardPage() {
     [monthlySummary, params, simInput]
   );
 
+  const briefing = useMemo(() => generateBriefing(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
+  const timeline = useMemo(() => generateTimeline(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
+  const healthScore = useMemo(() => calculateHealthScore(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
+
   const [selectedMonth, setSelectedMonth] = useState<string | null>(null);
   const selectedSummary = selectedMonth ? monthlySummary.find(m => m.month === selectedMonth) : null;
 
@@ -54,6 +63,16 @@ export default function DashboardPage() {
 
   return (
     <div className={styles.container}>
+      {/* v3: 語りかけるUI */}
+      <AiBriefing briefing={briefing} />
+
+      <div className={styles.insightRow}>
+        <HealthRadar current={healthScore.current} previous={healthScore.previous} />
+        <RiskTimeline events={timeline} currentMonth={params.currentMonth} />
+      </div>
+
+      <ServiceHeatmap monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} />
+
       {/* Layer 1: エグゼクティブサマリ */}
       <ConclusionCard
         status={currentMonth.status}

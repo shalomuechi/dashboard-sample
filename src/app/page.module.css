@@ -25,3 +25,13 @@
 .bigTxnRef {
   scroll-margin-top: 100px;
 }
+
+.insightRow {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .insightRow { grid-template-columns: 1fr; }
+}
