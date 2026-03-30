@@ -1,0 +1,39 @@
+.container {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.title { font-size: 0.875rem; font-weight: 600; color: var(--foreground); }
+
+.score { display: flex; align-items: baseline; gap: 0.125rem; }
+.scoreValue { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+.scoreLabel { font-size: 0.75rem; color: var(--secondary); }
+
+.axes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--card-border);
+}
+
+.axisItem { display: flex; align-items: center; gap: 0.375rem; }
+.axisName { font-size: 0.75rem; color: var(--secondary); }
+.axisValue { font-size: 0.875rem; font-weight: 700; }
+.good { color: var(--success); }
+.mid { color: var(--warning); }
+.bad { color: var(--danger); }
+.axisDiff { font-size: 0.6875rem; font-weight: 600; }
+.up { color: var(--success); }
+.down { color: var(--danger); }
