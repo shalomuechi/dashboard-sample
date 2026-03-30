@@ -3,26 +3,8 @@
   border-radius: var(--radius);
   padding: 1.5rem 2rem;
   box-shadow: var(--shadow-md);
-  border-left: 6px solid transparent;
-  position: relative;
-  overflow: hidden;
+  border: 1px solid var(--card-border);
 }
-
-.card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 4px;
-}
-
-.safe { border-left-color: var(--success); }
-.safe::before { background: var(--success); }
-.caution { border-left-color: var(--warning); }
-.caution::before { background: var(--warning); }
-.danger { border-left-color: var(--danger); }
-.danger::before { background: var(--danger); }
 
 .statusRow {
   display: flex;
@@ -67,7 +49,7 @@
   font-size: 0.875rem;
   font-weight: 600;
   border: none;
-  border-radius: 9999px;
+  border-radius: var(--radius);
   cursor: pointer;
   transition: opacity 0.2s;
 }

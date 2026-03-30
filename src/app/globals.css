@@ -40,8 +40,7 @@
   --danger-light: #fee2e2;
 
   /* Design Tokens */
-  --radius: 1.5rem;
-  /* More rounded corners */
+  --radius: 0.5rem;
 
   /* Soft Diffuse Shadows */
   --shadow-sm: 0 2px 4px 0 rgb(0 0 0 / 0.02);
