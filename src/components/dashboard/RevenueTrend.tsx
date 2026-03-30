@@ -74,7 +74,7 @@ export default function RevenueTrend({ monthlySummary, params, onMonthClick, hig
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
             <YAxis yAxisId="left" tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
             <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 10, fill: 'var(--secondary)' }} tickFormatter={(v: number) => `${v}%`} width={40} />
-            <Tooltip content={<CustomTooltip />} />
+            <Tooltip content={<CustomTooltip />} wrapperStyle={{ zIndex: 10 }} />
             <Legend />
             <Bar yAxisId="left" dataKey="介護事業" stackId="revenue" fill="#6366f1">
               {data.map((entry, i) => (

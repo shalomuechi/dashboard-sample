@@ -88,7 +88,7 @@ export default function ExpenseTrend({ monthlySummary, onMonthClick, highlighted
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
             <YAxis yAxisId="left" tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
             <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 10, fill: 'var(--secondary)' }} tickFormatter={(v: number) => `${v}%`} width={40} domain={[40, 70]} />
-            <Tooltip content={<CustomTooltip />} />
+            <Tooltip content={<CustomTooltip />} wrapperStyle={{ zIndex: 10 }} />
             <Legend />
             {EXPENSE_ITEMS.map((item) => (
               <Bar key={item.key} yAxisId="left" dataKey={item.key} stackId="expenses" fill={item.color}>

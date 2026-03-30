@@ -153,7 +153,7 @@ export function BalanceChart({ monthlySummary, forecastBalances, forecastStatuse
               tick={{ fill: 'var(--secondary)', fontSize: 12 }}
               width={70}
             />
-            <Tooltip content={<CustomTooltip />} />
+            <Tooltip content={<CustomTooltip />} wrapperStyle={{ zIndex: 10 }} />
             <ReferenceLine
               y={dangerLine}
               stroke="#ef4444"

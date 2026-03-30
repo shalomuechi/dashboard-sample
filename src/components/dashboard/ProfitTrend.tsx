@@ -67,7 +67,7 @@ export default function ProfitTrend({ monthlySummary, onMonthClick, highlightedM
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
             <YAxis tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
-            <Tooltip content={<CustomTooltip />} />
+            <Tooltip content={<CustomTooltip />} wrapperStyle={{ zIndex: 10 }} />
             <ReferenceLine y={0} stroke="var(--secondary)" strokeDasharray="3 3" />
             <Bar dataKey="profit" name="営業利益">
               {data.map((entry, index) => (
