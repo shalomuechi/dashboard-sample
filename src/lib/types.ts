@@ -33,6 +33,40 @@ export interface ServiceBreakdown {
   outflowSubtotal: number;
 }
 
+// サービス別売上
+export interface ServiceRevenue {
+  service: string;
+  amount: number;
+  sites: { siteId: string; amount: number }[];
+}
+
+// サービス別経費
+export interface ServiceExpense {
+  service: string;
+  amount: number;
+}
+
+// 売上
+export interface Revenue {
+  total: number;
+  careServices: number;
+  nonInsurance: number;
+  byService: ServiceRevenue[];
+}
+
+// 経費
+export interface Expenses {
+  total: number;
+  personnel: number;
+  outsourcing: number;
+  rent: number;
+  utilities: number;
+  capex: number;
+  loanRepayment: number;
+  other: number;
+  byService: ServiceExpense[];
+}
+
 // 月次サマリ
 export type Status = 'safe' | 'caution' | 'danger';
 
@@ -45,6 +79,10 @@ export interface MonthlySummary {
   status: Status;
   mainCause: string;
   breakdownByService: ServiceBreakdown[];
+  revenue: Revenue;
+  expenses: Expenses;
+  operatingProfit: number;
+  operatingMargin: number;
 }
 
 // 予測

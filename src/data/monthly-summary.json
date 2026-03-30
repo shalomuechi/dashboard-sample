@@ -1,2810 +1,5438 @@
 [
   {
     "month": "2025-09",
-    "inflowTotal": 250000000,
-    "outflowTotal": 230000000,
-    "net": 20000000,
-    "monthEndBalance": 320000000,
+    "inflowTotal": 320000000,
+    "outflowTotal": 299066996,
+    "net": 20933004,
+    "monthEndBalance": 270933004,
     "status": "safe",
-    "mainCause": "介護報酬が順調",
+    "mainCause": "期首、介護報酬が順調に推移",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 10309393,
-            "outflow": 8273852
+            "inflow": 12344054,
+            "outflow": 13182148
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 9465547,
-            "outflow": 8505268
+            "inflow": 15642580,
+            "outflow": 14108012
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8732107,
-            "outflow": 8417329
+            "inflow": 11781391,
+            "outflow": 14001396
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 9037221,
-            "outflow": 8145408
+            "inflow": 13640876,
+            "outflow": 12801093
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8680060,
-            "outflow": 8454472
+            "inflow": 16464136,
+            "outflow": 14330240
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8852063,
-            "outflow": 8638962
+            "inflow": 11749278,
+            "outflow": 12779892
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 9113215,
-            "outflow": 7966132
+            "inflow": 13445905,
+            "outflow": 13371978
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8677090,
-            "outflow": 8635936
+            "inflow": 17887291,
+            "outflow": 15043848
           }
         ],
-        "inflowSubtotal": 72866696,
-        "outflowSubtotal": 67037359
+        "inflowSubtotal": 112955511,
+        "outflowSubtotal": 109618607
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 6315754,
-            "outflow": 4732779
+            "inflow": 8024127,
+            "outflow": 7420343
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 5822698,
-            "outflow": 5611044
+            "inflow": 6502847,
+            "outflow": 7411502
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 5713365,
-            "outflow": 5568910
+            "inflow": 8231922,
+            "outflow": 7598608
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 6187769,
-            "outflow": 5463570
+            "inflow": 9264068,
+            "outflow": 7830522
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 5820535,
-            "outflow": 5701405
+            "inflow": 5499874,
+            "outflow": 7732543
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 5676244,
-            "outflow": 5377724
+            "inflow": 9247139,
+            "outflow": 6930927
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 5678594,
-            "outflow": 5472178
+            "inflow": 8742329,
+            "outflow": 6642279
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 6122846,
-            "outflow": 5623171
+            "inflow": 7064523,
+            "outflow": 7057562
           }
         ],
-        "inflowSubtotal": 47337805,
-        "outflowSubtotal": 43550781
+        "inflowSubtotal": 62576829,
+        "outflowSubtotal": 58624286
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 4855582,
-            "outflow": 4950112
+            "inflow": 5299999,
+            "outflow": 5296786
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4989972,
-            "outflow": 4244345
+            "inflow": 8513856,
+            "outflow": 5545590
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4853033,
-            "outflow": 4312132
+            "inflow": 6026024,
+            "outflow": 6407187
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4914299,
-            "outflow": 4253742
+            "inflow": 5048524,
+            "outflow": 6328856
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4597061,
-            "outflow": 4332150
+            "inflow": 5064440,
+            "outflow": 5667656
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4684744,
-            "outflow": 4490635
+            "inflow": 8074034,
+            "outflow": 6068787
           }
         ],
-        "inflowSubtotal": 28894691,
-        "outflowSubtotal": 26583116
+        "inflowSubtotal": 38026877,
+        "outflowSubtotal": 35314862
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4089786,
-            "outflow": 3762122
+            "inflow": 4058957,
+            "outflow": 3928860
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4009174,
-            "outflow": 3614059
+            "inflow": 4525295,
+            "outflow": 4209371
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 3943910,
-            "outflow": 3822576
+            "inflow": 4347849,
+            "outflow": 3855104
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 3967254,
-            "outflow": 3611168
+            "inflow": 3904205,
+            "outflow": 3704307
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4239270,
-            "outflow": 3691906
+            "inflow": 4905852,
+            "outflow": 3690117
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4122036,
-            "outflow": 3919885
+            "inflow": 3542663,
+            "outflow": 3934802
           }
         ],
-        "inflowSubtotal": 24371430,
-        "outflowSubtotal": 22421716
+        "inflowSubtotal": 25284821,
+        "outflowSubtotal": 23322561
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4160928,
-            "outflow": 4021687
+            "inflow": 2500769,
+            "outflow": 2228907
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4446744,
-            "outflow": 3992767
+            "inflow": 2904342,
+            "outflow": 2574918
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4503191,
-            "outflow": 3973359
+            "inflow": 2597498,
+            "outflow": 2733547
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 4573157,
-            "outflow": 3950271
+            "inflow": 2951343,
+            "outflow": 2481137
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4543598,
-            "outflow": 4248006
+            "inflow": 2537598,
+            "outflow": 2389942
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4301760,
-            "outflow": 4220938
+            "inflow": 2722707,
+            "outflow": 2784044
           }
         ],
-        "inflowSubtotal": 26529378,
-        "outflowSubtotal": 24407028
+        "inflowSubtotal": 16214257,
+        "outflowSubtotal": 15192495
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 30000000,
-        "outflowSubtotal": 27600000
+        "inflowSubtotal": 38799278,
+        "outflowSubtotal": 33175325
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 20000000,
-        "outflowSubtotal": 18400000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 26142427,
+        "outflowSubtotal": 23818860
       }
-    ]
+    ],
+    "revenue": {
+      "total": 320000000,
+      "careServices": 255058295,
+      "nonInsurance": 64941705,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 112955511,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 12344054
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 15642580
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 11781391
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 13640876
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 16464136
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 11749278
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 13445905
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 17887291
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 62576829,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 8024127
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 6502847
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 8231922
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 9264068
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 5499874
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 9247139
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 8742329
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 7064523
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 38026877,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 5299999
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 8513856
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 6026024
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 5048524
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 5064440
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 8074034
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 25284821,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 4058957
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 4525295
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4347849
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 3904205
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 4905852
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 3542663
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16214257,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2500769
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 2904342
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2597498
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2951343
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2537598
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2722707
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 38799278,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 26142427,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 299066996,
+      "personnel": 173992460,
+      "outsourcing": 39209307,
+      "rent": 25178492,
+      "utilities": 10063103,
+      "capex": 0,
+      "loanRepayment": 16550235,
+      "other": 34073399,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 109618607
+        },
+        {
+          "service": "デイサービス",
+          "amount": 58624286
+        },
+        {
+          "service": "訪問介護",
+          "amount": 35314862
+        },
+        {
+          "service": "訪問看護",
+          "amount": 23322561
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 15192495
+        },
+        {
+          "service": "不動産",
+          "amount": 33175325
+        },
+        {
+          "service": "福祉用具",
+          "amount": 23818860
+        }
+      ]
+    },
+    "operatingProfit": 20933004,
+    "operatingMargin": 6.5
   },
   {
     "month": "2025-10",
-    "inflowTotal": 240000000,
-    "outflowTotal": 235000000,
-    "net": 5000000,
-    "monthEndBalance": 325000000,
+    "inflowTotal": 340000000,
+    "outflowTotal": 321834371,
+    "net": 18165629,
+    "monthEndBalance": 289098633,
     "status": "safe",
-    "mainCause": "補助金入金あり",
+    "mainCause": "補助金入金あり、売上好調",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8065375,
-            "outflow": 8481119
+            "inflow": 10629870,
+            "outflow": 14392691
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 7822908,
-            "outflow": 8084104
+            "inflow": 13378437,
+            "outflow": 14806890
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8389355,
-            "outflow": 7945045
+            "inflow": 18688230,
+            "outflow": 13971963
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 7912689,
-            "outflow": 7823597
+            "inflow": 14652913,
+            "outflow": 15752895
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8387560,
-            "outflow": 7734711
+            "inflow": 18471838,
+            "outflow": 14435484
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8302895,
-            "outflow": 7963637
+            "inflow": 17518769,
+            "outflow": 13815800
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8199491,
-            "outflow": 7925770
+            "inflow": 10180145,
+            "outflow": 14776080
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8487595,
-            "outflow": 8243889
+            "inflow": 16308556,
+            "outflow": 15335054
           }
         ],
-        "inflowSubtotal": 65567868,
-        "outflowSubtotal": 64201872
+        "inflowSubtotal": 119828758,
+        "outflowSubtotal": 117286857
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 5508498,
-            "outflow": 6720410
+            "inflow": 9238132,
+            "outflow": 8389738
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6012038,
-            "outflow": 5688750
+            "inflow": 8514725,
+            "outflow": 7701254
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6344606,
-            "outflow": 5801423
+            "inflow": 7164548,
+            "outflow": 8795103
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 6146707,
-            "outflow": 6004056
+            "inflow": 9034471,
+            "outflow": 8242489
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 6171592,
-            "outflow": 5839141
+            "inflow": 6388498,
+            "outflow": 7903534
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 6187774,
-            "outflow": 5939715
+            "inflow": 8003907,
+            "outflow": 8030736
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6322739,
-            "outflow": 5781909
+            "inflow": 8098661,
+            "outflow": 7396015
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 5895241,
-            "outflow": 5801516
+            "inflow": 10598107,
+            "outflow": 7561978
           }
         ],
-        "inflowSubtotal": 48589195,
-        "outflowSubtotal": 47576920
+        "inflowSubtotal": 67041049,
+        "outflowSubtotal": 64020847
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 4128484,
-            "outflow": 4745908
+            "inflow": 7732392,
+            "outflow": 7159570
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4465010,
-            "outflow": 4344301
+            "inflow": 5413780,
+            "outflow": 6325479
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4500767,
-            "outflow": 4341832
+            "inflow": 6311740,
+            "outflow": 5880194
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4415488,
-            "outflow": 4171676
+            "inflow": 5092990,
+            "outflow": 5867890
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4362135,
-            "outflow": 4193553
+            "inflow": 7871612,
+            "outflow": 5682384
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4621348,
-            "outflow": 4144019
+            "inflow": 7712198,
+            "outflow": 6378678
           }
         ],
-        "inflowSubtotal": 26493232,
-        "outflowSubtotal": 25941289
+        "inflowSubtotal": 40134712,
+        "outflowSubtotal": 37294195
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4545140,
-            "outflow": 4848914
+            "inflow": 3932232,
+            "outflow": 3923240
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4752801,
-            "outflow": 4428169
+            "inflow": 4846118,
+            "outflow": 4457913
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4400477,
-            "outflow": 4313808
+            "inflow": 4765656,
+            "outflow": 4420154
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4690427,
-            "outflow": 4367375
+            "inflow": 3541440,
+            "outflow": 3769639
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4543726,
-            "outflow": 4472584
+            "inflow": 5177746,
+            "outflow": 3907488
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4677047,
-            "outflow": 4603567
+            "inflow": 4578879,
+            "outflow": 4262916
           }
         ],
-        "inflowSubtotal": 27609618,
-        "outflowSubtotal": 27034417
+        "inflowSubtotal": 26842071,
+        "outflowSubtotal": 24741350
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 3849307,
-            "outflow": 3742751
+            "inflow": 3495674,
+            "outflow": 2527123
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 3932841,
-            "outflow": 4048528
+            "inflow": 3049530,
+            "outflow": 2542751
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4141300,
-            "outflow": 3914579
+            "inflow": 2097517,
+            "outflow": 2983642
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 3799525,
-            "outflow": 3931138
+            "inflow": 2678995,
+            "outflow": 2783578
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 3919972,
-            "outflow": 3770266
+            "inflow": 2131489,
+            "outflow": 2729580
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4097142,
-            "outflow": 3838240
+            "inflow": 3766071,
+            "outflow": 2900813
           }
         ],
-        "inflowSubtotal": 23740087,
-        "outflowSubtotal": 23245502
+        "inflowSubtotal": 17219276,
+        "outflowSubtotal": 16467487
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 28800000,
-        "outflowSubtotal": 28200000
+        "inflowSubtotal": 41664292,
+        "outflowSubtotal": 37387347
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 19200000,
-        "outflowSubtotal": 18800000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 27269842,
+        "outflowSubtotal": 24636288
       }
-    ]
+    ],
+    "revenue": {
+      "total": 340000000,
+      "careServices": 271065866,
+      "nonInsurance": 68934134,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 119828758,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 10629870
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 13378437
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 18688230
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 14652913
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 18471838
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 17518769
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 10180145
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 16308556
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 67041049,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 9238132
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 8514725
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 7164548
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 9034471
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 6388498
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 8003907
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 8098661
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 10598107
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 40134712,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 7732392
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 5413780
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 6311740
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 5092990
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 7871612
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 7712198
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 26842071,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 3932232
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 4846118
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4765656
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 3541440
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 5177746
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4578879
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 17219276,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 3495674
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 3049530
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2097517
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2678995
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2131489
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 3766071
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 41664292,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 27269842,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 321834371,
+      "personnel": 184829326,
+      "outsourcing": 45963762,
+      "rent": 30676187,
+      "utilities": 9877781,
+      "capex": 0,
+      "loanRepayment": 16918134,
+      "other": 33569181,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 117286857
+        },
+        {
+          "service": "デイサービス",
+          "amount": 64020847
+        },
+        {
+          "service": "訪問介護",
+          "amount": 37294195
+        },
+        {
+          "service": "訪問看護",
+          "amount": 24741350
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16467487
+        },
+        {
+          "service": "不動産",
+          "amount": 37387347
+        },
+        {
+          "service": "福祉用具",
+          "amount": 24636288
+        }
+      ]
+    },
+    "operatingProfit": 18165629,
+    "operatingMargin": 5.3
   },
   {
     "month": "2025-11",
-    "inflowTotal": 245000000,
-    "outflowTotal": 240000000,
-    "net": 5000000,
-    "monthEndBalance": 330000000,
+    "inflowTotal": 330000000,
+    "outflowTotal": 312864402,
+    "net": 17135598,
+    "monthEndBalance": 306234231,
     "status": "safe",
-    "mainCause": "安定推移",
+    "mainCause": "安定した稼働率を維持",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 9247815,
-            "outflow": 8859095
+            "inflow": 16430838,
+            "outflow": 16117459
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 8685304,
-            "outflow": 8328248
+            "inflow": 19206182,
+            "outflow": 13379791
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8519286,
-            "outflow": 8944660
+            "inflow": 11296766,
+            "outflow": 15687630
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8645138,
-            "outflow": 8625049
+            "inflow": 14013196,
+            "outflow": 13157664
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8376373,
-            "outflow": 8477252
+            "inflow": 13447783,
+            "outflow": 13461355
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8880234,
-            "outflow": 8173393
+            "inflow": 18112365,
+            "outflow": 14636927
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 9186108,
-            "outflow": 8280841
+            "inflow": 12638343,
+            "outflow": 14867260
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8498520,
-            "outflow": 8920877
+            "inflow": 12116428,
+            "outflow": 13603210
           }
         ],
-        "inflowSubtotal": 70038778,
-        "outflowSubtotal": 68609415
+        "inflowSubtotal": 117261901,
+        "outflowSubtotal": 114911296
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 6179282,
-            "outflow": 6272772
+            "inflow": 7767867,
+            "outflow": 7109962
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6062959,
-            "outflow": 5974596
+            "inflow": 7639312,
+            "outflow": 8288371
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6029243,
-            "outflow": 5689773
+            "inflow": 6950008,
+            "outflow": 7298014
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5960590,
-            "outflow": 5657472
+            "inflow": 6811804,
+            "outflow": 7833583
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 6122090,
-            "outflow": 5869893
+            "inflow": 10050462,
+            "outflow": 7871813
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 5769704,
-            "outflow": 5953969
+            "inflow": 7741499,
+            "outflow": 7564042
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6096407,
-            "outflow": 5581245
+            "inflow": 9752707,
+            "outflow": 7816905
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 5732359,
-            "outflow": 5974288
+            "inflow": 8256996,
+            "outflow": 7723278
           }
         ],
-        "inflowSubtotal": 47952634,
-        "outflowSubtotal": 46974008
+        "inflowSubtotal": 64970655,
+        "outflowSubtotal": 61505968
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 5077692,
-            "outflow": 4707893
+            "inflow": 4060740,
+            "outflow": 6421177
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4481043,
-            "outflow": 4555361
+            "inflow": 7225567,
+            "outflow": 5728174
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4748538,
-            "outflow": 4755650
+            "inflow": 6680952,
+            "outflow": 6351532
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4481133,
-            "outflow": 4478780
+            "inflow": 7124533,
+            "outflow": 5770094
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4742187,
-            "outflow": 4603913
+            "inflow": 6982322,
+            "outflow": 5961388
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4768421,
-            "outflow": 4619887
+            "inflow": 6723212,
+            "outflow": 6297345
           }
         ],
-        "inflowSubtotal": 28299014,
-        "outflowSubtotal": 27721484
+        "inflowSubtotal": 38797326,
+        "outflowSubtotal": 36529710
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4209123,
-            "outflow": 3933583
+            "inflow": 4028462,
+            "outflow": 3975018
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4311422,
-            "outflow": 4095028
+            "inflow": 4993527,
+            "outflow": 3904886
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4013632,
-            "outflow": 4045612
+            "inflow": 4171822,
+            "outflow": 4258135
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4266679,
-            "outflow": 4228616
+            "inflow": 4737850,
+            "outflow": 3707351
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4132566,
-            "outflow": 3870459
+            "inflow": 3703050,
+            "outflow": 4020106
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 3942718,
-            "outflow": 4195166
+            "inflow": 4671160,
+            "outflow": 4458067
           }
         ],
-        "inflowSubtotal": 24876140,
-        "outflowSubtotal": 24368464
+        "inflowSubtotal": 26305871,
+        "outflowSubtotal": 24323563
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4348212,
-            "outflow": 4129526
+            "inflow": 3253727,
+            "outflow": 2640866
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 3999352,
-            "outflow": 4170439
+            "inflow": 2164946,
+            "outflow": 2352309
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4142564,
-            "outflow": 3950434
+            "inflow": 2949459,
+            "outflow": 2424265
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 3952379,
-            "outflow": 3874826
+            "inflow": 2451927,
+            "outflow": 2451036
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4171687,
-            "outflow": 4047533
+            "inflow": 2403542,
+            "outflow": 2794660
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4219240,
-            "outflow": 4153871
+            "inflow": 3211404,
+            "outflow": 2767710
           }
         ],
-        "inflowSubtotal": 24833434,
-        "outflowSubtotal": 24326629
+        "inflowSubtotal": 16435005,
+        "outflowSubtotal": 15430846
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 29400000,
-        "outflowSubtotal": 28800000
+        "inflowSubtotal": 39530025,
+        "outflowSubtotal": 35515177
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 19600000,
-        "outflowSubtotal": 19200000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 26699217,
+        "outflowSubtotal": 24647842
       }
-    ]
+    ],
+    "revenue": {
+      "total": 330000000,
+      "careServices": 263770758,
+      "nonInsurance": 66229242,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 117261901,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 16430838
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 19206182
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 11296766
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 14013196
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 13447783
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 18112365
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 12638343
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 12116428
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 64970655,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 7767867
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 7639312
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 6950008
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 6811804
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 10050462
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 7741499
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 9752707
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 8256996
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 38797326,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 4060740
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 7225567
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 6680952
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 7124533
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 6982322
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 6723212
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 26305871,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 4028462
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 4993527
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4171822
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 4737850
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 3703050
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4671160
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16435005,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 3253727
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 2164946
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2949459
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2451927
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2403542
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 3211404
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 39530025,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 26699217,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 312864402,
+      "personnel": 180557100,
+      "outsourcing": 38080278,
+      "rent": 28684520,
+      "utilities": 11726081,
+      "capex": 0,
+      "loanRepayment": 18789700,
+      "other": 35026723,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 114911296
+        },
+        {
+          "service": "デイサービス",
+          "amount": 61505968
+        },
+        {
+          "service": "訪問介護",
+          "amount": 36529710
+        },
+        {
+          "service": "訪問看護",
+          "amount": 24323563
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 15430846
+        },
+        {
+          "service": "不動産",
+          "amount": 35515177
+        },
+        {
+          "service": "福祉用具",
+          "amount": 24647842
+        }
+      ]
+    },
+    "operatingProfit": 17135598,
+    "operatingMargin": 5.2
   },
   {
     "month": "2025-12",
-    "inflowTotal": 230000000,
-    "outflowTotal": 330000000,
-    "net": -100000000,
-    "monthEndBalance": 230000000,
+    "inflowTotal": 300000000,
+    "outflowTotal": 383746775,
+    "net": -83746775,
+    "monthEndBalance": 222487456,
     "status": "safe",
-    "mainCause": "空調設備投資 -1.0億",
+    "mainCause": "賞与支給と大型設備投資(1億)で支出増大",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8772719,
-            "outflow": 9971539
+            "inflow": 14910632,
+            "outflow": 13554863
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 7746659,
-            "outflow": 12038823
+            "inflow": 9618790,
+            "outflow": 18543359
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 7849458,
-            "outflow": 11408108
+            "inflow": 16246608,
+            "outflow": 18908664
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 7745433,
-            "outflow": 11344973
+            "inflow": 12006561,
+            "outflow": 17230817
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8193856,
-            "outflow": 11809279
+            "inflow": 14987716,
+            "outflow": 17983366
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8367249,
-            "outflow": 12156317
+            "inflow": 17244333,
+            "outflow": 16346430
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8180093,
-            "outflow": 12086767
+            "inflow": 10654533,
+            "outflow": 19069321
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 7865611,
-            "outflow": 12044871
+            "inflow": 10500054,
+            "outflow": 18840079
           }
         ],
-        "inflowSubtotal": 64721078,
-        "outflowSubtotal": 92860677
+        "inflowSubtotal": 106169227,
+        "outflowSubtotal": 140476899
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 5624334,
-            "outflow": 7755895
+            "inflow": 5936889,
+            "outflow": 7543935
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 5470470,
-            "outflow": 7940607
+            "inflow": 8016628,
+            "outflow": 10063263
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 5687050,
-            "outflow": 7931126
+            "inflow": 6707431,
+            "outflow": 10197126
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5583002,
-            "outflow": 8444972
+            "inflow": 8257171,
+            "outflow": 8573917
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 5701569,
-            "outflow": 7759978
+            "inflow": 8782864,
+            "outflow": 9922650
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 5616387,
-            "outflow": 8131394
+            "inflow": 6386975,
+            "outflow": 9156401
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 5458248,
-            "outflow": 8425972
+            "inflow": 8394246,
+            "outflow": 10290732
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 5847285,
-            "outflow": 8158551
+            "inflow": 6668444,
+            "outflow": 10047088
           }
         ],
-        "inflowSubtotal": 44988345,
-        "outflowSubtotal": 64548495
+        "inflowSubtotal": 59150648,
+        "outflowSubtotal": 75795112
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 5459790,
-            "outflow": 6937052
+            "inflow": 5792910,
+            "outflow": 6811322
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 5105479,
-            "outflow": 7762745
+            "inflow": 7251654,
+            "outflow": 7771151
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 5127884,
-            "outflow": 7576454
+            "inflow": 7044349,
+            "outflow": 6975206
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 5093123,
-            "outflow": 7535587
+            "inflow": 4406161,
+            "outflow": 7736947
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 5092373,
-            "outflow": 7427470
+            "inflow": 5565574,
+            "outflow": 6742967
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 5081490,
-            "outflow": 7181761
+            "inflow": 5051465,
+            "outflow": 7861023
           }
         ],
-        "inflowSubtotal": 30960139,
-        "outflowSubtotal": 44421069
+        "inflowSubtotal": 35112113,
+        "outflowSubtotal": 43898616
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 3430930,
-            "outflow": 6077334
+            "inflow": 2842922,
+            "outflow": 4941278
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4199896,
-            "outflow": 5679614
+            "inflow": 4707671,
+            "outflow": 4762080
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4142335,
-            "outflow": 5700639
+            "inflow": 4382117,
+            "outflow": 5361221
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 3994568,
-            "outflow": 5665282
+            "inflow": 3470705,
+            "outflow": 5001947
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4110021,
-            "outflow": 5779569
+            "inflow": 4635061,
+            "outflow": 4845532
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4196366,
-            "outflow": 5638685
+            "inflow": 4174565,
+            "outflow": 5339802
           }
         ],
-        "inflowSubtotal": 24074116,
-        "outflowSubtotal": 34541123
+        "inflowSubtotal": 24213041,
+        "outflowSubtotal": 30251860
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 3198742,
-            "outflow": 5148634
+            "inflow": 2434997,
+            "outflow": 3262090
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 3327950,
-            "outflow": 4391506
+            "inflow": 1796575,
+            "outflow": 2880067
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 3184976,
-            "outflow": 4565241
+            "inflow": 1896724,
+            "outflow": 2987960
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 3306161,
-            "outflow": 4456917
+            "inflow": 3130542,
+            "outflow": 3073994
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 3090927,
-            "outflow": 4556841
+            "inflow": 3162343,
+            "outflow": 3415305
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 3147566,
-            "outflow": 4509497
+            "inflow": 2615066,
+            "outflow": 3480586
           }
         ],
-        "inflowSubtotal": 19256322,
-        "outflowSubtotal": 27628636
+        "inflowSubtotal": 15036247,
+        "outflowSubtotal": 19100002
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 27600000,
-        "outflowSubtotal": 39600000
+        "inflowSubtotal": 35922912,
+        "outflowSubtotal": 43479412
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 18400000,
-        "outflowSubtotal": 26400000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 24395812,
+        "outflowSubtotal": 30744874
       }
-    ]
+    ],
+    "revenue": {
+      "total": 300000000,
+      "careServices": 239681276,
+      "nonInsurance": 60318724,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 106169227,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 14910632
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 9618790
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 16246608
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 12006561
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 14987716
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 17244333
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 10654533
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 10500054
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 59150648,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 5936889
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 8016628
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 6707431
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 8257171
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 8782864
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 6386975
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 8394246
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 6668444
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 35112113,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 5792910
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 7251654
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 7044349
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 4406161
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 5565574
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 5051465
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 24213041,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 2842922
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 4707671
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4382117
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 3470705
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 4635061
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4174565
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 15036247,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2434997
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 1796575
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 1896724
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 3130542
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 3162343
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2615066
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 35922912,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 24395812,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 383746775,
+      "personnel": 237923000,
+      "outsourcing": 56398396,
+      "rent": 32312066,
+      "utilities": 14815322,
+      "capex": 100000000,
+      "loanRepayment": 21102463,
+      "other": -78804472,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 140476899
+        },
+        {
+          "service": "デイサービス",
+          "amount": 75795112
+        },
+        {
+          "service": "訪問介護",
+          "amount": 43898616
+        },
+        {
+          "service": "訪問看護",
+          "amount": 30251860
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 19100002
+        },
+        {
+          "service": "不動産",
+          "amount": 43479412
+        },
+        {
+          "service": "福祉用具",
+          "amount": 30744874
+        }
+      ]
+    },
+    "operatingProfit": -83746775,
+    "operatingMargin": -27.9
   },
   {
     "month": "2026-01",
-    "inflowTotal": 235000000,
-    "outflowTotal": 285000000,
-    "net": -50000000,
-    "monthEndBalance": 180000000,
+    "inflowTotal": 280000000,
+    "outflowTotal": 314760735,
+    "net": -34760735,
+    "monthEndBalance": 187726721,
     "status": "danger",
-    "mainCause": "サーバー設備投資 -5,000万",
+    "mainCause": "インフルエンザ流行で稼働率低下、設備投資(5千万)継続",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8722911,
-            "outflow": 10876496
+            "inflow": 15577262,
+            "outflow": 15081077
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 8657889,
-            "outflow": 10089127
+            "inflow": 9805527,
+            "outflow": 13297441
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8593287,
-            "outflow": 10610301
+            "inflow": 15519924,
+            "outflow": 14029453
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8692510,
-            "outflow": 10264586
+            "inflow": 10438937,
+            "outflow": 15236834
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8433727,
-            "outflow": 9903899
+            "inflow": 9294086,
+            "outflow": 14940186
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8407826,
-            "outflow": 9837169
+            "inflow": 11671502,
+            "outflow": 13173288
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8424681,
-            "outflow": 10161519
+            "inflow": 13814357,
+            "outflow": 12933795
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8146115,
-            "outflow": 10820730
+            "inflow": 10790351,
+            "outflow": 14148685
           }
         ],
-        "inflowSubtotal": 68078946,
-        "outflowSubtotal": 82563827
+        "inflowSubtotal": 96911946,
+        "outflowSubtotal": 112840759
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 5340940,
-            "outflow": 6010307
+            "inflow": 7515108,
+            "outflow": 8719379
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 5587588,
-            "outflow": 6625379
+            "inflow": 7113316,
+            "outflow": 7701470
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 5766364,
-            "outflow": 7014090
+            "inflow": 6578245,
+            "outflow": 8471165
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5402437,
-            "outflow": 7012181
+            "inflow": 7389547,
+            "outflow": 8363994
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 5785627,
-            "outflow": 6825716
+            "inflow": 6025179,
+            "outflow": 8239210
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 5830808,
-            "outflow": 6981553
+            "inflow": 7949922,
+            "outflow": 7525390
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 5798541,
-            "outflow": 6995560
+            "inflow": 4952595,
+            "outflow": 7484757
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 5409627,
-            "outflow": 7015004
+            "inflow": 8868881,
+            "outflow": 7206488
           }
         ],
-        "inflowSubtotal": 44921932,
-        "outflowSubtotal": 54479790
+        "inflowSubtotal": 56392793,
+        "outflowSubtotal": 63711853
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 4409868,
-            "outflow": 5402828
+            "inflow": 5641084,
+            "outflow": 6346152
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4807671,
-            "outflow": 5780062
+            "inflow": 6239818,
+            "outflow": 6242072
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4651009,
-            "outflow": 5661195
+            "inflow": 6314322,
+            "outflow": 6712067
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4529136,
-            "outflow": 5700116
+            "inflow": 6078367,
+            "outflow": 5737315
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4421200,
-            "outflow": 5513702
+            "inflow": 5064673,
+            "outflow": 6165921
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4751062,
-            "outflow": 5377990
+            "inflow": 4091207,
+            "outflow": 6436078
           }
         ],
-        "inflowSubtotal": 27569946,
-        "outflowSubtotal": 33435893
+        "inflowSubtotal": 33429471,
+        "outflowSubtotal": 37639605
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 3595099,
-            "outflow": 4706456
+            "inflow": 4126825,
+            "outflow": 4609568
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 3673029,
-            "outflow": 4508933
+            "inflow": 3373910,
+            "outflow": 4432710
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 3591924,
-            "outflow": 4274285
+            "inflow": 3337206,
+            "outflow": 4260415
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 3708818,
-            "outflow": 4159006
+            "inflow": 4541057,
+            "outflow": 4046819
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 3450988,
-            "outflow": 4198302
+            "inflow": 4251959,
+            "outflow": 4398335
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 3432676,
-            "outflow": 4169921
+            "inflow": 3306566,
+            "outflow": 3843420
           }
         ],
-        "inflowSubtotal": 21452534,
-        "outflowSubtotal": 26016903
+        "inflowSubtotal": 22937523,
+        "outflowSubtotal": 25591267
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4212635,
-            "outflow": 5550300
+            "inflow": 2309318,
+            "outflow": 2643002
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4534621,
-            "outflow": 5381579
+            "inflow": 2464387,
+            "outflow": 2750343
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4138078,
-            "outflow": 5016254
+            "inflow": 2455011,
+            "outflow": 2404095
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 4401787,
-            "outflow": 5288724
+            "inflow": 2287994,
+            "outflow": 2570346
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4207061,
-            "outflow": 5211722
+            "inflow": 2024561,
+            "outflow": 2440262
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4482460,
-            "outflow": 5055008
+            "inflow": 2483246,
+            "outflow": 2848415
           }
         ],
-        "inflowSubtotal": 25976642,
-        "outflowSubtotal": 31503587
+        "inflowSubtotal": 14024517,
+        "outflowSubtotal": 15656463
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 28200000,
-        "outflowSubtotal": 34200000
+        "inflowSubtotal": 34335875,
+        "outflowSubtotal": 35815512
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 18800000,
-        "outflowSubtotal": 22800000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 21967875,
+        "outflowSubtotal": 23505276
       }
-    ]
+    ],
+    "revenue": {
+      "total": 280000000,
+      "careServices": 223696250,
+      "nonInsurance": 56303750,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 96911946,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 15577262
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 9805527
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 15519924
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 10438937
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 9294086
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 11671502
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 13814357
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 10790351
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 56392793,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 7515108
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 7113316
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 6578245
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 7389547
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 6025179
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 7949922
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 4952595
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 8868881
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 33429471,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 5641084
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 6239818
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 6314322
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 6078367
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 5064673
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 4091207
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 22937523,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 4126825
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 3373910
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 3337206
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 4541057
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 4251959
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 3306566
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 14024517,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2309318
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 2464387
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2455011
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2287994
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2024561
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2483246
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 34335875,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 21967875,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 314760735,
+      "personnel": 177633863,
+      "outsourcing": 43247981,
+      "rent": 29302371,
+      "utilities": 10795941,
+      "capex": 50000000,
+      "loanRepayment": 18665237,
+      "other": -14884658,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 112840759
+        },
+        {
+          "service": "デイサービス",
+          "amount": 63711853
+        },
+        {
+          "service": "訪問介護",
+          "amount": 37639605
+        },
+        {
+          "service": "訪問看護",
+          "amount": 25591267
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 15656463
+        },
+        {
+          "service": "不動産",
+          "amount": 35815512
+        },
+        {
+          "service": "福祉用具",
+          "amount": 23505276
+        }
+      ]
+    },
+    "operatingProfit": -34760735,
+    "operatingMargin": -12.4
   },
   {
     "month": "2026-02",
-    "inflowTotal": 250000000,
-    "outflowTotal": 240000000,
-    "net": 10000000,
-    "monthEndBalance": 190000000,
-    "status": "danger",
-    "mainCause": "設備投資の影響継続",
+    "inflowTotal": 270000000,
+    "outflowTotal": 255019950,
+    "net": 14980050,
+    "monthEndBalance": 202706771,
+    "status": "caution",
+    "mainCause": "日数少なく売上減、残高が回復傾向",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 9280155,
-            "outflow": 9263446
+            "inflow": 13236706,
+            "outflow": 14171634
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 9173745,
-            "outflow": 8469497
+            "inflow": 10825719,
+            "outflow": 11704725
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 9222486,
-            "outflow": 9030479
+            "inflow": 13004154,
+            "outflow": 11837218
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8797576,
-            "outflow": 8762507
+            "inflow": 12644056,
+            "outflow": 10949497
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 9240105,
-            "outflow": 9050039
+            "inflow": 10931388,
+            "outflow": 10946906
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 9121505,
-            "outflow": 8478423
+            "inflow": 11586427,
+            "outflow": 11448888
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 9441193,
-            "outflow": 8599790
+            "inflow": 10268655,
+            "outflow": 10505272
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8690752,
-            "outflow": 8394635
+            "inflow": 12270178,
+            "outflow": 11217615
           }
         ],
-        "inflowSubtotal": 72967517,
-        "outflowSubtotal": 70048816
+        "inflowSubtotal": 94767283,
+        "outflowSubtotal": 92781755
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 6914478,
-            "outflow": 5393917
+            "inflow": 6520441,
+            "outflow": 7883089
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6144934,
-            "outflow": 5630065
+            "inflow": 7848977,
+            "outflow": 6144127
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 5943455,
-            "outflow": 6078756
+            "inflow": 7265012,
+            "outflow": 5844368
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5935317,
-            "outflow": 6162592
+            "inflow": 6242069,
+            "outflow": 6223146
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 5867499,
-            "outflow": 6020089
+            "inflow": 5422581,
+            "outflow": 5797492
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 5940488,
-            "outflow": 6022109
+            "inflow": 5377128,
+            "outflow": 6417163
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6160940,
-            "outflow": 6084787
+            "inflow": 6861913,
+            "outflow": 5671383
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 6085942,
-            "outflow": 5641016
+            "inflow": 7349280,
+            "outflow": 6131228
           }
         ],
-        "inflowSubtotal": 48993053,
-        "outflowSubtotal": 47033331
+        "inflowSubtotal": 52887401,
+        "outflowSubtotal": 50111996
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 4948881,
-            "outflow": 4498842
+            "inflow": 5973837,
+            "outflow": 6215404
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4493598,
-            "outflow": 4526735
+            "inflow": 6347027,
+            "outflow": 4551222
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4823013,
-            "outflow": 4332835
+            "inflow": 5100739,
+            "outflow": 5170149
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4708744,
-            "outflow": 4700021
+            "inflow": 4403138,
+            "outflow": 4660398
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4506332,
-            "outflow": 4303525
+            "inflow": 5140131,
+            "outflow": 4988134
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4665017,
-            "outflow": 4657804
+            "inflow": 5090538,
+            "outflow": 4574528
           }
         ],
-        "inflowSubtotal": 28145585,
-        "outflowSubtotal": 27019762
+        "inflowSubtotal": 32055410,
+        "outflowSubtotal": 30159835
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4599882,
-            "outflow": 4548791
+            "inflow": 3398585,
+            "outflow": 3518486
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4921754,
-            "outflow": 4732928
+            "inflow": 3902624,
+            "outflow": 3270367
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 5015286,
-            "outflow": 4555852
+            "inflow": 2983962,
+            "outflow": 3350318
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4816084,
-            "outflow": 4815309
+            "inflow": 3196348,
+            "outflow": 3651824
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4666378,
-            "outflow": 4394886
+            "inflow": 4254280,
+            "outflow": 3386605
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4787911,
-            "outflow": 4607237
+            "inflow": 4282791,
+            "outflow": 3645424
           }
         ],
-        "inflowSubtotal": 28807295,
-        "outflowSubtotal": 27655003
+        "inflowSubtotal": 22018590,
+        "outflowSubtotal": 20823024
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 3213592,
-            "outflow": 3673157
+            "inflow": 1834221,
+            "outflow": 2403921
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 3464538,
-            "outflow": 3224034
+            "inflow": 2345896,
+            "outflow": 2037429
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 3686386,
-            "outflow": 3364238
+            "inflow": 2547084,
+            "outflow": 1964388
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 3380138,
-            "outflow": 3438611
+            "inflow": 2358078,
+            "outflow": 1937583
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 3685095,
-            "outflow": 3237272
+            "inflow": 2046725,
+            "outflow": 2160537
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 3656801,
-            "outflow": 3305776
+            "inflow": 2364589,
+            "outflow": 2357961
           }
         ],
-        "inflowSubtotal": 21086550,
-        "outflowSubtotal": 20243088
+        "inflowSubtotal": 13496593,
+        "outflowSubtotal": 12861819
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 30000000,
-        "outflowSubtotal": 28800000
+        "inflowSubtotal": 32951729,
+        "outflowSubtotal": 28635680
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 20000000,
-        "outflowSubtotal": 19200000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 21822994,
+        "outflowSubtotal": 19645841
       }
-    ]
+    ],
+    "revenue": {
+      "total": 270000000,
+      "careServices": 215225277,
+      "nonInsurance": 54774723,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 94767283,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 13236706
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 10825719
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 13004154
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 12644056
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 10931388
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 11586427
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 10268655
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 12270178
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 52887401,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 6520441
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 7848977
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 7265012
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 6242069
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 5422581
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 5377128
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 6861913
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 7349280
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 32055410,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 5973837
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 6347027
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 5100739
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 4403138
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 5140131
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 5090538
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 22018590,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 3398585
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 3902624
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 2983962
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 3196348
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 4254280
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4282791
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 13496593,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 1834221
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 2345896
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2547084
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2358078
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2046725
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2364589
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 32951729,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 21822994,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 255019950,
+      "personnel": 144746248,
+      "outsourcing": 37131782,
+      "rent": 25264471,
+      "utilities": 9572110,
+      "capex": 0,
+      "loanRepayment": 14888173,
+      "other": 23417166,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 92781755
+        },
+        {
+          "service": "デイサービス",
+          "amount": 50111996
+        },
+        {
+          "service": "訪問介護",
+          "amount": 30159835
+        },
+        {
+          "service": "訪問看護",
+          "amount": 20823024
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 12861819
+        },
+        {
+          "service": "不動産",
+          "amount": 28635680
+        },
+        {
+          "service": "福祉用具",
+          "amount": 19645841
+        }
+      ]
+    },
+    "operatingProfit": 14980050,
+    "operatingMargin": 5.5
   },
   {
     "month": "2026-03",
-    "inflowTotal": 245000000,
-    "outflowTotal": 235000000,
-    "net": 10000000,
-    "monthEndBalance": 200000000,
-    "status": "danger",
-    "mainCause": "回復途上だが危険水準",
+    "inflowTotal": 350000000,
+    "outflowTotal": 331312030,
+    "net": 18687970,
+    "monthEndBalance": 221394741,
+    "status": "safe",
+    "mainCause": "年度末入金集中で売上回復",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8392940,
-            "outflow": 8134586
+            "inflow": 11461886,
+            "outflow": 12948483
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 8473610,
-            "outflow": 8354690
+            "inflow": 12736475,
+            "outflow": 15680249
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8737600,
-            "outflow": 8709771
+            "inflow": 12483866,
+            "outflow": 14882600
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8783670,
-            "outflow": 8571150
+            "inflow": 17729263,
+            "outflow": 14721090
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8947811,
-            "outflow": 8468402
+            "inflow": 16710679,
+            "outflow": 14579527
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8833619,
-            "outflow": 8068347
+            "inflow": 13369724,
+            "outflow": 15452282
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8777953,
-            "outflow": 8749660
+            "inflow": 18018996,
+            "outflow": 14085686
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8962513,
-            "outflow": 7999653
+            "inflow": 18670117,
+            "outflow": 15808787
           }
         ],
-        "inflowSubtotal": 69909716,
-        "outflowSubtotal": 67056259
+        "inflowSubtotal": 121181006,
+        "outflowSubtotal": 118158704
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 7126703,
-            "outflow": 6675864
+            "inflow": 7278009,
+            "outflow": 9591864
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6256568,
-            "outflow": 5978298
+            "inflow": 9674776,
+            "outflow": 7578603
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6483698,
-            "outflow": 5983553
+            "inflow": 10442023,
+            "outflow": 8892139
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 6605212,
-            "outflow": 6363033
+            "inflow": 6987553,
+            "outflow": 7838347
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 6507074,
-            "outflow": 6246711
+            "inflow": 10831299,
+            "outflow": 8203253
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 6167343,
-            "outflow": 6197659
+            "inflow": 11624405,
+            "outflow": 8443868
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6290951,
-            "outflow": 5926577
+            "inflow": 6952462,
+            "outflow": 8061618
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 6433637,
-            "outflow": 6382299
+            "inflow": 6502948,
+            "outflow": 7482830
           }
         ],
-        "inflowSubtotal": 51871186,
-        "outflowSubtotal": 49753994
+        "inflowSubtotal": 70293475,
+        "outflowSubtotal": 66092522
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 4185650,
-            "outflow": 4394565
+            "inflow": 6193131,
+            "outflow": 6806526
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4361829,
-            "outflow": 4137910
+            "inflow": 7723547,
+            "outflow": 6263736
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4256500,
-            "outflow": 3963737
+            "inflow": 8899769,
+            "outflow": 6304247
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4354807,
-            "outflow": 3994091
+            "inflow": 6547881,
+            "outflow": 7087860
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4319641,
-            "outflow": 4016360
+            "inflow": 7881315,
+            "outflow": 6475788
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4109226,
-            "outflow": 4036596
+            "inflow": 5204823,
+            "outflow": 7198218
           }
         ],
-        "inflowSubtotal": 25587653,
-        "outflowSubtotal": 24543259
+        "inflowSubtotal": 42450466,
+        "outflowSubtotal": 40136375
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 3243127,
-            "outflow": 3499367
+            "inflow": 4907108,
+            "outflow": 4834457
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 3736754,
-            "outflow": 3261758
+            "inflow": 4739673,
+            "outflow": 4229191
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 3710284,
-            "outflow": 3534907
+            "inflow": 3351673,
+            "outflow": 3993555
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 3569192,
-            "outflow": 3260456
+            "inflow": 5123406,
+            "outflow": 4824037
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 3456222,
-            "outflow": 3548079
+            "inflow": 5328994,
+            "outflow": 4060373
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 3723831,
-            "outflow": 3459765
+            "inflow": 4668784,
+            "outflow": 4622163
           }
         ],
-        "inflowSubtotal": 21439410,
-        "outflowSubtotal": 20564332
+        "inflowSubtotal": 28119638,
+        "outflowSubtotal": 26563776
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4492617,
-            "outflow": 4718457
+            "inflow": 2267014,
+            "outflow": 2264607
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4593602,
-            "outflow": 4283622
+            "inflow": 3785940,
+            "outflow": 2889113
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4370952,
-            "outflow": 4418839
+            "inflow": 3431715,
+            "outflow": 2851995
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 4544333,
-            "outflow": 4281848
+            "inflow": 2665145,
+            "outflow": 2827431
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4708212,
-            "outflow": 4247397
+            "inflow": 2808051,
+            "outflow": 2742221
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4482319,
-            "outflow": 4131993
+            "inflow": 2706282,
+            "outflow": 2908217
           }
         ],
-        "inflowSubtotal": 27192035,
-        "outflowSubtotal": 26082156
+        "inflowSubtotal": 17664147,
+        "outflowSubtotal": 16483584
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 29400000,
-        "outflowSubtotal": 28200000
+        "inflowSubtotal": 42802898,
+        "outflowSubtotal": 38438688
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 19600000,
-        "outflowSubtotal": 18800000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 27488370,
+        "outflowSubtotal": 25438381
       }
-    ]
+    ],
+    "revenue": {
+      "total": 350000000,
+      "careServices": 279708732,
+      "nonInsurance": 70291268,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 121181006,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 11461886
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 12736475
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 12483866
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 17729263
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 16710679
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 13369724
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 18018996
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 18670117
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 70293475,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 7278009
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 9674776
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 10442023
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 6987553
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 10831299
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 11624405
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 6952462
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 6502948
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 42450466,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 6193131
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 7723547
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 8899769
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 6547881
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 7881315
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 5204823
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 28119638,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 4907108
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 4739673
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 3351673
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 5123406
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 5328994
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4668784
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 17664147,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2267014
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 3785940
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 3431715
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2665145
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2808051
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2706282
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 42802898,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 27488370,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 331312030,
+      "personnel": 195949652,
+      "outsourcing": 44085908,
+      "rent": 31367267,
+      "utilities": 12282760,
+      "capex": 0,
+      "loanRepayment": 22963063,
+      "other": 24663380,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 118158704
+        },
+        {
+          "service": "デイサービス",
+          "amount": 66092522
+        },
+        {
+          "service": "訪問介護",
+          "amount": 40136375
+        },
+        {
+          "service": "訪問看護",
+          "amount": 26563776
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16483584
+        },
+        {
+          "service": "不動産",
+          "amount": 38438688
+        },
+        {
+          "service": "福祉用具",
+          "amount": 25438381
+        }
+      ]
+    },
+    "operatingProfit": 18687970,
+    "operatingMargin": 5.3
   },
   {
     "month": "2026-04",
-    "inflowTotal": 260000000,
-    "outflowTotal": 245000000,
-    "net": 15000000,
-    "monthEndBalance": 215000000,
-    "status": "caution",
-    "mainCause": "介護報酬改定で入金増",
+    "inflowTotal": 360000000,
+    "outflowTotal": 339042659,
+    "net": 20957341,
+    "monthEndBalance": 242352082,
+    "status": "safe",
+    "mainCause": "介護報酬改定により単価増",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8611348,
-            "outflow": 8058702
+            "inflow": 16032759,
+            "outflow": 13591858
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 9039529,
-            "outflow": 8080799
+            "inflow": 19259426,
+            "outflow": 16675914
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8795129,
-            "outflow": 8528320
+            "inflow": 15079028,
+            "outflow": 14018574
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 9114229,
-            "outflow": 8537988
+            "inflow": 18825616,
+            "outflow": 15979380
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8599401,
-            "outflow": 7973341
+            "inflow": 14476103,
+            "outflow": 15499414
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8916790,
-            "outflow": 8726208
+            "inflow": 14279615,
+            "outflow": 16059202
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8711396,
-            "outflow": 8273678
+            "inflow": 12963017,
+            "outflow": 14344071
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8817182,
-            "outflow": 8352602
+            "inflow": 13687318,
+            "outflow": 15245219
           }
         ],
-        "inflowSubtotal": 70605004,
-        "outflowSubtotal": 66531638
+        "inflowSubtotal": 124602882,
+        "outflowSubtotal": 121413632
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 5366986,
-            "outflow": 6033855
+            "inflow": 6911293,
+            "outflow": 6589099
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6308004,
-            "outflow": 5815119
+            "inflow": 9148261,
+            "outflow": 8285033
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6560665,
-            "outflow": 5841887
+            "inflow": 10364384,
+            "outflow": 8984759
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 6177423,
-            "outflow": 5835637
+            "inflow": 7263758,
+            "outflow": 9202439
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 6418247,
-            "outflow": 6138400
+            "inflow": 7431593,
+            "outflow": 8054821
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 6450384,
-            "outflow": 6104210
+            "inflow": 8870646,
+            "outflow": 8583911
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6503230,
-            "outflow": 5741439
+            "inflow": 10162322,
+            "outflow": 8564809
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 6391845,
-            "outflow": 5771423
+            "inflow": 11516519,
+            "outflow": 8783484
           }
         ],
-        "inflowSubtotal": 50176784,
-        "outflowSubtotal": 47281970
+        "inflowSubtotal": 71668776,
+        "outflowSubtotal": 67048355
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 5964615,
-            "outflow": 4845520
+            "inflow": 8750776,
+            "outflow": 8236009
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 5794464,
-            "outflow": 5200772
+            "inflow": 7500544,
+            "outflow": 6366846
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 5310004,
-            "outflow": 5304334
+            "inflow": 6556434,
+            "outflow": 6371224
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 5494227,
-            "outflow": 5407209
+            "inflow": 7040674,
+            "outflow": 6979000
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 5379093,
-            "outflow": 5246653
+            "inflow": 7213307,
+            "outflow": 6298238
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 5386462,
-            "outflow": 5401558
+            "inflow": 6964741,
+            "outflow": 6320899
           }
         ],
-        "inflowSubtotal": 33328865,
-        "outflowSubtotal": 31406046
+        "inflowSubtotal": 44026476,
+        "outflowSubtotal": 40572216
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 3875301,
-            "outflow": 3588343
+            "inflow": 3383498,
+            "outflow": 5396563
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4154155,
-            "outflow": 3998301
+            "inflow": 4873463,
+            "outflow": 4097446
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4137145,
-            "outflow": 4048752
+            "inflow": 4128967,
+            "outflow": 4504970
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4270172,
-            "outflow": 3938355
+            "inflow": 6134694,
+            "outflow": 4635380
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4183269,
-            "outflow": 3852372
+            "inflow": 4928547,
+            "outflow": 4360057
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4046191,
-            "outflow": 3817058
+            "inflow": 5341331,
+            "outflow": 4305655
           }
         ],
-        "inflowSubtotal": 24666233,
-        "outflowSubtotal": 23243181
+        "inflowSubtotal": 28790500,
+        "outflowSubtotal": 27300071
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4766115,
-            "outflow": 4592358
+            "inflow": 2267760,
+            "outflow": 2264904
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4714490,
-            "outflow": 4612743
+            "inflow": 3569509,
+            "outflow": 2988006
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4982505,
-            "outflow": 4634669
+            "inflow": 2907249,
+            "outflow": 2845034
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 4971596,
-            "outflow": 4547881
+            "inflow": 3576978,
+            "outflow": 2979046
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 5055046,
-            "outflow": 4364265
+            "inflow": 3053152,
+            "outflow": 3114879
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4733362,
-            "outflow": 4785249
+            "inflow": 2869571,
+            "outflow": 3036729
           }
         ],
-        "inflowSubtotal": 29223114,
-        "outflowSubtotal": 27537165
+        "inflowSubtotal": 18244219,
+        "outflowSubtotal": 17228598
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 31200000,
-        "outflowSubtotal": 29400000
+        "inflowSubtotal": 43549998,
+        "outflowSubtotal": 38807655
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 20800000,
-        "outflowSubtotal": 19600000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 29117149,
+        "outflowSubtotal": 26672132
       }
-    ]
+    ],
+    "revenue": {
+      "total": 360000000,
+      "careServices": 287332853,
+      "nonInsurance": 72667147,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 124602882,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 16032759
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 19259426
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 15079028
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 18825616
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 14476103
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 14279615
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 12963017
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 13687318
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 71668776,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 6911293
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 9148261
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 10364384
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 7263758
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 7431593
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 8870646
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 10162322
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 11516519
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 44026476,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 8750776
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 7500544
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 6556434
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 7040674
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 7213307
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 6964741
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 28790500,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 3383498
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 4873463
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4128967
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 6134694
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 4928547
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 5341331
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 18244219,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2267760
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 3569509
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2907249
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 3576978
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 3053152
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2869571
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 43549998,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 29117149,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 339042659,
+      "personnel": 187729313,
+      "outsourcing": 41230392,
+      "rent": 28135100,
+      "utilities": 12305369,
+      "capex": 0,
+      "loanRepayment": 20768666,
+      "other": 48873819,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 121413632
+        },
+        {
+          "service": "デイサービス",
+          "amount": 67048355
+        },
+        {
+          "service": "訪問介護",
+          "amount": 40572216
+        },
+        {
+          "service": "訪問看護",
+          "amount": 27300071
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 17228598
+        },
+        {
+          "service": "不動産",
+          "amount": 38807655
+        },
+        {
+          "service": "福祉用具",
+          "amount": 26672132
+        }
+      ]
+    },
+    "operatingProfit": 20957341,
+    "operatingMargin": 5.8
   },
   {
     "month": "2026-05",
-    "inflowTotal": 255000000,
-    "outflowTotal": 240000000,
-    "net": 15000000,
-    "monthEndBalance": 230000000,
+    "inflowTotal": 340000000,
+    "outflowTotal": 320101031,
+    "net": 19898969,
+    "monthEndBalance": 262251051,
     "status": "safe",
-    "mainCause": "順調に回復",
+    "mainCause": "安定した運営を継続",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 9239464,
-            "outflow": 8780807
+            "inflow": 19026886,
+            "outflow": 12520444
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 9090852,
-            "outflow": 8638063
+            "inflow": 11817973,
+            "outflow": 13929581
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8542608,
-            "outflow": 8650801
+            "inflow": 12720140,
+            "outflow": 13954916
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8928771,
-            "outflow": 7992032
+            "inflow": 14072622,
+            "outflow": 15826588
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8659852,
-            "outflow": 8307962
+            "inflow": 18285459,
+            "outflow": 14188983
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8515710,
-            "outflow": 8241816
+            "inflow": 16569661,
+            "outflow": 14508459
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 9359805,
-            "outflow": 8024572
+            "inflow": 13891247,
+            "outflow": 15878477
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 9114418,
-            "outflow": 8612400
+            "inflow": 12323344,
+            "outflow": 14922379
           }
         ],
-        "inflowSubtotal": 71451480,
-        "outflowSubtotal": 67248453
+        "inflowSubtotal": 118707332,
+        "outflowSubtotal": 115729827
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 6548651,
-            "outflow": 6412999
+            "inflow": 9543477,
+            "outflow": 8227190
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6819804,
-            "outflow": 6187006
+            "inflow": 9600345,
+            "outflow": 7785497
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 7055852,
-            "outflow": 6454203
+            "inflow": 10849987,
+            "outflow": 7427910
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 6857527,
-            "outflow": 6550818
+            "inflow": 8575388,
+            "outflow": 7703941
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 6763386,
-            "outflow": 6370302
+            "inflow": 8541043,
+            "outflow": 8329323
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 6877245,
-            "outflow": 6172748
+            "inflow": 6414846,
+            "outflow": 8121686
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 7043577,
-            "outflow": 6672905
+            "inflow": 6206107,
+            "outflow": 8334944
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 6671639,
-            "outflow": 6602719
+            "inflow": 8223330,
+            "outflow": 7453225
           }
         ],
-        "inflowSubtotal": 54637681,
-        "outflowSubtotal": 51423700
+        "inflowSubtotal": 67954523,
+        "outflowSubtotal": 63383716
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 5171778,
-            "outflow": 4030816
+            "inflow": 6130327,
+            "outflow": 5564103
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4814071,
-            "outflow": 4835855
+            "inflow": 5834085,
+            "outflow": 6956330
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 5233337,
-            "outflow": 4900989
+            "inflow": 5179296,
+            "outflow": 6328894
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4981476,
-            "outflow": 4883767
+            "inflow": 8763586,
+            "outflow": 6662292
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4824153,
-            "outflow": 4792078
+            "inflow": 8245026,
+            "outflow": 5923011
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4882619,
-            "outflow": 4704668
+            "inflow": 7171451,
+            "outflow": 7014611
           }
         ],
-        "inflowSubtotal": 29907434,
-        "outflowSubtotal": 28148173
+        "inflowSubtotal": 41323771,
+        "outflowSubtotal": 38449241
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4236927,
-            "outflow": 3719257
+            "inflow": 5321751,
+            "outflow": 4918360
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 3950085,
-            "outflow": 3726443
+            "inflow": 5444364,
+            "outflow": 3946745
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 3696991,
-            "outflow": 3490563
+            "inflow": 4621791,
+            "outflow": 3879357
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 3715730,
-            "outflow": 3696935
+            "inflow": 3609516,
+            "outflow": 4206187
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 3899242,
-            "outflow": 3487736
+            "inflow": 3033273,
+            "outflow": 4207363
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 3819438,
-            "outflow": 3825807
+            "inflow": 4832874,
+            "outflow": 3825087
           }
         ],
-        "inflowSubtotal": 23318413,
-        "outflowSubtotal": 21946741
+        "inflowSubtotal": 26863569,
+        "outflowSubtotal": 24983099
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4076259,
-            "outflow": 3688801
+            "inflow": 2648772,
+            "outflow": 2502162
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4230423,
-            "outflow": 3758290
+            "inflow": 2941626,
+            "outflow": 2895484
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4056200,
-            "outflow": 4010886
+            "inflow": 3369663,
+            "outflow": 2653978
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 3921682,
-            "outflow": 3806292
+            "inflow": 2181180,
+            "outflow": 2469975
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4210620,
-            "outflow": 3946079
+            "inflow": 2834553,
+            "outflow": 2852270
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4189808,
-            "outflow": 4022585
+            "inflow": 2914567,
+            "outflow": 2673731
           }
         ],
-        "inflowSubtotal": 24684992,
-        "outflowSubtotal": 23232933
+        "inflowSubtotal": 16890361,
+        "outflowSubtotal": 16047600
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 30600000,
-        "outflowSubtotal": 28800000
+        "inflowSubtotal": 40745315,
+        "outflowSubtotal": 36380948
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 20400000,
-        "outflowSubtotal": 19200000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 27515129,
+        "outflowSubtotal": 25126600
       }
-    ]
+    ],
+    "revenue": {
+      "total": 340000000,
+      "careServices": 271739556,
+      "nonInsurance": 68260444,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 118707332,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 19026886
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 11817973
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 12720140
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 14072622
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 18285459
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 16569661
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 13891247
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 12323344
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 67954523,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 9543477
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 9600345
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 10849987
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 8575388
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 8541043
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 6414846
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 6206107
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 8223330
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 41323771,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 6130327
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 5834085
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 5179296
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 8763586
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 8245026
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 7171451
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 26863569,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 5321751
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 5444364
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4621791
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 3609516
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 3033273
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4832874
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16890361,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2648772
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 2941626
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 3369663
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 2181180
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2834553
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2914567
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 40745315,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 27515129,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 320101031,
+      "personnel": 187157850,
+      "outsourcing": 47488847,
+      "rent": 30816549,
+      "utilities": 10525619,
+      "capex": 0,
+      "loanRepayment": 19526781,
+      "other": 24585385,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 115729827
+        },
+        {
+          "service": "デイサービス",
+          "amount": 63383716
+        },
+        {
+          "service": "訪問介護",
+          "amount": 38449241
+        },
+        {
+          "service": "訪問看護",
+          "amount": 24983099
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16047600
+        },
+        {
+          "service": "不動産",
+          "amount": 36380948
+        },
+        {
+          "service": "福祉用具",
+          "amount": 25126600
+        }
+      ]
+    },
+    "operatingProfit": 19898969,
+    "operatingMargin": 5.9
   },
   {
     "month": "2026-06",
-    "inflowTotal": 250000000,
-    "outflowTotal": 245000000,
-    "net": 5000000,
-    "monthEndBalance": 235000000,
+    "inflowTotal": 330000000,
+    "outflowTotal": 312808299,
+    "net": 17191701,
+    "monthEndBalance": 279442752,
     "status": "safe",
-    "mainCause": "安定推移",
+    "mainCause": "安定した稼働率を維持",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 9509766,
-            "outflow": 7985973
+            "inflow": 12547081,
+            "outflow": 13002673
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 8705006,
-            "outflow": 8613675
+            "inflow": 16903706,
+            "outflow": 14663103
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8553728,
-            "outflow": 8575807
+            "inflow": 13555985,
+            "outflow": 13239627
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8717047,
-            "outflow": 8639904
+            "inflow": 16559391,
+            "outflow": 14136032
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 9073689,
-            "outflow": 9004892
+            "inflow": 16435564,
+            "outflow": 15557498
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8539370,
-            "outflow": 9038928
+            "inflow": 11678329,
+            "outflow": 13763595
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8992280,
-            "outflow": 8437700
+            "inflow": 15836472,
+            "outflow": 14770979
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8719668,
-            "outflow": 9097465
+            "inflow": 12800867,
+            "outflow": 14649038
           }
         ],
-        "inflowSubtotal": 70810554,
-        "outflowSubtotal": 69394344
+        "inflowSubtotal": 116317395,
+        "outflowSubtotal": 113782545
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 4964080,
-            "outflow": 4608330
+            "inflow": 9696857,
+            "outflow": 5903046
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 6186084,
-            "outflow": 5983206
+            "inflow": 7728281,
+            "outflow": 8445312
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6101520,
-            "outflow": 5949653
+            "inflow": 9172076,
+            "outflow": 8456358
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5929421,
-            "outflow": 6016026
+            "inflow": 6690252,
+            "outflow": 7700032
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 5766823,
-            "outflow": 6071970
+            "inflow": 6762794,
+            "outflow": 7600077
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 6168144,
-            "outflow": 6071654
+            "inflow": 8093832,
+            "outflow": 8234470
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6209385,
-            "outflow": 5932788
+            "inflow": 9995271,
+            "outflow": 8298665
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 5988004,
-            "outflow": 5733565
+            "inflow": 7644752,
+            "outflow": 8476935
           }
         ],
-        "inflowSubtotal": 47313461,
-        "outflowSubtotal": 46367192
+        "inflowSubtotal": 65784115,
+        "outflowSubtotal": 63114895
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 4841325,
-            "outflow": 4602934
+            "inflow": 5353561,
+            "outflow": 5026475
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 5226733,
-            "outflow": 5357099
+            "inflow": 6940932,
+            "outflow": 5552939
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 5360314,
-            "outflow": 5269198
+            "inflow": 6153498,
+            "outflow": 6236953
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 5290241,
-            "outflow": 5340527
+            "inflow": 6995218,
+            "outflow": 6589168
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 5394633,
-            "outflow": 5221545
+            "inflow": 6960671,
+            "outflow": 6682150
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 5232369,
-            "outflow": 4927399
+            "inflow": 6602134,
+            "outflow": 6377472
           }
         ],
-        "inflowSubtotal": 31345615,
-        "outflowSubtotal": 30718702
+        "inflowSubtotal": 39006014,
+        "outflowSubtotal": 36465157
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 5373563,
-            "outflow": 4632577
+            "inflow": 4066289,
+            "outflow": 3906344
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4685621,
-            "outflow": 4862377
+            "inflow": 3702605,
+            "outflow": 3775705
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4672194,
-            "outflow": 4909381
+            "inflow": 5092724,
+            "outflow": 4215235
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4607310,
-            "outflow": 4728529
+            "inflow": 4749321,
+            "outflow": 4411335
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4599354,
-            "outflow": 4462337
+            "inflow": 3825295,
+            "outflow": 4059172
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4776749,
-            "outflow": 4545294
+            "inflow": 5305939,
+            "outflow": 4264708
           }
         ],
-        "inflowSubtotal": 28714791,
-        "outflowSubtotal": 28140495
+        "inflowSubtotal": 26742173,
+        "outflowSubtotal": 24632499
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 3473546,
-            "outflow": 3492250
+            "inflow": 1967576,
+            "outflow": 3099077
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 3769774,
-            "outflow": 3619197
+            "inflow": 3107269,
+            "outflow": 2410706
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 3570434,
-            "outflow": 3411710
+            "inflow": 3043092,
+            "outflow": 2808507
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 3717227,
-            "outflow": 3611304
+            "inflow": 3215708,
+            "outflow": 2541888
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 3618191,
-            "outflow": 3511770
+            "inflow": 2524259,
+            "outflow": 2585093
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 3666407,
-            "outflow": 3733036
+            "inflow": 2975563,
+            "outflow": 2463512
           }
         ],
-        "inflowSubtotal": 21815579,
-        "outflowSubtotal": 21379267
+        "inflowSubtotal": 16833467,
+        "outflowSubtotal": 15908783
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 30000000,
-        "outflowSubtotal": 29400000
+        "inflowSubtotal": 38947439,
+        "outflowSubtotal": 34254624
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 20000000,
-        "outflowSubtotal": 19600000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 26369397,
+        "outflowSubtotal": 24649796
       }
-    ]
+    ],
+    "revenue": {
+      "total": 330000000,
+      "careServices": 264683164,
+      "nonInsurance": 65316836,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 116317395,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 12547081
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 16903706
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 13555985
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 16559391
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 16435564
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 11678329
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 15836472
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 12800867
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 65784115,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 9696857
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 7728281
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 9172076
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 6690252
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 6762794
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 8093832
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 9995271
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 7644752
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 39006014,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 5353561
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 6940932
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 6153498
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 6995218
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 6960671
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 6602134
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 26742173,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 4066289
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 3702605
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 5092724
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 4749321
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 3825295
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 5305939
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16833467,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 1967576
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 3107269
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 3043092
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 3215708
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2524259
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2975563
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 38947439,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 26369397,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 312808299,
+      "personnel": 185717265,
+      "outsourcing": 42472652,
+      "rent": 27883282,
+      "utilities": 10761563,
+      "capex": 0,
+      "loanRepayment": 20160143,
+      "other": 25813394,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 113782545
+        },
+        {
+          "service": "デイサービス",
+          "amount": 63114895
+        },
+        {
+          "service": "訪問介護",
+          "amount": 36465157
+        },
+        {
+          "service": "訪問看護",
+          "amount": 24632499
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 15908783
+        },
+        {
+          "service": "不動産",
+          "amount": 34254624
+        },
+        {
+          "service": "福祉用具",
+          "amount": 24649796
+        }
+      ]
+    },
+    "operatingProfit": 17191701,
+    "operatingMargin": 5.2
   },
   {
     "month": "2026-07",
-    "inflowTotal": 245000000,
-    "outflowTotal": 240000000,
-    "net": 5000000,
-    "monthEndBalance": 240000000,
+    "inflowTotal": 320000000,
+    "outflowTotal": 302395126,
+    "net": 17604874,
+    "monthEndBalance": 297047626,
     "status": "safe",
-    "mainCause": "安定推移",
+    "mainCause": "夏季の光熱費増加",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8361435,
-            "outflow": 8239908
+            "inflow": 12675997,
+            "outflow": 13076657
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 7990202,
-            "outflow": 7879625
+            "inflow": 18728061,
+            "outflow": 14725322
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8038450,
-            "outflow": 8183733
+            "inflow": 11795996,
+            "outflow": 14024775
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 8231843,
-            "outflow": 8443818
+            "inflow": 14660212,
+            "outflow": 13105274
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 8178369,
-            "outflow": 7830991
+            "inflow": 12794404,
+            "outflow": 13464700
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 8652064,
-            "outflow": 8061806
+            "inflow": 12806556,
+            "outflow": 13842823
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8458361,
-            "outflow": 7974676
+            "inflow": 10591703,
+            "outflow": 14259194
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 8243077,
-            "outflow": 8189168
+            "inflow": 17753642,
+            "outflow": 12509003
           }
         ],
-        "inflowSubtotal": 66153801,
-        "outflowSubtotal": 64803725
+        "inflowSubtotal": 111806571,
+        "outflowSubtotal": 109007748
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 5713591,
-            "outflow": 6294633
+            "inflow": 9797334,
+            "outflow": 6875228
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 5812407,
-            "outflow": 5692580
+            "inflow": 8737952,
+            "outflow": 8036032
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6183825,
-            "outflow": 5800988
+            "inflow": 6275987,
+            "outflow": 7160311
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5959283,
-            "outflow": 6049177
+            "inflow": 7620378,
+            "outflow": 7093725
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 6165963,
-            "outflow": 5939655
+            "inflow": 7164764,
+            "outflow": 7717387
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 6324090,
-            "outflow": 5657744
+            "inflow": 8311358,
+            "outflow": 8379081
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 6126323,
-            "outflow": 6143940
+            "inflow": 8554729,
+            "outflow": 7704286
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 6327116,
-            "outflow": 6041787
+            "inflow": 7537840,
+            "outflow": 8290255
           }
         ],
-        "inflowSubtotal": 48612598,
-        "outflowSubtotal": 47620504
+        "inflowSubtotal": 64000342,
+        "outflowSubtotal": 61256305
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 5107432,
-            "outflow": 4977426
+            "inflow": 5853194,
+            "outflow": 5268981
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 4897221,
-            "outflow": 4651178
+            "inflow": 8312214,
+            "outflow": 5717965
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 4725887,
-            "outflow": 4674642
+            "inflow": 5642983,
+            "outflow": 6400374
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 4911197,
-            "outflow": 4823217
+            "inflow": 6409256,
+            "outflow": 5988272
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 4711841,
-            "outflow": 4967013
+            "inflow": 6816258,
+            "outflow": 6378496
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 4966887,
-            "outflow": 4628612
+            "inflow": 5799929,
+            "outflow": 6306460
           }
         ],
-        "inflowSubtotal": 29320465,
-        "outflowSubtotal": 28722088
+        "inflowSubtotal": 38833834,
+        "outflowSubtotal": 36060548
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4482676,
-            "outflow": 4424531
+            "inflow": 3940976,
+            "outflow": 3517425
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4401716,
-            "outflow": 4286490
+            "inflow": 3947525,
+            "outflow": 3644263
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4209758,
-            "outflow": 4097522
+            "inflow": 4894762,
+            "outflow": 4313648
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4168185,
-            "outflow": 4258689
+            "inflow": 3313780,
+            "outflow": 3664467
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4463832,
-            "outflow": 4261491
+            "inflow": 4861333,
+            "outflow": 4316497
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4409137,
-            "outflow": 4273207
+            "inflow": 4136614,
+            "outflow": 4232512
           }
         ],
-        "inflowSubtotal": 26135304,
-        "outflowSubtotal": 25601930
+        "inflowSubtotal": 25094990,
+        "outflowSubtotal": 23688812
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4131184,
-            "outflow": 4099181
+            "inflow": 2266588,
+            "outflow": 1772321
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4110745,
-            "outflow": 4162781
+            "inflow": 2724968,
+            "outflow": 2704040
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4303173,
-            "outflow": 4137272
+            "inflow": 2913497,
+            "outflow": 2697786
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 4380440,
-            "outflow": 4210760
+            "inflow": 3006084,
+            "outflow": 2617512
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4368274,
-            "outflow": 4279937
+            "inflow": 1912029,
+            "outflow": 2400983
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4484016,
-            "outflow": 4361822
+            "inflow": 2788630,
+            "outflow": 2610650
           }
         ],
-        "inflowSubtotal": 25777832,
-        "outflowSubtotal": 25251753
+        "inflowSubtotal": 15611796,
+        "outflowSubtotal": 14803292
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 29400000,
-        "outflowSubtotal": 28800000
+        "inflowSubtotal": 38983715,
+        "outflowSubtotal": 33822897
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 19600000,
-        "outflowSubtotal": 19200000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 25668752,
+        "outflowSubtotal": 23755524
       }
-    ]
+    ],
+    "revenue": {
+      "total": 320000000,
+      "careServices": 255347533,
+      "nonInsurance": 64652467,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 111806571,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 12675997
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 18728061
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 11795996
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 14660212
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 12794404
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 12806556
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 10591703
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 17753642
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 64000342,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 9797334
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 8737952
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 6275987
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 7620378
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 7164764
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 8311358
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 8554729
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 7537840
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 38833834,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 5853194
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 8312214
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 5642983
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 6409256
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 6816258
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 5799929
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 25094990,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 3940976
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 3947525
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4894762
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 3313780
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 4861333
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4136614
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 15611796,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2266588
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 2724968
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2913497
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 3006084
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 1912029
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2788630
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 38983715,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 25668752,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 302395126,
+      "personnel": 175705042,
+      "outsourcing": 42827572,
+      "rent": 28178276,
+      "utilities": 14632544,
+      "capex": 0,
+      "loanRepayment": 20189937,
+      "other": 20861755,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 109007748
+        },
+        {
+          "service": "デイサービス",
+          "amount": 61256305
+        },
+        {
+          "service": "訪問介護",
+          "amount": 36060548
+        },
+        {
+          "service": "訪問看護",
+          "amount": 23688812
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 14803292
+        },
+        {
+          "service": "不動産",
+          "amount": 33822897
+        },
+        {
+          "service": "福祉用具",
+          "amount": 23755524
+        }
+      ]
+    },
+    "operatingProfit": 17604874,
+    "operatingMargin": 5.5
   },
   {
     "month": "2026-08",
-    "inflowTotal": 260000000,
-    "outflowTotal": 250000000,
-    "net": 10000000,
-    "monthEndBalance": 250000000,
+    "inflowTotal": 350000000,
+    "outflowTotal": 331699247,
+    "net": 18300753,
+    "monthEndBalance": 315348379,
     "status": "safe",
-    "mainCause": "期末で入金集中",
+    "mainCause": "期末入金集中で売上好調",
     "breakdownByService": [
       {
         "service": "老人ホーム",
         "sites": [
           {
             "siteId": "老人ホーム_01",
-            "inflow": 8786716,
-            "outflow": 8921747
+            "inflow": 19149874,
+            "outflow": 15870598
           },
           {
             "siteId": "老人ホーム_02",
-            "inflow": 9147257,
-            "outflow": 8928610
+            "inflow": 11588426,
+            "outflow": 15115332
           },
           {
             "siteId": "老人ホーム_03",
-            "inflow": 8821796,
-            "outflow": 8771300
+            "inflow": 12728859,
+            "outflow": 15053661
           },
           {
             "siteId": "老人ホーム_04",
-            "inflow": 9142999,
-            "outflow": 8638845
+            "inflow": 10831128,
+            "outflow": 14923204
           },
           {
             "siteId": "老人ホーム_05",
-            "inflow": 9636446,
-            "outflow": 8793452
+            "inflow": 18640378,
+            "outflow": 13237435
           },
           {
             "siteId": "老人ホーム_06",
-            "inflow": 9660999,
-            "outflow": 9060833
+            "inflow": 15706241,
+            "outflow": 15478449
           },
           {
             "siteId": "老人ホーム_07",
-            "inflow": 8981862,
-            "outflow": 9012470
+            "inflow": 18922325,
+            "outflow": 13888016
           },
           {
             "siteId": "老人ホーム_08",
-            "inflow": 9495769,
-            "outflow": 8712977
+            "inflow": 12615660,
+            "outflow": 13543580
           }
         ],
-        "inflowSubtotal": 73673844,
-        "outflowSubtotal": 70840234
+        "inflowSubtotal": 120182891,
+        "outflowSubtotal": 117110275
       },
       {
         "service": "デイサービス",
         "sites": [
           {
             "siteId": "デイサービス_01",
-            "inflow": 6423374,
-            "outflow": 6081465
+            "inflow": 6554889,
+            "outflow": 9965004
           },
           {
             "siteId": "デイサービス_02",
-            "inflow": 5661097,
-            "outflow": 5654600
+            "inflow": 10608849,
+            "outflow": 7719822
           },
           {
             "siteId": "デイサービス_03",
-            "inflow": 6201804,
-            "outflow": 5742557
+            "inflow": 11064709,
+            "outflow": 8896815
           },
           {
             "siteId": "デイサービス_04",
-            "inflow": 5962351,
-            "outflow": 5973666
+            "inflow": 7828540,
+            "outflow": 7953933
           },
           {
             "siteId": "デイサービス_05",
-            "inflow": 5946905,
-            "outflow": 5778578
+            "inflow": 8394049,
+            "outflow": 7968793
           },
           {
             "siteId": "デイサービス_06",
-            "inflow": 5901382,
-            "outflow": 5541683
+            "inflow": 6962929,
+            "outflow": 9073459
           },
           {
             "siteId": "デイサービス_07",
-            "inflow": 5717708,
-            "outflow": 5471950
+            "inflow": 11261235,
+            "outflow": 8159073
           },
           {
             "siteId": "デイサービス_08",
-            "inflow": 5794104,
-            "outflow": 5533122
+            "inflow": 7840129,
+            "outflow": 7853218
           }
         ],
-        "inflowSubtotal": 47608725,
-        "outflowSubtotal": 45777621
+        "inflowSubtotal": 70515329,
+        "outflowSubtotal": 67590117
       },
       {
         "service": "訪問介護",
         "sites": [
           {
             "siteId": "訪問介護_01",
-            "inflow": 5929248,
-            "outflow": 5148581
+            "inflow": 7180616,
+            "outflow": 8120044
           },
           {
             "siteId": "訪問介護_02",
-            "inflow": 5224361,
-            "outflow": 5200465
+            "inflow": 5469373,
+            "outflow": 5980808
           },
           {
             "siteId": "訪問介護_03",
-            "inflow": 5213808,
-            "outflow": 5049957
+            "inflow": 8888405,
+            "outflow": 7117204
           },
           {
             "siteId": "訪問介護_04",
-            "inflow": 5305016,
-            "outflow": 5430417
+            "inflow": 5635862,
+            "outflow": 6169221
           },
           {
             "siteId": "訪問介護_05",
-            "inflow": 5381232,
-            "outflow": 5053777
+            "inflow": 7011926,
+            "outflow": 6149702
           },
           {
             "siteId": "訪問介護_06",
-            "inflow": 5334818,
-            "outflow": 5259575
+            "inflow": 7950316,
+            "outflow": 6309969
           }
         ],
-        "inflowSubtotal": 32388483,
-        "outflowSubtotal": 31142772
+        "inflowSubtotal": 42136498,
+        "outflowSubtotal": 39846948
       },
       {
         "service": "訪問看護",
         "sites": [
           {
             "siteId": "訪問看護_01",
-            "inflow": 4429272,
-            "outflow": 3937387
+            "inflow": 5204896,
+            "outflow": 5041538
           },
           {
             "siteId": "訪問看護_02",
-            "inflow": 4417763,
-            "outflow": 4410266
+            "inflow": 5757690,
+            "outflow": 4509173
           },
           {
             "siteId": "訪問看護_03",
-            "inflow": 4182124,
-            "outflow": 4343747
+            "inflow": 4321845,
+            "outflow": 3954137
           },
           {
             "siteId": "訪問看護_04",
-            "inflow": 4617051,
-            "outflow": 4259496
+            "inflow": 5202522,
+            "outflow": 3944596
           },
           {
             "siteId": "訪問看護_05",
-            "inflow": 4564544,
-            "outflow": 4368383
+            "inflow": 3600707,
+            "outflow": 4621816
           },
           {
             "siteId": "訪問看護_06",
-            "inflow": 4192788,
-            "outflow": 4068742
+            "inflow": 4310284,
+            "outflow": 4139492
           }
         ],
-        "inflowSubtotal": 26403542,
-        "outflowSubtotal": 25388021
+        "inflowSubtotal": 28397944,
+        "outflowSubtotal": 26210752
       },
       {
         "service": "訪問リハビリ",
         "sites": [
           {
             "siteId": "訪問リハビリ_01",
-            "inflow": 4749375,
-            "outflow": 4192925
+            "inflow": 2402223,
+            "outflow": 2957984
           },
           {
             "siteId": "訪問リハビリ_02",
-            "inflow": 4499912,
-            "outflow": 4447213
+            "inflow": 3143045,
+            "outflow": 2628639
           },
           {
             "siteId": "訪問リハビリ_03",
-            "inflow": 4552770,
-            "outflow": 4612718
+            "inflow": 2988871,
+            "outflow": 2560117
           },
           {
             "siteId": "訪問リハビリ_04",
-            "inflow": 4860497,
-            "outflow": 4678683
+            "inflow": 4020233,
+            "outflow": 2947767
           },
           {
             "siteId": "訪問リハビリ_05",
-            "inflow": 4583876,
-            "outflow": 4507590
+            "inflow": 2276379,
+            "outflow": 2826502
           },
           {
             "siteId": "訪問リハビリ_06",
-            "inflow": 4678976,
-            "outflow": 4412223
+            "inflow": 2917535,
+            "outflow": 2949986
           }
         ],
-        "inflowSubtotal": 27925406,
-        "outflowSubtotal": 26851352
+        "inflowSubtotal": 17748286,
+        "outflowSubtotal": 16870995
       },
       {
-        "service": "不動産事業",
+        "service": "不動産",
         "sites": [],
-        "inflowSubtotal": 31200000,
-        "outflowSubtotal": 30000000
+        "inflowSubtotal": 42410528,
+        "outflowSubtotal": 37203503
       },
       {
-        "service": "福祉用具事業",
+        "service": "福祉用具",
         "sites": [],
-        "inflowSubtotal": 20800000,
-        "outflowSubtotal": 20000000
-      },
-      {
-        "service": "その他",
-        "sites": [],
-        "inflowSubtotal": 0,
-        "outflowSubtotal": 0
+        "inflowSubtotal": 28608524,
+        "outflowSubtotal": 26866657
       }
-    ]
+    ],
+    "revenue": {
+      "total": 350000000,
+      "careServices": 278980948,
+      "nonInsurance": 71019052,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 120182891,
+          "sites": [
+            {
+              "siteId": "老人ホーム_01",
+              "amount": 19149874
+            },
+            {
+              "siteId": "老人ホーム_02",
+              "amount": 11588426
+            },
+            {
+              "siteId": "老人ホーム_03",
+              "amount": 12728859
+            },
+            {
+              "siteId": "老人ホーム_04",
+              "amount": 10831128
+            },
+            {
+              "siteId": "老人ホーム_05",
+              "amount": 18640378
+            },
+            {
+              "siteId": "老人ホーム_06",
+              "amount": 15706241
+            },
+            {
+              "siteId": "老人ホーム_07",
+              "amount": 18922325
+            },
+            {
+              "siteId": "老人ホーム_08",
+              "amount": 12615660
+            }
+          ]
+        },
+        {
+          "service": "デイサービス",
+          "amount": 70515329,
+          "sites": [
+            {
+              "siteId": "デイサービス_01",
+              "amount": 6554889
+            },
+            {
+              "siteId": "デイサービス_02",
+              "amount": 10608849
+            },
+            {
+              "siteId": "デイサービス_03",
+              "amount": 11064709
+            },
+            {
+              "siteId": "デイサービス_04",
+              "amount": 7828540
+            },
+            {
+              "siteId": "デイサービス_05",
+              "amount": 8394049
+            },
+            {
+              "siteId": "デイサービス_06",
+              "amount": 6962929
+            },
+            {
+              "siteId": "デイサービス_07",
+              "amount": 11261235
+            },
+            {
+              "siteId": "デイサービス_08",
+              "amount": 7840129
+            }
+          ]
+        },
+        {
+          "service": "訪問介護",
+          "amount": 42136498,
+          "sites": [
+            {
+              "siteId": "訪問介護_01",
+              "amount": 7180616
+            },
+            {
+              "siteId": "訪問介護_02",
+              "amount": 5469373
+            },
+            {
+              "siteId": "訪問介護_03",
+              "amount": 8888405
+            },
+            {
+              "siteId": "訪問介護_04",
+              "amount": 5635862
+            },
+            {
+              "siteId": "訪問介護_05",
+              "amount": 7011926
+            },
+            {
+              "siteId": "訪問介護_06",
+              "amount": 7950316
+            }
+          ]
+        },
+        {
+          "service": "訪問看護",
+          "amount": 28397944,
+          "sites": [
+            {
+              "siteId": "訪問看護_01",
+              "amount": 5204896
+            },
+            {
+              "siteId": "訪問看護_02",
+              "amount": 5757690
+            },
+            {
+              "siteId": "訪問看護_03",
+              "amount": 4321845
+            },
+            {
+              "siteId": "訪問看護_04",
+              "amount": 5202522
+            },
+            {
+              "siteId": "訪問看護_05",
+              "amount": 3600707
+            },
+            {
+              "siteId": "訪問看護_06",
+              "amount": 4310284
+            }
+          ]
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 17748286,
+          "sites": [
+            {
+              "siteId": "訪問リハビリ_01",
+              "amount": 2402223
+            },
+            {
+              "siteId": "訪問リハビリ_02",
+              "amount": 3143045
+            },
+            {
+              "siteId": "訪問リハビリ_03",
+              "amount": 2988871
+            },
+            {
+              "siteId": "訪問リハビリ_04",
+              "amount": 4020233
+            },
+            {
+              "siteId": "訪問リハビリ_05",
+              "amount": 2276379
+            },
+            {
+              "siteId": "訪問リハビリ_06",
+              "amount": 2917535
+            }
+          ]
+        },
+        {
+          "service": "不動産",
+          "amount": 42410528,
+          "sites": []
+        },
+        {
+          "service": "福祉用具",
+          "amount": 28608524,
+          "sites": []
+        }
+      ]
+    },
+    "expenses": {
+      "total": 331699247,
+      "personnel": 188383178,
+      "outsourcing": 41692690,
+      "rent": 27346345,
+      "utilities": 15586779,
+      "capex": 0,
+      "loanRepayment": 22210802,
+      "other": 36479453,
+      "byService": [
+        {
+          "service": "老人ホーム",
+          "amount": 117110275
+        },
+        {
+          "service": "デイサービス",
+          "amount": 67590117
+        },
+        {
+          "service": "訪問介護",
+          "amount": 39846948
+        },
+        {
+          "service": "訪問看護",
+          "amount": 26210752
+        },
+        {
+          "service": "訪問リハビリ",
+          "amount": 16870995
+        },
+        {
+          "service": "不動産",
+          "amount": 37203503
+        },
+        {
+          "service": "福祉用具",
+          "amount": 26866657
+        }
+      ]
+    },
+    "operatingProfit": 18300753,
+    "operatingMargin": 5.2
   }
 ]

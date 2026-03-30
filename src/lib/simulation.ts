@@ -66,3 +66,21 @@ export function formatMan(amount: number): string {
 export function formatYen(amount: number): string {
   return '¥' + amount.toLocaleString('ja-JP');
 }
+
+export function formatAmount(amount: number): string {
+  const abs = Math.abs(amount);
+  const sign = amount < 0 ? '-' : '';
+  const oku = Math.floor(abs / 100000000);
+  const man = Math.round((abs % 100000000) / 10000);
+  if (oku > 0) {
+    return `${sign}${oku}億${man.toLocaleString()}万円`;
+  }
+  if (man >= 100) {
+    return `${sign}${man.toLocaleString()}万円`;
+  }
+  return `${sign}¥${abs.toLocaleString()}`;
+}
+
+export function formatPercent(value: number): string {
+  return `${value >= 0 ? '+' : ''}${value.toFixed(1)}%`;
+}
