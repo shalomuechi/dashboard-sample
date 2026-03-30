@@ -450,7 +450,11 @@
       ]
     },
     "operatingProfit": 20933004,
-    "operatingMargin": 6.5
+    "operatingMargin": 6.5,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2025-10",
@@ -903,7 +907,11 @@
       ]
     },
     "operatingProfit": 18165629,
-    "operatingMargin": 5.3
+    "operatingMargin": 5.3,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2025-11",
@@ -1356,7 +1364,11 @@
       ]
     },
     "operatingProfit": 17135598,
-    "operatingMargin": 5.2
+    "operatingMargin": 5.2,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2025-12",
@@ -1809,7 +1821,11 @@
       ]
     },
     "operatingProfit": -83746775,
-    "operatingMargin": -27.9
+    "operatingMargin": -27.9,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-01",
@@ -2262,7 +2278,11 @@
       ]
     },
     "operatingProfit": -34760735,
-    "operatingMargin": -12.4
+    "operatingMargin": -12.4,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-02",
@@ -2715,7 +2735,11 @@
       ]
     },
     "operatingProfit": 14980050,
-    "operatingMargin": 5.5
+    "operatingMargin": 5.5,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-03",
@@ -3168,7 +3192,11 @@
       ]
     },
     "operatingProfit": 18687970,
-    "operatingMargin": 5.3
+    "operatingMargin": 5.3,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-04",
@@ -3621,7 +3649,11 @@
       ]
     },
     "operatingProfit": 20957341,
-    "operatingMargin": 5.8
+    "operatingMargin": 5.8,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-05",
@@ -4074,7 +4106,11 @@
       ]
     },
     "operatingProfit": 19898969,
-    "operatingMargin": 5.9
+    "operatingMargin": 5.9,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-06",
@@ -4527,7 +4563,11 @@
       ]
     },
     "operatingProfit": 17191701,
-    "operatingMargin": 5.2
+    "operatingMargin": 5.2,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-07",
@@ -4980,7 +5020,11 @@
       ]
     },
     "operatingProfit": 17604874,
-    "operatingMargin": 5.5
+    "operatingMargin": 5.5,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   },
   {
     "month": "2026-08",
@@ -5433,6 +5477,10 @@
       ]
     },
     "operatingProfit": 18300753,
-    "operatingMargin": 5.2
+    "operatingMargin": 5.2,
+    "budget": {
+      "revenue": 333000000,
+      "expenses": 319680000
+    }
   }
 ]

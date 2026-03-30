@@ -83,6 +83,10 @@ export interface MonthlySummary {
   expenses: Expenses;
   operatingProfit: number;
   operatingMargin: number;
+  budget: {
+    revenue: number;
+    expenses: number;
+  };
 }
 
 // 予測

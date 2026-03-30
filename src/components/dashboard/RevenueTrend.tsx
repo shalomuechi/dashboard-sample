@@ -1,8 +1,8 @@
 'use client';
 
 import {
-  BarChart, Bar, XAxis, YAxis, Tooltip, Legend,
-  ResponsiveContainer, CartesianGrid
+  ComposedChart, Bar, Line, XAxis, YAxis, Tooltip, Legend,
+  ResponsiveContainer, CartesianGrid, Cell
 } from 'recharts';
 import type { MonthlySummary } from '@/lib/types';
 import { formatAmount } from '@/lib/simulation';
@@ -11,6 +11,8 @@ import styles from './RevenueTrend.module.css';
 interface RevenueTrendProps {
   monthlySummary: MonthlySummary[];
   onMonthClick: (month: string) => void;
+  highlightedMonth?: string | null;
+  onMonthHover?: (month: string | null) => void;
 }
 
 interface TooltipPayload {
@@ -34,7 +36,7 @@ function CustomTooltip({ active, payload }: TooltipPayload) {
   );
 }
 
-export default function RevenueTrend({ monthlySummary, onMonthClick }: RevenueTrendProps) {
+export default function RevenueTrend({ monthlySummary, onMonthClick, highlightedMonth, onMonthHover }: RevenueTrendProps) {
   const data = monthlySummary.map((m) => {
     const mm = m.month.slice(5);
     return {
@@ -42,6 +44,7 @@ export default function RevenueTrend({ monthlySummary, onMonthClick }: RevenueTr
       fullMonth: m.month,
       介護事業: m.revenue.careServices,
       保険外事業: m.revenue.nonInsurance,
+      予算: m.budget.revenue,
     };
   });
 
@@ -50,21 +53,36 @@ export default function RevenueTrend({ monthlySummary, onMonthClick }: RevenueTr
       <h3 className={styles.title}>売上推移</h3>
       <div className={styles.chartWrapper}>
         <ResponsiveContainer width="100%" height={200}>
-          <BarChart
+          <ComposedChart
             data={data}
             onClick={(e) => {
               const payload = (e as { activePayload?: { payload: { fullMonth: string } }[] })?.activePayload?.[0]?.payload;
               if (payload) onMonthClick(payload.fullMonth);
             }}
+            onMouseMove={(state: any) => {
+              if (state?.activePayload?.[0]?.payload?.fullMonth) {
+                onMonthHover?.(state.activePayload[0].payload.fullMonth);
+              }
+            }}
+            onMouseLeave={() => onMonthHover?.(null)}
           >
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
             <YAxis tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
             <Tooltip content={<CustomTooltip />} />
             <Legend />
-            <Bar dataKey="介護事業" stackId="revenue" fill="#6366f1" />
-            <Bar dataKey="保険外事業" stackId="revenue" fill="#f97316" />
-          </BarChart>
+            <Bar dataKey="介護事業" stackId="revenue" fill="#6366f1">
+              {data.map((entry, i) => (
+                <Cell key={i} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
+              ))}
+            </Bar>
+            <Bar dataKey="保険外事業" stackId="revenue" fill="#f97316">
+              {data.map((entry, i) => (
+                <Cell key={i} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
+              ))}
+            </Bar>
+            <Line type="monotone" dataKey="予算" stroke="#94a3b8" strokeDasharray="6 3" strokeWidth={1.5} dot={false} />
+          </ComposedChart>
         </ResponsiveContainer>
       </div>
     </div>

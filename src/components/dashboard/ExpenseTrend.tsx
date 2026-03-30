@@ -1,8 +1,8 @@
 'use client';
 
 import {
-  BarChart, Bar, XAxis, YAxis, Tooltip, Legend,
-  ResponsiveContainer, CartesianGrid
+  ComposedChart, Bar, Line, XAxis, YAxis, Tooltip, Legend,
+  ResponsiveContainer, CartesianGrid, Cell
 } from 'recharts';
 import type { MonthlySummary } from '@/lib/types';
 import { formatAmount } from '@/lib/simulation';
@@ -11,6 +11,8 @@ import styles from './ExpenseTrend.module.css';
 interface ExpenseTrendProps {
   monthlySummary: MonthlySummary[];
   onMonthClick: (month: string) => void;
+  highlightedMonth?: string | null;
+  onMonthHover?: (month: string | null) => void;
 }
 
 const EXPENSE_ITEMS = [
@@ -46,7 +48,7 @@ function CustomTooltip({ active, payload }: TooltipPayload) {
   );
 }
 
-export default function ExpenseTrend({ monthlySummary, onMonthClick }: ExpenseTrendProps) {
+export default function ExpenseTrend({ monthlySummary, onMonthClick, highlightedMonth, onMonthHover }: ExpenseTrendProps) {
   const data = monthlySummary.map((m) => {
     const mm = m.month.slice(5);
     return {
@@ -59,6 +61,7 @@ export default function ExpenseTrend({ monthlySummary, onMonthClick }: ExpenseTr
       設備投資: m.expenses.capex,
       借入返済: m.expenses.loanRepayment,
       その他: m.expenses.other,
+      予算: m.budget.expenses,
     };
   });
 
@@ -67,12 +70,18 @@ export default function ExpenseTrend({ monthlySummary, onMonthClick }: ExpenseTr
       <h3 className={styles.title}>経費推移</h3>
       <div className={styles.chartWrapper}>
         <ResponsiveContainer width="100%" height={200}>
-          <BarChart
+          <ComposedChart
             data={data}
             onClick={(e) => {
               const payload = (e as { activePayload?: { payload: { fullMonth: string } }[] })?.activePayload?.[0]?.payload;
               if (payload) onMonthClick(payload.fullMonth);
             }}
+            onMouseMove={(state: any) => {
+              if (state?.activePayload?.[0]?.payload?.fullMonth) {
+                onMonthHover?.(state.activePayload[0].payload.fullMonth);
+              }
+            }}
+            onMouseLeave={() => onMonthHover?.(null)}
           >
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
@@ -80,9 +89,14 @@ export default function ExpenseTrend({ monthlySummary, onMonthClick }: ExpenseTr
             <Tooltip content={<CustomTooltip />} />
             <Legend />
             {EXPENSE_ITEMS.map((item) => (
-              <Bar key={item.key} dataKey={item.key} stackId="expenses" fill={item.color} />
+              <Bar key={item.key} dataKey={item.key} stackId="expenses" fill={item.color}>
+                {data.map((entry, i) => (
+                  <Cell key={i} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
+                ))}
+              </Bar>
             ))}
-          </BarChart>
+            <Line type="monotone" dataKey="予算" stroke="#94a3b8" strokeDasharray="6 3" strokeWidth={1.5} dot={false} />
+          </ComposedChart>
         </ResponsiveContainer>
       </div>
     </div>
