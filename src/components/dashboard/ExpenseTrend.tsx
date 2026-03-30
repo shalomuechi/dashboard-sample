@@ -62,6 +62,7 @@ export default function ExpenseTrend({ monthlySummary, onMonthClick, highlighted
       借入返済: m.expenses.loanRepayment,
       その他: m.expenses.other,
       予算: m.budget.expenses,
+      人件費率: Math.round((m.expenses.personnel / m.revenue.total) * 1000) / 10,
     };
   });
 
@@ -85,17 +86,19 @@ export default function ExpenseTrend({ monthlySummary, onMonthClick, highlighted
           >
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
-            <YAxis tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
+            <YAxis yAxisId="left" tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
+            <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 10, fill: 'var(--secondary)' }} tickFormatter={(v: number) => `${v}%`} width={40} domain={[40, 70]} />
             <Tooltip content={<CustomTooltip />} />
             <Legend />
             {EXPENSE_ITEMS.map((item) => (
-              <Bar key={item.key} dataKey={item.key} stackId="expenses" fill={item.color}>
+              <Bar key={item.key} yAxisId="left" dataKey={item.key} stackId="expenses" fill={item.color}>
                 {data.map((entry, i) => (
                   <Cell key={i} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
                 ))}
               </Bar>
             ))}
-            <Line type="monotone" dataKey="予算" stroke="#94a3b8" strokeDasharray="6 3" strokeWidth={1.5} dot={false} />
+            <Line yAxisId="left" type="monotone" dataKey="予算" stroke="#94a3b8" strokeDasharray="6 3" strokeWidth={1.5} dot={false} />
+            <Line yAxisId="right" type="monotone" dataKey="人件費率" stroke="#ef4444" strokeWidth={2} strokeDasharray="4 2" dot={{ r: 3, fill: '#ef4444' }} />
           </ComposedChart>
         </ResponsiveContainer>
       </div>

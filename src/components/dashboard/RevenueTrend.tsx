@@ -4,12 +4,13 @@ import {
   ComposedChart, Bar, Line, XAxis, YAxis, Tooltip, Legend,
   ResponsiveContainer, CartesianGrid, Cell
 } from 'recharts';
-import type { MonthlySummary } from '@/lib/types';
+import type { MonthlySummary, Parameters } from '@/lib/types';
 import { formatAmount } from '@/lib/simulation';
 import styles from './RevenueTrend.module.css';
 
 interface RevenueTrendProps {
   monthlySummary: MonthlySummary[];
+  params: Parameters;
   onMonthClick: (month: string) => void;
   highlightedMonth?: string | null;
   onMonthHover?: (month: string | null) => void;
@@ -36,8 +37,10 @@ function CustomTooltip({ active, payload }: TooltipPayload) {
   );
 }
 
-export default function RevenueTrend({ monthlySummary, onMonthClick, highlightedMonth, onMonthHover }: RevenueTrendProps) {
+export default function RevenueTrend({ monthlySummary, params, onMonthClick, highlightedMonth, onMonthHover }: RevenueTrendProps) {
+  let cumulative = 0;
   const data = monthlySummary.map((m) => {
+    cumulative += m.revenue.total;
     const mm = m.month.slice(5);
     return {
       month: `${mm}月`,
@@ -45,6 +48,7 @@ export default function RevenueTrend({ monthlySummary, onMonthClick, highlighted
       介護事業: m.revenue.careServices,
       保険外事業: m.revenue.nonInsurance,
       予算: m.budget.revenue,
+      達成率: Math.round((cumulative / params.targets.annualRevenue) * 100),
     };
   });
 
@@ -68,20 +72,22 @@ export default function RevenueTrend({ monthlySummary, onMonthClick, highlighted
           >
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
-            <YAxis tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
+            <YAxis yAxisId="left" tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
+            <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 10, fill: 'var(--secondary)' }} tickFormatter={(v: number) => `${v}%`} width={40} />
             <Tooltip content={<CustomTooltip />} />
             <Legend />
-            <Bar dataKey="介護事業" stackId="revenue" fill="#6366f1">
+            <Bar yAxisId="left" dataKey="介護事業" stackId="revenue" fill="#6366f1">
               {data.map((entry, i) => (
                 <Cell key={i} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
               ))}
             </Bar>
-            <Bar dataKey="保険外事業" stackId="revenue" fill="#f97316">
+            <Bar yAxisId="left" dataKey="保険外事業" stackId="revenue" fill="#f97316">
               {data.map((entry, i) => (
                 <Cell key={i} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
               ))}
             </Bar>
-            <Line type="monotone" dataKey="予算" stroke="#94a3b8" strokeDasharray="6 3" strokeWidth={1.5} dot={false} />
+            <Line yAxisId="left" type="monotone" dataKey="予算" stroke="#94a3b8" strokeDasharray="6 3" strokeWidth={1.5} dot={false} />
+            <Line yAxisId="right" type="monotone" dataKey="達成率" stroke="#6366f1" strokeWidth={2} dot={{ r: 3, fill: '#6366f1' }} />
           </ComposedChart>
         </ResponsiveContainer>
       </div>
