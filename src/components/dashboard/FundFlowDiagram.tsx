@@ -39,28 +39,31 @@ export function FundFlowDiagram({ current }: FundFlowDiagramProps) {
     outflows.sort((a, b) => b.amount - a.amount);
   }
 
-  const maxTotal = Math.max(current.revenue.total, current.expenses.total);
-  const barMaxHeight = 280;
+  const allAmounts = [...inflows.map(i => i.amount), ...outflows.map(o => o.amount)];
+  const maxAmount = Math.max(...allAmounts);
+  const maxBarWidth = 48;
+
+  function getBarWidth(amount: number): number {
+    return Math.max(6, (amount / maxAmount) * maxBarWidth);
+  }
 
   function renderColumn(items: FlowItem[], total: number, align: 'left' | 'right') {
     return items.map((item) => {
-      const height = Math.max(16, (item.amount / maxTotal) * barMaxHeight);
+      const barWidth = getBarWidth(item.amount);
       const pct = ((item.amount / total) * 100).toFixed(1);
       return (
-        <div key={item.label} className={styles.flowItem} style={{ height: `${height}px` }}>
-          <div
-            className={styles.flowBar}
-            style={{
-              background: item.color,
-              height: '100%',
-              borderRadius: align === 'left' ? '3px 0 0 3px' : '0 3px 3px 0',
-            }}
-          />
+        <div key={item.label} className={styles.flowItem}>
+          {align === 'left' && (
+            <div className={styles.flowBar} style={{ background: item.color, width: `${barWidth}px`, borderRadius: '3px 0 0 3px' }} />
+          )}
           <div className={`${styles.flowLabel} ${styles[align]}`}>
             <span className={styles.flowName}>{item.label}</span>
             <span className={styles.flowAmount}>{formatAmount(item.amount)}</span>
             <span className={styles.flowPct}>{pct}%</span>
           </div>
+          {align === 'right' && (
+            <div className={styles.flowBar} style={{ background: item.color, width: `${barWidth}px`, borderRadius: '0 3px 3px 0' }} />
+          )}
         </div>
       );
     });
@@ -79,9 +82,16 @@ export function FundFlowDiagram({ current }: FundFlowDiagramProps) {
         </div>
 
         <div className={styles.center}>
-          <div className={styles.arrow}>&rarr;</div>
+          <svg width="48" height="32" viewBox="0 0 48 32" className={styles.arrowSvg}>
+            <defs>
+              <marker id="arrowRight" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6" fill="var(--primary)" />
+              </marker>
+            </defs>
+            <line x1="4" y1="16" x2="38" y2="16" stroke="var(--primary)" strokeWidth="2" markerEnd="url(#arrowRight)" />
+          </svg>
           <div className={styles.balanceBox}>
-            <span className={styles.balanceLabel}>残高</span>
+            <span className={styles.balanceLabel}>月末残高</span>
             <span className={`${styles.balanceValue} ${styles[current.status]}`}>
               {formatAmount(current.monthEndBalance)}
             </span>
@@ -89,7 +99,14 @@ export function FundFlowDiagram({ current }: FundFlowDiagramProps) {
               純増減: {current.net >= 0 ? '+' : ''}{formatAmount(current.net)}
             </span>
           </div>
-          <div className={styles.arrow}>&rarr;</div>
+          <svg width="48" height="32" viewBox="0 0 48 32" className={styles.arrowSvg}>
+            <defs>
+              <marker id="arrowRight2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6" fill="var(--danger)" />
+              </marker>
+            </defs>
+            <line x1="4" y1="16" x2="38" y2="16" stroke="var(--danger)" strokeWidth="2" markerEnd="url(#arrowRight2)" />
+          </svg>
         </div>
 
         <div className={styles.column}>
