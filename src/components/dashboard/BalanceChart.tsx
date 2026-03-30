@@ -14,6 +14,8 @@ interface BalanceChartProps {
   forecastStatuses: Status[];
   params: Parameters;
   onMonthClick: (month: string) => void;
+  highlightedMonth?: string | null;
+  onMonthHover?: (month: string | null) => void;
 }
 
 const statusColor = { safe: '#10b981', caution: '#f59e0b', danger: '#ef4444' };
@@ -28,12 +30,13 @@ interface DotPayload {
   isForecast: boolean;
 }
 
-function CustomDot(props: { cx?: number; cy?: number; payload?: DotPayload }) {
-  const { cx = 0, cy = 0, payload } = props;
+function CustomDot(props: { cx?: number; cy?: number; payload?: DotPayload; highlightedMonth?: string | null }) {
+  const { cx = 0, cy = 0, payload, highlightedMonth } = props;
   if (!payload) return null;
 
   const color = statusColor[payload.status];
-  const size = payload.status === 'danger' ? 8 : payload.isCurrent ? 7 : 5;
+  const isHighlighted = highlightedMonth && payload.fullMonth === highlightedMonth;
+  const size = isHighlighted ? 9 : payload.status === 'danger' ? 8 : payload.isCurrent ? 7 : 5;
 
   if (payload.isMin) {
     return (
@@ -72,7 +75,7 @@ function CustomTooltip({ active, payload }: { active?: boolean; payload?: { payl
   );
 }
 
-export function BalanceChart({ monthlySummary, forecastBalances, forecastStatuses, params, onMonthClick }: BalanceChartProps) {
+export function BalanceChart({ monthlySummary, forecastBalances, forecastStatuses, params, onMonthClick, highlightedMonth, onMonthHover }: BalanceChartProps) {
   const currentIdx = monthlySummary.findIndex(m => m.month === params.currentMonth);
 
   // 実績の最小残高月を特定
@@ -123,6 +126,12 @@ export function BalanceChart({ monthlySummary, forecastBalances, forecastStatuse
                 onMonthClick(payload.fullMonth);
               }
             }}
+            onMouseMove={(state: any) => {
+              if (state?.activePayload?.[0]?.payload?.fullMonth) {
+                onMonthHover?.(state.activePayload[0].payload.fullMonth);
+              }
+            }}
+            onMouseLeave={() => onMonthHover?.(null)}
           >
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis
@@ -157,7 +166,7 @@ export function BalanceChart({ monthlySummary, forecastBalances, forecastStatuse
               dataKey="balance"
               stroke="var(--primary)"
               strokeWidth={2.5}
-              dot={<CustomDot />}
+              dot={<CustomDot highlightedMonth={highlightedMonth} />}
               activeDot={{ r: 8, cursor: 'pointer' }}
               connectNulls
             />

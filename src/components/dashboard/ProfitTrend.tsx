@@ -11,6 +11,8 @@ import styles from './ProfitTrend.module.css';
 interface ProfitTrendProps {
   monthlySummary: MonthlySummary[];
   onMonthClick: (month: string) => void;
+  highlightedMonth?: string | null;
+  onMonthHover?: (month: string | null) => void;
 }
 
 interface TooltipPayload {
@@ -33,7 +35,7 @@ function CustomTooltip({ active, payload }: TooltipPayload) {
   );
 }
 
-export default function ProfitTrend({ monthlySummary, onMonthClick }: ProfitTrendProps) {
+export default function ProfitTrend({ monthlySummary, onMonthClick, highlightedMonth, onMonthHover }: ProfitTrendProps) {
   const data = monthlySummary.map((m) => {
     const mm = m.month.slice(5);
     return {
@@ -55,6 +57,12 @@ export default function ProfitTrend({ monthlySummary, onMonthClick }: ProfitTren
               const payload = (e as { activePayload?: { payload: { fullMonth: string } }[] })?.activePayload?.[0]?.payload;
               if (payload) onMonthClick(payload.fullMonth);
             }}
+            onMouseMove={(state: any) => {
+              if (state?.activePayload?.[0]?.payload?.fullMonth) {
+                onMonthHover?.(state.activePayload[0].payload.fullMonth);
+              }
+            }}
+            onMouseLeave={() => onMonthHover?.(null)}
           >
             <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
             <XAxis dataKey="month" tick={{ fontSize: 12 }} />
@@ -63,7 +71,7 @@ export default function ProfitTrend({ monthlySummary, onMonthClick }: ProfitTren
             <ReferenceLine y={0} stroke="var(--secondary)" strokeDasharray="3 3" />
             <Bar dataKey="profit" name="営業利益">
               {data.map((entry, index) => (
-                <Cell key={index} fill={entry.profit >= 0 ? '#10b981' : '#ef4444'} />
+                <Cell key={index} fill={entry.profit >= 0 ? '#10b981' : '#ef4444'} opacity={!highlightedMonth || entry.fullMonth === highlightedMonth ? 1 : 0.3} />
               ))}
             </Bar>
           </BarChart>
