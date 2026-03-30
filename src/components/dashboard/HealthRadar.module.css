@@ -10,7 +10,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .title { font-size: 0.875rem; font-weight: 600; color: var(--foreground); }
@@ -18,22 +18,82 @@
 .score { display: flex; align-items: baseline; gap: 0.125rem; }
 .scoreValue { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
 .scoreLabel { font-size: 0.75rem; color: var(--secondary); }
+.scoreDiff { font-size: 0.75rem; font-weight: 600; margin-left: 0.375rem; }
+.up { color: var(--success); }
+.down { color: var(--danger); }
 
-.axes {
+/* タブ */
+.tabs {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  margin-top: 0.5rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--card-border);
+  gap: 2px;
+  margin-bottom: 0.75rem;
+  background: var(--background);
+  padding: 2px;
+  border-radius: var(--radius);
 }
 
-.axisItem { display: flex; align-items: center; gap: 0.375rem; }
-.axisName { font-size: 0.75rem; color: var(--secondary); }
-.axisValue { font-size: 0.875rem; font-weight: 700; }
+.tab {
+  flex: 1;
+  padding: 0.375rem 0.5rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: var(--secondary);
+  cursor: pointer;
+  border-radius: calc(var(--radius) - 2px);
+  transition: all 0.15s;
+}
+
+.tab:hover { color: var(--foreground); }
+.activeTab { background: var(--card-bg); color: var(--foreground); box-shadow: var(--shadow-sm); }
+
+/* レーダービュー */
+.radarView {}
+
+.axisScores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.axisItem { display: flex; align-items: center; gap: 0.25rem; }
+.axisDot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.axisName { font-size: 0.6875rem; color: var(--secondary); }
+.axisValue { font-size: 0.8125rem; font-weight: 700; }
 .good { color: var(--success); }
 .mid { color: var(--warning); }
 .bad { color: var(--danger); }
-.axisDiff { font-size: 0.6875rem; font-weight: 600; }
-.up { color: var(--success); }
-.down { color: var(--danger); }
+.axisDiff { font-size: 0.625rem; font-weight: 600; }
+
+/* 推移ビュー */
+.trendView {}
+
+.trendLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.trendLegendItem { display: flex; align-items: center; gap: 0.25rem; }
+.trendLegendDot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.trendLegendName { font-size: 0.625rem; color: var(--secondary); }
+
+/* 詳細ビュー */
+.detailView { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.detailItem {}
+
+.detailHeader { display: flex; align-items: center; gap: 0.375rem; margin-bottom: 0.25rem; }
+.detailDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.detailName { font-size: 0.75rem; font-weight: 600; color: var(--foreground); flex: 1; }
+.detailScore { font-size: 0.8125rem; font-weight: 700; }
+
+.detailBar { margin-bottom: 0.25rem; }
+.detailBarTrack { width: 100%; height: 6px; background: var(--background); border-radius: 3px; overflow: hidden; }
+.detailBarFill { height: 100%; border-radius: 3px; transition: width 0.3s; }
+
+.detailDesc { font-size: 0.6875rem; color: var(--foreground); margin-bottom: 0.125rem; }
+.detailBasis { font-size: 0.5625rem; color: var(--secondary); }

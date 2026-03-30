@@ -206,7 +206,7 @@ export function calculateHealthScore(
   monthlySummary: MonthlySummary[],
   currentMonth: string,
   params: Parameters
-): { current: HealthScore; previous: HealthScore | null } {
+): { current: HealthScore; previous: HealthScore | null; monthly: { month: string; score: HealthScore }[] } {
   function calc(m: MonthlySummary): HealthScore {
     const profitability = Math.round(Math.min(100, Math.max(0, m.operatingMargin * 16)));
     const safetyRatio = m.monthEndBalance / params.dangerThreshold;
@@ -236,5 +236,11 @@ export function calculateHealthScore(
   const current = calc(monthlySummary[currentIdx]);
   const previous = currentIdx > 0 ? calc(monthlySummary[currentIdx - 1]) : null;
 
-  return { current, previous };
+  // 全月分のスコアを計算
+  const monthly = monthlySummary.map(m => ({
+    month: m.month,
+    score: calc(m),
+  }));
+
+  return { current, previous, monthly };
 }

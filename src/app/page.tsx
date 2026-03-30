@@ -79,7 +79,7 @@ export default function DashboardPage() {
       <AiBriefing briefing={briefing} />
 
       <div className={styles.insightRow}>
-        <HealthRadar current={healthScore.current} previous={healthScore.previous} />
+        <HealthRadar current={healthScore.current} previous={healthScore.previous} monthlyScores={healthScore.monthly} />
       </div>
 
       <RiskTimeline
