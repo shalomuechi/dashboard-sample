@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.annualSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.annualControls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .annualControls { grid-template-columns: 1fr; }
+}
+
+.bigTxnRef {
+  scroll-margin-top: 100px;
+}

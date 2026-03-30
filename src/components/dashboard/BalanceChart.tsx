@@ -117,9 +117,10 @@ export function BalanceChart({ monthlySummary, forecastBalances, forecastStatuse
       <div className={styles.chartWrapper}>
         <ResponsiveContainer width="100%" height={380}>
           <ComposedChart data={chartData} margin={{ top: 20, right: 30, left: 20, bottom: 20 }}
-            onClick={(e: { activePayload?: { payload: DotPayload }[] }) => {
-              if (e?.activePayload?.[0]?.payload?.fullMonth) {
-                onMonthClick(e.activePayload[0].payload.fullMonth);
+            onClick={(e) => {
+              const payload = (e as { activePayload?: { payload: DotPayload }[] })?.activePayload?.[0]?.payload;
+              if (payload?.fullMonth) {
+                onMonthClick(payload.fullMonth);
               }
             }}
           >
