@@ -119,7 +119,17 @@ export function RiskTimeline({ monthlySummary, simResult, params, onMonthClick }
   return (
     <div className={styles.container}>
       <h3 className={styles.title}>経営ロードマップ</h3>
-      <div className={styles.timeline}>
+      <div className={styles.timelineWrapper}>
+        {/* 基準ライン（全月に共通で横断） */}
+        <div className={styles.referenceLines} style={{ height: '100px' }}>
+          <div className={styles.dangerRef} style={{ bottom: `${(params.dangerThreshold / maxBalance) * 100}%` }}>
+            <span className={styles.refLabel}>危険水準</span>
+          </div>
+          <div className={styles.cautionRef} style={{ bottom: `${(params.dangerThreshold * (1 + params.cautionBandPercent / 100) / maxBalance) * 100}%` }}>
+            <span className={styles.refLabel}>安全ライン</span>
+          </div>
+        </div>
+        <div className={styles.timeline}>
         {allMonths.map((m) => {
           const barHeight = maxBalance > 0 ? Math.max(8, (m.balance / maxBalance) * 100) : 8;
           return (
@@ -133,9 +143,6 @@ export function RiskTimeline({ monthlySummary, simResult, params, onMonthClick }
                   className={`${styles.bar} ${styles[m.status]}`}
                   style={{ height: `${barHeight}%` }}
                 />
-                {m.status === 'danger' && (
-                  <div className={styles.dangerLine} style={{ bottom: `${(params.dangerThreshold / maxBalance) * 100}%` }} />
-                )}
               </div>
               <div className={styles.labels}>
                 <div className={styles.monthLabel}>{m.label}</div>
@@ -157,6 +164,7 @@ export function RiskTimeline({ monthlySummary, simResult, params, onMonthClick }
             </div>
           );
         })}
+        </div>
       </div>
     </div>
   );

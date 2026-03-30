@@ -8,11 +8,56 @@
 
 .title { font-size: 0.875rem; font-weight: 600; color: var(--foreground); margin-bottom: 1rem; }
 
+/* タイムライン全体のラッパー（基準ラインを横断させるため） */
+.timelineWrapper {
+  position: relative;
+}
+
+/* 基準ライン（危険水準・安全ライン）: バーエリアに重ねて横断表示 */
+.referenceLines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.dangerRef {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1.5px dashed var(--danger);
+}
+
+.cautionRef {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1.5px dashed var(--warning);
+  opacity: 0.6;
+}
+
+.refLabel {
+  position: absolute;
+  right: 0;
+  top: -0.625rem;
+  font-size: 0.5rem;
+  font-weight: 600;
+  padding: 0 0.25rem;
+  background: var(--card-bg);
+}
+
+.dangerRef .refLabel { color: var(--danger); }
+.cautionRef .refLabel { color: var(--warning); }
+
 .timeline {
   display: flex;
   gap: 4px;
   overflow-x: auto;
   padding-bottom: 0.5rem;
+  position: relative;
+  z-index: 2;
 }
 
 .month {
@@ -55,14 +100,6 @@
 .bar.caution { background: var(--warning); }
 .bar.danger { background: var(--danger); }
 
-.dangerLine {
-  position: absolute;
-  left: 5%;
-  right: 5%;
-  height: 0;
-  border-top: 1.5px dashed var(--danger);
-}
-
 /* ラベルエリア: 固定高さで揃える */
 .labels {
   display: flex;
@@ -70,6 +107,8 @@
   align-items: center;
   min-height: 5.5rem;
   padding-top: 0.375rem;
+  border-top: 1px solid var(--card-border);
+  width: 100%;
 }
 
 .monthLabel { font-size: 0.6875rem; color: var(--secondary); }
