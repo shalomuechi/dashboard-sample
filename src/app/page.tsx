@@ -101,7 +101,7 @@ export default function DashboardPage() {
 
       <RevenueExpenseDonut current={currentMonth} />
 
-      <CashflowPipeline current={currentMonth} />
+      <CashflowPipeline current={currentMonth} monthlySummary={monthlySummary} />
 
       <FundFlowDiagram current={currentMonth} />
 

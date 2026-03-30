@@ -4,52 +4,88 @@
   border-radius: var(--radius);
   padding: 1.25rem;
   box-shadow: var(--shadow-sm);
-  position: relative;
 }
 
 .title { font-size: 0.875rem; font-weight: 600; color: var(--foreground); margin-bottom: 0.5rem; }
 
+.layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+.pipelineArea { overflow: hidden; }
+
 .svg { width: 100%; height: auto; }
 
-.svgLabelTop {
-  font-size: 11px;
-  font-weight: 600;
-  fill: var(--secondary);
-}
+.svgLabelTop { font-size: 11px; font-weight: 600; fill: var(--secondary); }
+.svgAmount { font-size: 13px; font-weight: 700; fill: var(--foreground); }
+.svgBranchLabel { font-size: 10px; font-weight: 600; fill: white; pointer-events: none; }
+.svgBranchAmount { font-size: 9px; font-weight: 500; fill: var(--secondary); pointer-events: none; }
 
-.svgAmount {
-  font-size: 13px;
-  font-weight: 700;
-  fill: var(--foreground);
-}
-
-.svgBranchLabel {
-  font-size: 10px;
-  font-weight: 600;
-  fill: white;
-  pointer-events: none;
-}
-
-.svgBranchAmount {
-  font-size: 9px;
-  font-weight: 500;
-  fill: var(--secondary);
-  pointer-events: none;
-}
-
-.detail {
-  position: absolute;
-  bottom: 0.75rem;
-  right: 0.75rem;
+/* 詳細パネル（右側） */
+.detailPanel {
+  border-left: 1px solid var(--card-border);
+  padding-left: 1rem;
+  min-height: 300px;
   display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.5rem 0.75rem;
-  background: var(--background);
-  border-radius: var(--radius);
-  border: 1px solid var(--card-border);
+  flex-direction: column;
 }
 
-.detailLabel { font-size: 0.8125rem; font-weight: 600; color: var(--foreground); }
-.detailAmount { font-size: 0.9375rem; font-weight: 700; color: var(--foreground); }
-.detailPct { font-size: 0.75rem; color: var(--secondary); }
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.placeholderText {
+  font-size: 0.8125rem;
+  color: var(--secondary);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.detailTitle {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 0.25rem;
+}
+
+.detailSubtitle {
+  font-size: 0.6875rem;
+  color: var(--secondary);
+  margin-bottom: 0.75rem;
+}
+
+.breakdownPanel { display: flex; flex-direction: column; }
+
+.breakdownList { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.breakdownItem { display: flex; flex-direction: column; gap: 0.125rem; }
+
+.breakdownHeader { display: flex; justify-content: space-between; align-items: baseline; }
+.breakdownName { font-size: 0.6875rem; font-weight: 500; color: var(--foreground); }
+.breakdownAmount { font-size: 0.6875rem; font-weight: 600; color: var(--foreground); }
+
+.breakdownBarBg {
+  width: 100%;
+  height: 6px;
+  background: var(--background);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.breakdownBar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.profitPanel { display: flex; flex-direction: column; }
