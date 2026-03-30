@@ -18,6 +18,7 @@ import { SimulationPanel } from '@/components/dashboard/SimulationPanel';
 import { MonthDetailModal } from '@/components/dashboard/MonthDetailModal';
 import { AiBriefing } from '@/components/dashboard/AiBriefing';
 import { HealthRadar } from '@/components/dashboard/HealthRadar';
+import { GoalTracker } from '@/components/dashboard/GoalTracker';
 import { RiskTimeline } from '@/components/dashboard/RiskTimeline';
 import { ServiceHeatmap } from '@/components/dashboard/ServiceHeatmap';
 import { getMonthlySummary, getParameters, getBigTransactions, getAccountBalances } from '@/lib/api';
@@ -98,6 +99,8 @@ export default function DashboardPage() {
         previous={previousMonth}
         status={currentMonth.status}
       />
+
+      <GoalTracker monthlySummary={monthlySummary} params={params} />
 
       <RevenueExpenseDonut current={currentMonth} />
 

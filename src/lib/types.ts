@@ -97,6 +97,15 @@ export interface Forecast {
   runwayMonths: number;
 }
 
+// 経営目標
+export interface BusinessTargets {
+  annualRevenue: number;       // 年間売上目標（例: 40億）
+  monthlyProfit: number;       // 月間営業利益目標（例: 1,500万）
+  yearEndBalance: number;      // 期末残高目標（例: 3億）
+  operatingMargin: number;     // 営業利益率目標（例: 5.0%）
+  personnelRatio: number;      // 人件費率目標（例: 55.0%以下）
+}
+
 // パラメータ
 export interface Parameters {
   dangerThreshold: number;
@@ -104,6 +113,7 @@ export interface Parameters {
   cautionBandPercent: number;
   fiscalYearStart: string;
   currentMonth: string;
+  targets: BusinessTargets;
 }
 
 // シミュレーション入力

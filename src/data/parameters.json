@@ -3,5 +3,12 @@
   "bigTxnThreshold": 3000000,
   "cautionBandPercent": 10,
   "fiscalYearStart": "09",
-  "currentMonth": "2026-03"
+  "currentMonth": "2026-03",
+  "targets": {
+    "annualRevenue": 4000000000,
+    "monthlyProfit": 15000000,
+    "yearEndBalance": 300000000,
+    "operatingMargin": 5.0,
+    "personnelRatio": 55.0
+  }
 }
