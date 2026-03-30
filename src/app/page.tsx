@@ -21,7 +21,7 @@ import { RiskTimeline } from '@/components/dashboard/RiskTimeline';
 import { ServiceHeatmap } from '@/components/dashboard/ServiceHeatmap';
 import { getMonthlySummary, getParameters, getBigTransactions, getAccountBalances } from '@/lib/api';
 import { runSimulation } from '@/lib/simulation';
-import { generateBriefing, generateTimeline, calculateHealthScore } from '@/lib/insights';
+import { generateBriefing, calculateHealthScore } from '@/lib/insights';
 import type { SimulationInput } from '@/lib/types';
 import styles from './page.module.css';
 
@@ -40,6 +40,10 @@ export default function DashboardPage() {
     inflowDeltaPct: 0,
     outflowDeltaPct: 0,
     capexEvent: 0,
+    staffChange: 0,
+    occupancyDeltaPct: 0,
+    rewardRevisionPct: 0,
+    plannedCapex: 0,
   });
 
   const simResult = useMemo(
@@ -48,7 +52,6 @@ export default function DashboardPage() {
   );
 
   const briefing = useMemo(() => generateBriefing(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
-  const timeline = useMemo(() => generateTimeline(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
   const healthScore = useMemo(() => calculateHealthScore(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
 
   const [selectedMonth, setSelectedMonth] = useState<string | null>(null);
@@ -68,8 +71,14 @@ export default function DashboardPage() {
 
       <div className={styles.insightRow}>
         <HealthRadar current={healthScore.current} previous={healthScore.previous} />
-        <RiskTimeline events={timeline} currentMonth={params.currentMonth} />
       </div>
+
+      <RiskTimeline
+        monthlySummary={monthlySummary}
+        simResult={simResult}
+        params={params}
+        onMonthClick={setSelectedMonth}
+      />
 
       <ServiceHeatmap monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} />
 

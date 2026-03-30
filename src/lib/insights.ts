@@ -8,13 +8,6 @@ export interface BriefingData {
   warnings: string[];
 }
 
-export interface TimelineEvent {
-  month: string;
-  label: string;
-  type: 'danger' | 'caution' | 'opportunity' | 'milestone';
-  description: string;
-}
-
 export interface HealthScore {
   profitability: number;
   safety: number;
@@ -91,47 +84,6 @@ export function generateBriefing(
   }
 
   return { greeting, summary, outlook, warnings };
-}
-
-export function generateTimeline(
-  monthlySummary: MonthlySummary[],
-  currentMonth: string,
-  params: Parameters
-): TimelineEvent[] {
-  const currentIdx = monthlySummary.findIndex(m => m.month === currentMonth);
-  const events: TimelineEvent[] = [];
-
-  events.push({
-    month: currentMonth,
-    label: '現在',
-    type: monthlySummary[currentIdx].status === 'danger' ? 'danger' : monthlySummary[currentIdx].status === 'caution' ? 'caution' : 'milestone',
-    description: `残高 ${formatAmount(monthlySummary[currentIdx].monthEndBalance)}`,
-  });
-
-  for (let i = currentIdx + 1; i < monthlySummary.length; i++) {
-    const m = monthlySummary[i];
-    const prev = monthlySummary[i - 1];
-
-    if (m.status !== prev.status) {
-      if (m.status === 'safe' && prev.status !== 'safe') {
-        events.push({ month: m.month, label: '安全圏復帰', type: 'milestone', description: `残高 ${formatAmount(m.monthEndBalance)} に回復` });
-      } else if (m.status === 'danger' && prev.status !== 'danger') {
-        events.push({ month: m.month, label: '危険水準突入', type: 'danger', description: `残高が ${formatAmount(params.dangerThreshold)} を下回る` });
-      } else if (m.status === 'caution') {
-        events.push({ month: m.month, label: '注意水準', type: 'caution', description: `残高 ${formatAmount(m.monthEndBalance)}` });
-      }
-    }
-
-    if (m.expenses.capex > 30000000) {
-      events.push({ month: m.month, label: '設備投資', type: 'caution', description: `${formatAmount(m.expenses.capex)} の支出` });
-    }
-
-    if (m.revenue.total > prev.revenue.total * 1.08) {
-      events.push({ month: m.month, label: '売上増加', type: 'opportunity', description: `${formatAmount(m.revenue.total)}（前月比+${((m.revenue.total / prev.revenue.total - 1) * 100).toFixed(0)}%）` });
-    }
-  }
-
-  return events;
 }
 
 export function calculateHealthScore(
