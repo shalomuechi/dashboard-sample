@@ -1,0 +1,62 @@
+.container {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.headerIcon { width: 18px; height: 18px; color: var(--accent); }
+.title { font-size: 0.875rem; font-weight: 600; color: var(--foreground); }
+.count { margin-left: auto; font-size: 0.6875rem; font-weight: 600; color: var(--secondary); padding: 0.125rem 0.5rem; background: var(--background); border-radius: var(--radius); }
+
+.list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  background: var(--background);
+}
+
+.item.high { border-left: 3px solid var(--danger); }
+.item.medium { border-left: 3px solid var(--warning); }
+.item.low { border-left: 3px solid var(--primary); }
+
+.priorityBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.125rem;
+  min-width: 36px;
+  padding-top: 0.125rem;
+}
+
+.priorityIcon { width: 16px; height: 16px; }
+.high .priorityIcon { color: var(--danger); }
+.medium .priorityIcon { color: var(--warning); }
+.low .priorityIcon { color: var(--primary); }
+
+.priorityLabel { font-size: 0.5625rem; font-weight: 700; }
+.high .priorityLabel { color: var(--danger); }
+.medium .priorityLabel { color: var(--warning); }
+.low .priorityLabel { color: var(--primary); }
+
+.content { flex: 1; min-width: 0; }
+
+.actionRow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem; }
+.category { font-size: 0.6875rem; font-weight: 700; color: var(--foreground); }
+.metric { font-size: 0.6875rem; font-weight: 600; color: var(--secondary); }
+
+.action { font-size: 0.8125rem; font-weight: 600; color: var(--foreground); margin-bottom: 0.25rem; }
+.impact { font-size: 0.6875rem; color: var(--secondary); line-height: 1.4; }

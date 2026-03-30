@@ -86,6 +86,122 @@ export function generateBriefing(
   return { greeting, summary, outlook, warnings };
 }
 
+export interface ActionItem {
+  priority: 'high' | 'medium' | 'low';
+  category: string;
+  action: string;
+  impact: string;
+  metric: string;
+}
+
+export function generateActionItems(
+  monthlySummary: MonthlySummary[],
+  currentMonth: string,
+  params: Parameters
+): ActionItem[] {
+  const currentIdx = monthlySummary.findIndex(m => m.month === currentMonth);
+  const current = monthlySummary[currentIdx];
+  const previous = currentIdx > 0 ? monthlySummary[currentIdx - 1] : null;
+  const targets = params.targets;
+  const items: ActionItem[] = [];
+
+  // 残高が危険水準
+  if (current.status === 'danger') {
+    items.push({
+      priority: 'high',
+      category: '資金繰り',
+      action: '支払いサイトの見直しと入金の早期化を検討',
+      impact: `残高が危険水準を${formatAmount(params.dangerThreshold - current.monthEndBalance)}下回っています`,
+      metric: formatAmount(current.monthEndBalance),
+    });
+  }
+
+  // 赤字サービスの改善
+  const lossServices = current.revenue.byService
+    .map((rs, i) => {
+      const expense = current.expenses.byService[i]?.amount || 0;
+      return { name: rs.service, loss: expense - rs.amount };
+    })
+    .filter(s => s.loss > 0)
+    .sort((a, b) => b.loss - a.loss);
+
+  if (lossServices.length > 0) {
+    items.push({
+      priority: 'high',
+      category: '収益改善',
+      action: `${lossServices[0].name}の収支改善（コスト削減または単価見直し）`,
+      impact: `月${formatAmount(lossServices[0].loss)}の赤字を解消できれば年間${formatAmount(lossServices[0].loss * 12)}の改善`,
+      metric: `${lossServices.length}事業が赤字`,
+    });
+  }
+
+  // 人件費率が目標超過
+  const personnelRatio = current.expenses.personnel / current.revenue.total * 100;
+  if (personnelRatio > targets.personnelRatio) {
+    const excess = current.expenses.personnel - current.revenue.total * targets.personnelRatio / 100;
+    items.push({
+      priority: personnelRatio > 60 ? 'high' : 'medium',
+      category: '人件費',
+      action: '人員配置の最適化とシフト効率の改善',
+      impact: `人件費率${personnelRatio.toFixed(1)}%（目標${targets.personnelRatio}%）。${formatAmount(Math.round(excess))}の削減余地`,
+      metric: `${personnelRatio.toFixed(1)}%`,
+    });
+  }
+
+  // 売上が前月比で減少
+  if (previous && current.revenue.total < previous.revenue.total) {
+    const decline = previous.revenue.total - current.revenue.total;
+    items.push({
+      priority: 'medium',
+      category: '売上回復',
+      action: '稼働率の改善と新規利用者の獲得強化',
+      impact: `前月比${formatAmount(decline)}の売上減少。稼働率1%改善で月${formatAmount(Math.round(current.revenue.total * 0.008))}の増収見込み`,
+      metric: `前月比-${((decline / previous.revenue.total) * 100).toFixed(1)}%`,
+    });
+  }
+
+  // 年間売上目標に対するペース不足
+  const cumulativeRevenue = monthlySummary.slice(0, currentIdx + 1).reduce((s, m) => s + m.revenue.total, 0);
+  const expectedPace = targets.annualRevenue * ((currentIdx + 1) / 12);
+  const paceDiff = cumulativeRevenue - expectedPace;
+  if (paceDiff < 0) {
+    items.push({
+      priority: 'medium',
+      category: '売上目標',
+      action: '目標売上ペースの回復に向けた営業強化',
+      impact: `年間目標に対して${formatAmount(Math.abs(paceDiff))}のビハインド`,
+      metric: `達成率${Math.round((cumulativeRevenue / targets.annualRevenue) * 100)}%`,
+    });
+  }
+
+  // 利益率が目標未達
+  if (current.operatingMargin < targets.operatingMargin) {
+    items.push({
+      priority: 'low',
+      category: '利益率',
+      action: '高収益サービスの拡大と低収益サービスの見直し',
+      impact: `利益率${current.operatingMargin.toFixed(1)}%（目標${targets.operatingMargin}%）。あと${(targets.operatingMargin - current.operatingMargin).toFixed(1)}ptの改善が必要`,
+      metric: `${current.operatingMargin.toFixed(1)}%`,
+    });
+  }
+
+  // 設備投資がある月の次月なら資金回復を促す
+  if (previous && previous.expenses.capex > 30000000) {
+    items.push({
+      priority: 'low',
+      category: '資金回復',
+      action: '前月の設備投資後の資金回復を確認',
+      impact: `前月に${formatAmount(previous.expenses.capex)}の設備投資を実施`,
+      metric: formatAmount(current.monthEndBalance),
+    });
+  }
+
+  return items.sort((a, b) => {
+    const priorityOrder = { high: 0, medium: 1, low: 2 };
+    return priorityOrder[a.priority] - priorityOrder[b.priority];
+  });
+}
+
 export function calculateHealthScore(
   monthlySummary: MonthlySummary[],
   currentMonth: string,
