@@ -28,7 +28,16 @@ export function runSimulation(
   // シミュレーション調整
   const adjustedInflow = avgInflow * (1 + input.inflowDeltaPct / 100);
   const adjustedOutflow = avgOutflow * (1 + input.outflowDeltaPct / 100) + input.capexEvent;
-  const adjustedNet = adjustedInflow - adjustedOutflow;
+
+  // 新フィールドの影響を追加
+  const occupancyImpact = avgInflow * (input.occupancyDeltaPct * 0.8 / 100);
+  const rewardImpact = avgInflow * 0.8 * (input.rewardRevisionPct / 100);
+  const totalAdjustedInflow = adjustedInflow + occupancyImpact + rewardImpact;
+
+  const staffCost = input.staffChange * 300000;
+  const totalAdjustedOutflow = adjustedOutflow + staffCost + input.plannedCapex;
+
+  const adjustedNet = totalAdjustedInflow - totalAdjustedOutflow;
 
   const lastBalance = current.monthEndBalance;
   const forecastBalances: number[] = [];

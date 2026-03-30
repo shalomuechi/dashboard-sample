@@ -107,6 +107,10 @@ export interface SimulationInput {
   inflowDeltaPct: number;
   outflowDeltaPct: number;
   capexEvent: number;
+  staffChange: number;
+  occupancyDeltaPct: number;
+  rewardRevisionPct: number;
+  plannedCapex: number;
 }
 
 // シミュレーション結果
