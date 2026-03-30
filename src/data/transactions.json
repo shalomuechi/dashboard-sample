@@ -1,0 +1,6484 @@
+[
+  {
+    "date": "2025-09-15",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 10334729,
+    "counterparty": "東大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-001"
+  },
+  {
+    "date": "2025-09-01",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 9812340,
+    "counterparty": "介護報酬基金",
+    "category": "その他入金",
+    "txnId": "TXN-002"
+  },
+  {
+    "date": "2025-09-05",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 19708072,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-003"
+  },
+  {
+    "date": "2025-09-04",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 15833906,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "補助金入金",
+    "txnId": "TXN-004"
+  },
+  {
+    "date": "2025-09-06",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 20524642,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-005"
+  },
+  {
+    "date": "2025-09-03",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 10087123,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-006"
+  },
+  {
+    "date": "2025-09-21",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 15154165,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-007"
+  },
+  {
+    "date": "2025-09-13",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 4127439,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-008"
+  },
+  {
+    "date": "2025-09-11",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 13293328,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-009"
+  },
+  {
+    "date": "2025-09-02",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 13809403,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-010"
+  },
+  {
+    "date": "2025-09-26",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 18385374,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-011"
+  },
+  {
+    "date": "2025-09-02",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 9922144,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-012"
+  },
+  {
+    "date": "2025-09-03",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 14772757,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-013"
+  },
+  {
+    "date": "2025-09-24",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 9609567,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "補助金入金",
+    "txnId": "TXN-014"
+  },
+  {
+    "date": "2025-09-06",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 19152032,
+    "counterparty": "堺市健康福祉局",
+    "category": "補助金入金",
+    "txnId": "TXN-015"
+  },
+  {
+    "date": "2025-09-30",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 17360656,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "その他入金",
+    "txnId": "TXN-016"
+  },
+  {
+    "date": "2025-09-23",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-017"
+  },
+  {
+    "date": "2025-09-28",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 16294111,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-018"
+  },
+  {
+    "date": "2025-09-16",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 3573414,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-019"
+  },
+  {
+    "date": "2025-09-18",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 5244799,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-020"
+  },
+  {
+    "date": "2025-09-08",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 640346,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "その他支出",
+    "txnId": "TXN-021"
+  },
+  {
+    "date": "2025-09-07",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 218224,
+    "counterparty": "ABC設備株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-022"
+  },
+  {
+    "date": "2025-09-21",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 635216,
+    "counterparty": "株式会社トーカイ",
+    "category": "給与",
+    "txnId": "TXN-023"
+  },
+  {
+    "date": "2025-09-20",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 366843,
+    "counterparty": "株式会社フジタ",
+    "category": "その他支出",
+    "txnId": "TXN-024"
+  },
+  {
+    "date": "2025-09-14",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 829596,
+    "counterparty": "パナソニック介護サービス",
+    "category": "その他支出",
+    "txnId": "TXN-025"
+  },
+  {
+    "date": "2025-09-14",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 534390,
+    "counterparty": "社会保険料",
+    "category": "委託費",
+    "txnId": "TXN-026"
+  },
+  {
+    "date": "2025-09-15",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 1360366,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-027"
+  },
+  {
+    "date": "2025-09-07",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 72072187,
+    "counterparty": "関西電力",
+    "category": "借入返済",
+    "txnId": "TXN-028"
+  },
+  {
+    "date": "2025-09-03",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 993602,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-029"
+  },
+  {
+    "date": "2025-09-28",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 49106,
+    "counterparty": "大阪市水道局",
+    "category": "水道光熱",
+    "txnId": "TXN-030"
+  },
+  {
+    "date": "2025-09-19",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 1294992,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-031"
+  },
+  {
+    "date": "2025-09-05",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 1413553,
+    "counterparty": "関西みらい銀行",
+    "category": "委託費",
+    "txnId": "TXN-032"
+  },
+  {
+    "date": "2025-09-28",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 1427857,
+    "counterparty": "関西電力",
+    "category": "借入返済",
+    "txnId": "TXN-033"
+  },
+  {
+    "date": "2025-09-27",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 657760,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-034"
+  },
+  {
+    "date": "2025-09-29",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 902699,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-035"
+  },
+  {
+    "date": "2025-09-22",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 1390178,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-036"
+  },
+  {
+    "date": "2025-09-27",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 954222,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "その他支出",
+    "txnId": "TXN-037"
+  },
+  {
+    "date": "2025-09-05",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 1269405,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-038"
+  },
+  {
+    "date": "2025-09-16",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 1083027,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-039"
+  },
+  {
+    "date": "2025-09-15",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 1096357,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-040"
+  },
+  {
+    "date": "2025-09-10",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 1477361,
+    "counterparty": "社会保険料",
+    "category": "給与",
+    "txnId": "TXN-041"
+  },
+  {
+    "date": "2025-09-01",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 11214,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-042"
+  },
+  {
+    "date": "2025-09-04",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 335023,
+    "counterparty": "医療法人清和会",
+    "category": "委託費",
+    "txnId": "TXN-043"
+  },
+  {
+    "date": "2025-09-06",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 800206,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-044"
+  },
+  {
+    "date": "2025-09-14",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 835554,
+    "counterparty": "株式会社トーカイ",
+    "category": "委託費",
+    "txnId": "TXN-045"
+  },
+  {
+    "date": "2025-09-28",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 121509,
+    "counterparty": "ヤマト運輸",
+    "category": "その他支出",
+    "txnId": "TXN-046"
+  },
+  {
+    "date": "2025-09-23",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 411396,
+    "counterparty": "日本生命保険",
+    "category": "家賃・地代",
+    "txnId": "TXN-047"
+  },
+  {
+    "date": "2025-09-12",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 53416922,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-048"
+  },
+  {
+    "date": "2025-09-07",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 861613,
+    "counterparty": "関西電力",
+    "category": "委託費",
+    "txnId": "TXN-049"
+  },
+  {
+    "date": "2025-09-14",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 294730,
+    "counterparty": "大阪リース株式会社",
+    "category": "給与",
+    "txnId": "TXN-050"
+  },
+  {
+    "date": "2025-09-22",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 989622,
+    "counterparty": "関西みらい銀行",
+    "category": "家賃・地代",
+    "txnId": "TXN-051"
+  },
+  {
+    "date": "2025-09-20",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 830163,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-052"
+  },
+  {
+    "date": "2025-09-25",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 637116,
+    "counterparty": "株式会社トーカイ",
+    "category": "水道光熱",
+    "txnId": "TXN-053"
+  },
+  {
+    "date": "2025-09-22",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 544006,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "家賃・地代",
+    "txnId": "TXN-054"
+  },
+  {
+    "date": "2025-09-23",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 1382011,
+    "counterparty": "NTT西日本",
+    "category": "その他支出",
+    "txnId": "TXN-055"
+  },
+  {
+    "date": "2025-09-01",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 308548,
+    "counterparty": "関西みらい銀行",
+    "category": "委託費",
+    "txnId": "TXN-056"
+  },
+  {
+    "date": "2025-09-25",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 1244865,
+    "counterparty": "関西電力",
+    "category": "借入返済",
+    "txnId": "TXN-057"
+  },
+  {
+    "date": "2025-09-22",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 932230,
+    "counterparty": "大阪リース株式会社",
+    "category": "給与",
+    "txnId": "TXN-058"
+  },
+  {
+    "date": "2025-09-10",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 74929391,
+    "counterparty": "パナソニック介護サービス",
+    "category": "家賃・地代",
+    "txnId": "TXN-059"
+  },
+  {
+    "date": "2025-09-20",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 446594,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-060"
+  },
+  {
+    "date": "2025-10-10",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 5450593,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-061"
+  },
+  {
+    "date": "2025-10-23",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 6760247,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "その他入金",
+    "txnId": "TXN-062"
+  },
+  {
+    "date": "2025-10-03",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-063"
+  },
+  {
+    "date": "2025-10-31",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 73936421,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-064"
+  },
+  {
+    "date": "2025-10-16",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 4817570,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-065"
+  },
+  {
+    "date": "2025-10-06",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-066"
+  },
+  {
+    "date": "2025-10-30",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 5433239,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-067"
+  },
+  {
+    "date": "2025-10-29",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 14533204,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-068"
+  },
+  {
+    "date": "2025-10-22",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 8207439,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-069"
+  },
+  {
+    "date": "2025-10-27",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 4159998,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "補助金入金",
+    "txnId": "TXN-070"
+  },
+  {
+    "date": "2025-10-30",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 5514047,
+    "counterparty": "堺市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-071"
+  },
+  {
+    "date": "2025-10-19",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 16244200,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-072"
+  },
+  {
+    "date": "2025-10-24",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 10052835,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-073"
+  },
+  {
+    "date": "2025-10-28",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 4111016,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-074"
+  },
+  {
+    "date": "2025-10-28",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 11303603,
+    "counterparty": "堺市健康福祉局",
+    "category": "補助金入金",
+    "txnId": "TXN-075"
+  },
+  {
+    "date": "2025-10-25",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 16582089,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-076"
+  },
+  {
+    "date": "2025-10-27",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 21111249,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-077"
+  },
+  {
+    "date": "2025-10-20",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 19231705,
+    "counterparty": "大阪市介護保険課",
+    "category": "その他入金",
+    "txnId": "TXN-078"
+  },
+  {
+    "date": "2025-10-07",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 3550548,
+    "counterparty": "大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-079"
+  },
+  {
+    "date": "2025-10-29",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-080"
+  },
+  {
+    "date": "2025-10-25",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "社会保険料",
+    "category": "その他支出",
+    "txnId": "TXN-081"
+  },
+  {
+    "date": "2025-10-09",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2166252,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-082"
+  },
+  {
+    "date": "2025-10-21",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2361912,
+    "counterparty": "株式会社フジタ",
+    "category": "委託費",
+    "txnId": "TXN-083"
+  },
+  {
+    "date": "2025-10-07",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 1881417,
+    "counterparty": "従業員給与",
+    "category": "水道光熱",
+    "txnId": "TXN-084"
+  },
+  {
+    "date": "2025-10-10",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2873125,
+    "counterparty": "ヤマト運輸",
+    "category": "水道光熱",
+    "txnId": "TXN-085"
+  },
+  {
+    "date": "2025-10-12",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社トーカイ",
+    "category": "給与",
+    "txnId": "TXN-086"
+  },
+  {
+    "date": "2025-10-15",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2304712,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-087"
+  },
+  {
+    "date": "2025-10-27",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2286641,
+    "counterparty": "りそな銀行",
+    "category": "その他支出",
+    "txnId": "TXN-088"
+  },
+  {
+    "date": "2025-10-13",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-089"
+  },
+  {
+    "date": "2025-10-14",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "委託費",
+    "txnId": "TXN-090"
+  },
+  {
+    "date": "2025-10-13",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2697310,
+    "counterparty": "株式会社トーカイ",
+    "category": "給与",
+    "txnId": "TXN-091"
+  },
+  {
+    "date": "2025-10-27",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 1978032,
+    "counterparty": "株式会社フジタ",
+    "category": "その他支出",
+    "txnId": "TXN-092"
+  },
+  {
+    "date": "2025-10-04",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-093"
+  },
+  {
+    "date": "2025-10-20",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-094"
+  },
+  {
+    "date": "2025-10-09",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-095"
+  },
+  {
+    "date": "2025-10-19",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "委託費",
+    "txnId": "TXN-096"
+  },
+  {
+    "date": "2025-10-24",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2136110,
+    "counterparty": "関西みらい銀行",
+    "category": "家賃・地代",
+    "txnId": "TXN-097"
+  },
+  {
+    "date": "2025-10-03",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-098"
+  },
+  {
+    "date": "2025-10-04",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2237266,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-099"
+  },
+  {
+    "date": "2025-10-08",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 71939594,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-100"
+  },
+  {
+    "date": "2025-10-03",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2006738,
+    "counterparty": "関西みらい銀行",
+    "category": "その他支出",
+    "txnId": "TXN-101"
+  },
+  {
+    "date": "2025-10-25",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "損保ジャパン",
+    "category": "家賃・地代",
+    "txnId": "TXN-102"
+  },
+  {
+    "date": "2025-10-25",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 63143950,
+    "counterparty": "大阪ガス",
+    "category": "家賃・地代",
+    "txnId": "TXN-103"
+  },
+  {
+    "date": "2025-10-06",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-104"
+  },
+  {
+    "date": "2025-10-02",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2187887,
+    "counterparty": "医療法人清和会",
+    "category": "委託費",
+    "txnId": "TXN-105"
+  },
+  {
+    "date": "2025-10-20",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "委託費",
+    "txnId": "TXN-106"
+  },
+  {
+    "date": "2025-10-12",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2114596,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-107"
+  },
+  {
+    "date": "2025-10-04",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 1913614,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-108"
+  },
+  {
+    "date": "2025-10-08",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "借入返済",
+    "txnId": "TXN-109"
+  },
+  {
+    "date": "2025-10-28",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-110"
+  },
+  {
+    "date": "2025-10-14",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2111641,
+    "counterparty": "株式会社トーカイ",
+    "category": "その他支出",
+    "txnId": "TXN-111"
+  },
+  {
+    "date": "2025-10-03",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "借入返済",
+    "txnId": "TXN-112"
+  },
+  {
+    "date": "2025-10-30",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 1994793,
+    "counterparty": "パナソニック介護サービス",
+    "category": "その他支出",
+    "txnId": "TXN-113"
+  },
+  {
+    "date": "2025-10-07",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-114"
+  },
+  {
+    "date": "2025-10-18",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "委託費",
+    "txnId": "TXN-115"
+  },
+  {
+    "date": "2025-10-10",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-116"
+  },
+  {
+    "date": "2025-10-08",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "給与",
+    "txnId": "TXN-117"
+  },
+  {
+    "date": "2025-10-29",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-118"
+  },
+  {
+    "date": "2025-10-09",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 1763143,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-119"
+  },
+  {
+    "date": "2025-10-27",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2901287,
+    "counterparty": "関西電力",
+    "category": "借入返済",
+    "txnId": "TXN-120"
+  },
+  {
+    "date": "2025-11-19",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 9447164,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-121"
+  },
+  {
+    "date": "2025-11-12",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 17779502,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-122"
+  },
+  {
+    "date": "2025-11-16",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 13306818,
+    "counterparty": "東大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-123"
+  },
+  {
+    "date": "2025-11-22",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 12145967,
+    "counterparty": "大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-124"
+  },
+  {
+    "date": "2025-11-24",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 3105967,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-125"
+  },
+  {
+    "date": "2025-11-27",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 12305925,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-126"
+  },
+  {
+    "date": "2025-11-09",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-127"
+  },
+  {
+    "date": "2025-11-12",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "介護報酬基金",
+    "category": "補助金入金",
+    "txnId": "TXN-128"
+  },
+  {
+    "date": "2025-11-02",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-129"
+  },
+  {
+    "date": "2025-11-10",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 7793357,
+    "counterparty": "東大阪市介護保険課",
+    "category": "その他入金",
+    "txnId": "TXN-130"
+  },
+  {
+    "date": "2025-11-07",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "その他入金",
+    "txnId": "TXN-131"
+  },
+  {
+    "date": "2025-11-11",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 37785027,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-132"
+  },
+  {
+    "date": "2025-11-19",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 20692321,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-133"
+  },
+  {
+    "date": "2025-11-24",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-134"
+  },
+  {
+    "date": "2025-11-09",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-135"
+  },
+  {
+    "date": "2025-11-18",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 10582394,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-136"
+  },
+  {
+    "date": "2025-11-07",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 3766379,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-137"
+  },
+  {
+    "date": "2025-11-30",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 30549945,
+    "counterparty": "堺市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-138"
+  },
+  {
+    "date": "2025-11-15",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 10919417,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-139"
+  },
+  {
+    "date": "2025-11-09",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 36819823,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-140"
+  },
+  {
+    "date": "2025-11-25",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 9817821,
+    "counterparty": "ヤマト運輸",
+    "category": "借入返済",
+    "txnId": "TXN-141"
+  },
+  {
+    "date": "2025-11-21",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-142"
+  },
+  {
+    "date": "2025-11-17",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 7242964,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "家賃・地代",
+    "txnId": "TXN-143"
+  },
+  {
+    "date": "2025-11-19",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 5006733,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-144"
+  },
+  {
+    "date": "2025-11-25",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-145"
+  },
+  {
+    "date": "2025-11-12",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-146"
+  },
+  {
+    "date": "2025-11-16",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 5732937,
+    "counterparty": "佐川急便",
+    "category": "その他支出",
+    "txnId": "TXN-147"
+  },
+  {
+    "date": "2025-11-07",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 5134053,
+    "counterparty": "三菱UFJ銀行",
+    "category": "その他支出",
+    "txnId": "TXN-148"
+  },
+  {
+    "date": "2025-11-28",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 9095763,
+    "counterparty": "ABC設備株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-149"
+  },
+  {
+    "date": "2025-11-22",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-150"
+  },
+  {
+    "date": "2025-11-26",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 9708833,
+    "counterparty": "NTT西日本",
+    "category": "借入返済",
+    "txnId": "TXN-151"
+  },
+  {
+    "date": "2025-11-01",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-152"
+  },
+  {
+    "date": "2025-11-30",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西みらい銀行",
+    "category": "委託費",
+    "txnId": "TXN-153"
+  },
+  {
+    "date": "2025-11-30",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 21888759,
+    "counterparty": "三菱UFJ銀行",
+    "category": "その他支出",
+    "txnId": "TXN-154"
+  },
+  {
+    "date": "2025-11-24",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 8146242,
+    "counterparty": "大阪リース株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-155"
+  },
+  {
+    "date": "2025-11-11",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "委託費",
+    "txnId": "TXN-156"
+  },
+  {
+    "date": "2025-11-30",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-157"
+  },
+  {
+    "date": "2025-11-25",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "給与",
+    "txnId": "TXN-158"
+  },
+  {
+    "date": "2025-11-12",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 3371195,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-159"
+  },
+  {
+    "date": "2025-11-15",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 3218636,
+    "counterparty": "大阪リース株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-160"
+  },
+  {
+    "date": "2025-11-08",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ABC設備株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-161"
+  },
+  {
+    "date": "2025-11-06",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 6784933,
+    "counterparty": "従業員給与",
+    "category": "水道光熱",
+    "txnId": "TXN-162"
+  },
+  {
+    "date": "2025-11-06",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 3749154,
+    "counterparty": "セコム株式会社",
+    "category": "委託費",
+    "txnId": "TXN-163"
+  },
+  {
+    "date": "2025-11-02",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 6438585,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-164"
+  },
+  {
+    "date": "2025-11-13",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 8919945,
+    "counterparty": "大阪ガス",
+    "category": "委託費",
+    "txnId": "TXN-165"
+  },
+  {
+    "date": "2025-11-05",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 19471724,
+    "counterparty": "りそな銀行",
+    "category": "その他支出",
+    "txnId": "TXN-166"
+  },
+  {
+    "date": "2025-11-07",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 8737204,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-167"
+  },
+  {
+    "date": "2025-11-16",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-168"
+  },
+  {
+    "date": "2025-11-04",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 5503372,
+    "counterparty": "大阪リース株式会社",
+    "category": "委託費",
+    "txnId": "TXN-169"
+  },
+  {
+    "date": "2025-11-04",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 7370091,
+    "counterparty": "大阪市水道局",
+    "category": "家賃・地代",
+    "txnId": "TXN-170"
+  },
+  {
+    "date": "2025-11-14",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 6830490,
+    "counterparty": "従業員給与",
+    "category": "給与",
+    "txnId": "TXN-171"
+  },
+  {
+    "date": "2025-11-24",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 5483697,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-172"
+  },
+  {
+    "date": "2025-11-21",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "家賃・地代",
+    "txnId": "TXN-173"
+  },
+  {
+    "date": "2025-11-27",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 5326456,
+    "counterparty": "三菱UFJ銀行",
+    "category": "給与",
+    "txnId": "TXN-174"
+  },
+  {
+    "date": "2025-11-04",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 8845305,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "その他支出",
+    "txnId": "TXN-175"
+  },
+  {
+    "date": "2025-11-22",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 3689578,
+    "counterparty": "医療法人清和会",
+    "category": "委託費",
+    "txnId": "TXN-176"
+  },
+  {
+    "date": "2025-11-21",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 5215435,
+    "counterparty": "株式会社フジタ",
+    "category": "借入返済",
+    "txnId": "TXN-177"
+  },
+  {
+    "date": "2025-11-30",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 3349086,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-178"
+  },
+  {
+    "date": "2025-11-28",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 6921022,
+    "counterparty": "関西電力",
+    "category": "水道光熱",
+    "txnId": "TXN-179"
+  },
+  {
+    "date": "2025-11-27",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-180"
+  },
+  {
+    "date": "2025-12-31",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 4506432,
+    "counterparty": "大阪市介護保険課",
+    "category": "その他入金",
+    "txnId": "TXN-181"
+  },
+  {
+    "date": "2025-12-02",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 10121018,
+    "counterparty": "関西広域連合",
+    "category": "補助金入金",
+    "txnId": "TXN-182"
+  },
+  {
+    "date": "2025-12-26",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 12957337,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-183"
+  },
+  {
+    "date": "2025-12-11",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 9832730,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-184"
+  },
+  {
+    "date": "2025-12-31",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-185"
+  },
+  {
+    "date": "2025-12-01",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 3259399,
+    "counterparty": "大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-186"
+  },
+  {
+    "date": "2025-12-05",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 12153755,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-187"
+  },
+  {
+    "date": "2025-12-04",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 11746757,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "補助金入金",
+    "txnId": "TXN-188"
+  },
+  {
+    "date": "2025-12-09",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 15076695,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-189"
+  },
+  {
+    "date": "2025-12-03",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 10162162,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-190"
+  },
+  {
+    "date": "2025-12-09",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 5013161,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-191"
+  },
+  {
+    "date": "2025-12-04",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 13042099,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-192"
+  },
+  {
+    "date": "2025-12-14",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 6145330,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-193"
+  },
+  {
+    "date": "2025-12-28",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 14020315,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-194"
+  },
+  {
+    "date": "2025-12-22",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 11610115,
+    "counterparty": "厚生労働省補助金",
+    "category": "補助金入金",
+    "txnId": "TXN-195"
+  },
+  {
+    "date": "2025-12-31",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 11575729,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-196"
+  },
+  {
+    "date": "2025-12-09",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 13404197,
+    "counterparty": "堺市健康福祉局",
+    "category": "その他入金",
+    "txnId": "TXN-197"
+  },
+  {
+    "date": "2025-12-04",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 9098168,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-198"
+  },
+  {
+    "date": "2025-12-02",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 43604127,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-199"
+  },
+  {
+    "date": "2025-12-10",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 9670475,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-200"
+  },
+  {
+    "date": "2025-12-25",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 10339581,
+    "counterparty": "三和建設株式会社",
+    "category": "委託費",
+    "txnId": "TXN-201"
+  },
+  {
+    "date": "2025-12-29",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 7428053,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-202"
+  },
+  {
+    "date": "2025-12-25",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 7704051,
+    "counterparty": "株式会社フジタ",
+    "category": "その他支出",
+    "txnId": "TXN-203"
+  },
+  {
+    "date": "2025-12-15",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 4890994,
+    "counterparty": "関西みらい銀行",
+    "category": "借入返済",
+    "txnId": "TXN-204"
+  },
+  {
+    "date": "2025-12-23",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 8951018,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-205"
+  },
+  {
+    "date": "2025-12-14",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 4364179,
+    "counterparty": "株式会社トーカイ",
+    "category": "その他支出",
+    "txnId": "TXN-206"
+  },
+  {
+    "date": "2025-12-13",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 8513751,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-207"
+  },
+  {
+    "date": "2025-12-29",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-208"
+  },
+  {
+    "date": "2025-12-13",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-209"
+  },
+  {
+    "date": "2025-12-10",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "給与",
+    "txnId": "TXN-210"
+  },
+  {
+    "date": "2025-12-16",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 4959527,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-211"
+  },
+  {
+    "date": "2025-12-08",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 3497800,
+    "counterparty": "医療法人清和会",
+    "category": "家賃・地代",
+    "txnId": "TXN-212"
+  },
+  {
+    "date": "2025-12-22",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 17813601,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-213"
+  },
+  {
+    "date": "2025-12-05",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "社会保険料",
+    "category": "家賃・地代",
+    "txnId": "TXN-214"
+  },
+  {
+    "date": "2025-12-04",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 8369574,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-215"
+  },
+  {
+    "date": "2025-12-10",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "委託費",
+    "txnId": "TXN-216"
+  },
+  {
+    "date": "2025-12-01",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 9092865,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-217"
+  },
+  {
+    "date": "2025-12-30",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 5278477,
+    "counterparty": "大阪リース株式会社",
+    "category": "委託費",
+    "txnId": "TXN-218"
+  },
+  {
+    "date": "2025-12-24",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 7205305,
+    "counterparty": "大阪リース株式会社",
+    "category": "委託費",
+    "txnId": "TXN-219"
+  },
+  {
+    "date": "2025-12-01",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 3653592,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-220"
+  },
+  {
+    "date": "2025-12-08",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 9229088,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-221"
+  },
+  {
+    "date": "2025-12-12",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "家賃・地代",
+    "txnId": "TXN-222"
+  },
+  {
+    "date": "2025-12-06",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 4085467,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-223"
+  },
+  {
+    "date": "2025-12-16",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 4391858,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-224"
+  },
+  {
+    "date": "2025-12-28",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 9319860,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-225"
+  },
+  {
+    "date": "2025-12-17",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 7510797,
+    "counterparty": "大阪リース株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-226"
+  },
+  {
+    "date": "2025-12-11",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 3352099,
+    "counterparty": "関西電力",
+    "category": "借入返済",
+    "txnId": "TXN-227"
+  },
+  {
+    "date": "2025-12-04",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "水道光熱",
+    "txnId": "TXN-228"
+  },
+  {
+    "date": "2025-12-08",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "家賃・地代",
+    "txnId": "TXN-229"
+  },
+  {
+    "date": "2025-12-06",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "借入返済",
+    "txnId": "TXN-230"
+  },
+  {
+    "date": "2025-12-25",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 6798575,
+    "counterparty": "日本生命保険",
+    "category": "水道光熱",
+    "txnId": "TXN-231"
+  },
+  {
+    "date": "2025-12-23",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "社会保険料",
+    "category": "給与",
+    "txnId": "TXN-232"
+  },
+  {
+    "date": "2025-12-12",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "委託費",
+    "txnId": "TXN-233"
+  },
+  {
+    "date": "2025-12-08",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-234"
+  },
+  {
+    "date": "2025-12-25",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 10627413,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-235"
+  },
+  {
+    "date": "2025-12-09",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 10077824,
+    "counterparty": "NTT西日本",
+    "category": "借入返済",
+    "txnId": "TXN-236"
+  },
+  {
+    "date": "2025-12-27",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西みらい銀行",
+    "category": "その他支出",
+    "txnId": "TXN-237"
+  },
+  {
+    "date": "2025-12-27",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 10544665,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-238"
+  },
+  {
+    "date": "2025-12-06",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社トーカイ",
+    "category": "委託費",
+    "txnId": "TXN-239"
+  },
+  {
+    "date": "2025-12-23",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 100000000,
+    "counterparty": "ABC設備株式会社",
+    "category": "設備投資",
+    "memo": "空調設備更新工事",
+    "txnId": "TXN-240"
+  },
+  {
+    "date": "2026-01-21",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 9031689,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-241"
+  },
+  {
+    "date": "2026-01-18",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "補助金入金",
+    "txnId": "TXN-242"
+  },
+  {
+    "date": "2026-01-16",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 10493750,
+    "counterparty": "堺市介護保険課",
+    "category": "その他入金",
+    "txnId": "TXN-243"
+  },
+  {
+    "date": "2026-01-23",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-244"
+  },
+  {
+    "date": "2026-01-27",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 10852429,
+    "counterparty": "大阪府健康医療部",
+    "category": "補助金入金",
+    "txnId": "TXN-245"
+  },
+  {
+    "date": "2026-01-30",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-246"
+  },
+  {
+    "date": "2026-01-17",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 6754999,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-247"
+  },
+  {
+    "date": "2026-01-12",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 9103742,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-248"
+  },
+  {
+    "date": "2026-01-24",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 5347774,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-249"
+  },
+  {
+    "date": "2026-01-08",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 9380217,
+    "counterparty": "東大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-250"
+  },
+  {
+    "date": "2026-01-17",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 8277614,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-251"
+  },
+  {
+    "date": "2026-01-15",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 8216666,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-252"
+  },
+  {
+    "date": "2026-01-02",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 6109749,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-253"
+  },
+  {
+    "date": "2026-01-16",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 4356237,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-254"
+  },
+  {
+    "date": "2026-01-16",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 71802901,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-255"
+  },
+  {
+    "date": "2026-01-15",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 37881474,
+    "counterparty": "地域包括支援センター",
+    "category": "補助金入金",
+    "txnId": "TXN-256"
+  },
+  {
+    "date": "2026-01-27",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 10601451,
+    "counterparty": "大阪市介護保険課",
+    "category": "その他入金",
+    "txnId": "TXN-257"
+  },
+  {
+    "date": "2026-01-09",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 3802354,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-258"
+  },
+  {
+    "date": "2026-01-04",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 7842542,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-259"
+  },
+  {
+    "date": "2026-01-24",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 6144415,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-260"
+  },
+  {
+    "date": "2026-01-20",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-261"
+  },
+  {
+    "date": "2026-01-28",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "損保ジャパン",
+    "category": "借入返済",
+    "txnId": "TXN-262"
+  },
+  {
+    "date": "2026-01-10",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "給与",
+    "txnId": "TXN-263"
+  },
+  {
+    "date": "2026-01-13",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "委託費",
+    "txnId": "TXN-264"
+  },
+  {
+    "date": "2026-01-03",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "従業員給与",
+    "category": "借入返済",
+    "txnId": "TXN-265"
+  },
+  {
+    "date": "2026-01-06",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 6726672,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-266"
+  },
+  {
+    "date": "2026-01-01",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 7458541,
+    "counterparty": "三和建設株式会社",
+    "category": "給与",
+    "txnId": "TXN-267"
+  },
+  {
+    "date": "2026-01-25",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 4137474,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-268"
+  },
+  {
+    "date": "2026-01-11",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 8485385,
+    "counterparty": "日本生命保険",
+    "category": "水道光熱",
+    "txnId": "TXN-269"
+  },
+  {
+    "date": "2026-01-22",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 8444704,
+    "counterparty": "三和建設株式会社",
+    "category": "委託費",
+    "txnId": "TXN-270"
+  },
+  {
+    "date": "2026-01-16",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 6870751,
+    "counterparty": "株式会社トーカイ",
+    "category": "委託費",
+    "txnId": "TXN-271"
+  },
+  {
+    "date": "2026-01-06",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 3902687,
+    "counterparty": "三菱UFJ銀行",
+    "category": "その他支出",
+    "txnId": "TXN-272"
+  },
+  {
+    "date": "2026-01-09",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "その他支出",
+    "txnId": "TXN-273"
+  },
+  {
+    "date": "2026-01-21",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 8508925,
+    "counterparty": "従業員給与",
+    "category": "家賃・地代",
+    "txnId": "TXN-274"
+  },
+  {
+    "date": "2026-01-02",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 4006479,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-275"
+  },
+  {
+    "date": "2026-01-01",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-276"
+  },
+  {
+    "date": "2026-01-20",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-277"
+  },
+  {
+    "date": "2026-01-25",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "借入返済",
+    "txnId": "TXN-278"
+  },
+  {
+    "date": "2026-01-18",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-279"
+  },
+  {
+    "date": "2026-01-02",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "委託費",
+    "txnId": "TXN-280"
+  },
+  {
+    "date": "2026-01-28",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 3387290,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-281"
+  },
+  {
+    "date": "2026-01-03",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "借入返済",
+    "txnId": "TXN-282"
+  },
+  {
+    "date": "2026-01-13",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 4241019,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-283"
+  },
+  {
+    "date": "2026-01-14",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 52757396,
+    "counterparty": "日本生命保険",
+    "category": "家賃・地代",
+    "txnId": "TXN-284"
+  },
+  {
+    "date": "2026-01-10",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 3505540,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "水道光熱",
+    "txnId": "TXN-285"
+  },
+  {
+    "date": "2026-01-11",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 3174355,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "家賃・地代",
+    "txnId": "TXN-286"
+  },
+  {
+    "date": "2026-01-16",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 8365102,
+    "counterparty": "ヤマト運輸",
+    "category": "委託費",
+    "txnId": "TXN-287"
+  },
+  {
+    "date": "2026-01-04",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 8487085,
+    "counterparty": "三和建設株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-288"
+  },
+  {
+    "date": "2026-01-26",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-289"
+  },
+  {
+    "date": "2026-01-23",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-290"
+  },
+  {
+    "date": "2026-01-17",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 4855204,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-291"
+  },
+  {
+    "date": "2026-01-29",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "その他支出",
+    "txnId": "TXN-292"
+  },
+  {
+    "date": "2026-01-31",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 8662271,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-293"
+  },
+  {
+    "date": "2026-01-14",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 5711799,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-294"
+  },
+  {
+    "date": "2026-01-20",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 4772414,
+    "counterparty": "パナソニック介護サービス",
+    "category": "その他支出",
+    "txnId": "TXN-295"
+  },
+  {
+    "date": "2026-01-10",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-296"
+  },
+  {
+    "date": "2026-01-26",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 6165778,
+    "counterparty": "関西電力",
+    "category": "その他支出",
+    "txnId": "TXN-297"
+  },
+  {
+    "date": "2026-01-20",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 7564638,
+    "counterparty": "社会保険料",
+    "category": "その他支出",
+    "txnId": "TXN-298"
+  },
+  {
+    "date": "2026-01-08",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 6808507,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "委託費",
+    "txnId": "TXN-299"
+  },
+  {
+    "date": "2026-01-15",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 50000000,
+    "counterparty": "株式会社NTTデータ",
+    "category": "設備投資",
+    "memo": "サーバー設備投資",
+    "txnId": "TXN-300"
+  },
+  {
+    "date": "2026-02-04",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 7732546,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-301"
+  },
+  {
+    "date": "2026-02-26",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 4640431,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "補助金入金",
+    "txnId": "TXN-302"
+  },
+  {
+    "date": "2026-02-25",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 9828282,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-303"
+  },
+  {
+    "date": "2026-02-19",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 7933699,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-304"
+  },
+  {
+    "date": "2026-02-08",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 9356772,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-305"
+  },
+  {
+    "date": "2026-02-15",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 10078084,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-306"
+  },
+  {
+    "date": "2026-02-05",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 5745665,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-307"
+  },
+  {
+    "date": "2026-02-28",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-308"
+  },
+  {
+    "date": "2026-02-04",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 39877337,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-309"
+  },
+  {
+    "date": "2026-02-26",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府福祉部",
+    "category": "補助金入金",
+    "txnId": "TXN-310"
+  },
+  {
+    "date": "2026-02-24",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 12802331,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-311"
+  },
+  {
+    "date": "2026-02-16",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 19856399,
+    "counterparty": "堺市健康福祉局",
+    "category": "補助金入金",
+    "txnId": "TXN-312"
+  },
+  {
+    "date": "2026-02-14",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 13129638,
+    "counterparty": "厚生労働省補助金",
+    "category": "その他入金",
+    "txnId": "TXN-313"
+  },
+  {
+    "date": "2026-02-23",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 3264094,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "補助金入金",
+    "txnId": "TXN-314"
+  },
+  {
+    "date": "2026-02-01",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 16867130,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "その他入金",
+    "txnId": "TXN-315"
+  },
+  {
+    "date": "2026-02-15",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 20971209,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-316"
+  },
+  {
+    "date": "2026-02-11",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 9442300,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-317"
+  },
+  {
+    "date": "2026-02-07",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 32803712,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-318"
+  },
+  {
+    "date": "2026-02-25",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 4705634,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-319"
+  },
+  {
+    "date": "2026-02-09",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 14964739,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-320"
+  },
+  {
+    "date": "2026-02-04",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 3615624,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-321"
+  },
+  {
+    "date": "2026-02-08",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "借入返済",
+    "txnId": "TXN-322"
+  },
+  {
+    "date": "2026-02-28",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 4948951,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "その他支出",
+    "txnId": "TXN-323"
+  },
+  {
+    "date": "2026-02-01",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 4965026,
+    "counterparty": "大阪市水道局",
+    "category": "その他支出",
+    "txnId": "TXN-324"
+  },
+  {
+    "date": "2026-02-27",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 5765233,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-325"
+  },
+  {
+    "date": "2026-02-08",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "委託費",
+    "txnId": "TXN-326"
+  },
+  {
+    "date": "2026-02-19",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 4964432,
+    "counterparty": "大阪市水道局",
+    "category": "委託費",
+    "txnId": "TXN-327"
+  },
+  {
+    "date": "2026-02-01",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 7259914,
+    "counterparty": "大阪ガス",
+    "category": "委託費",
+    "txnId": "TXN-328"
+  },
+  {
+    "date": "2026-02-27",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 3999271,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-329"
+  },
+  {
+    "date": "2026-02-07",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-330"
+  },
+  {
+    "date": "2026-02-23",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "借入返済",
+    "txnId": "TXN-331"
+  },
+  {
+    "date": "2026-02-01",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 3235092,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-332"
+  },
+  {
+    "date": "2026-02-20",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 13598894,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-333"
+  },
+  {
+    "date": "2026-02-25",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "家賃・地代",
+    "txnId": "TXN-334"
+  },
+  {
+    "date": "2026-02-21",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 4179471,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-335"
+  },
+  {
+    "date": "2026-02-27",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 5273545,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-336"
+  },
+  {
+    "date": "2026-02-02",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 6683088,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-337"
+  },
+  {
+    "date": "2026-02-23",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 5676362,
+    "counterparty": "三菱UFJ銀行",
+    "category": "給与",
+    "txnId": "TXN-338"
+  },
+  {
+    "date": "2026-02-09",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-339"
+  },
+  {
+    "date": "2026-02-08",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 6165002,
+    "counterparty": "三和建設株式会社",
+    "category": "給与",
+    "txnId": "TXN-340"
+  },
+  {
+    "date": "2026-02-26",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "借入返済",
+    "txnId": "TXN-341"
+  },
+  {
+    "date": "2026-02-06",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 7308041,
+    "counterparty": "ヤマト運輸",
+    "category": "その他支出",
+    "txnId": "TXN-342"
+  },
+  {
+    "date": "2026-02-12",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 3762589,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "その他支出",
+    "txnId": "TXN-343"
+  },
+  {
+    "date": "2026-02-26",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 6756388,
+    "counterparty": "従業員給与",
+    "category": "給与",
+    "txnId": "TXN-344"
+  },
+  {
+    "date": "2026-02-21",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "家賃・地代",
+    "txnId": "TXN-345"
+  },
+  {
+    "date": "2026-02-19",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 8618133,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "家賃・地代",
+    "txnId": "TXN-346"
+  },
+  {
+    "date": "2026-02-14",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-347"
+  },
+  {
+    "date": "2026-02-11",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 7757768,
+    "counterparty": "医療法人清和会",
+    "category": "その他支出",
+    "txnId": "TXN-348"
+  },
+  {
+    "date": "2026-02-07",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 5947018,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-349"
+  },
+  {
+    "date": "2026-02-10",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 8385523,
+    "counterparty": "ヤマト運輸",
+    "category": "家賃・地代",
+    "txnId": "TXN-350"
+  },
+  {
+    "date": "2026-02-18",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西みらい銀行",
+    "category": "委託費",
+    "txnId": "TXN-351"
+  },
+  {
+    "date": "2026-02-23",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 4883472,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "水道光熱",
+    "txnId": "TXN-352"
+  },
+  {
+    "date": "2026-02-20",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-353"
+  },
+  {
+    "date": "2026-02-03",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 16192737,
+    "counterparty": "大阪ガス",
+    "category": "委託費",
+    "txnId": "TXN-354"
+  },
+  {
+    "date": "2026-02-16",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "その他支出",
+    "txnId": "TXN-355"
+  },
+  {
+    "date": "2026-02-23",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 30327249,
+    "counterparty": "大阪リース株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-356"
+  },
+  {
+    "date": "2026-02-27",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 6048821,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-357"
+  },
+  {
+    "date": "2026-02-22",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 5924673,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "借入返済",
+    "txnId": "TXN-358"
+  },
+  {
+    "date": "2026-02-28",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "委託費",
+    "txnId": "TXN-359"
+  },
+  {
+    "date": "2026-02-09",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 8757696,
+    "counterparty": "株式会社トーカイ",
+    "category": "水道光熱",
+    "txnId": "TXN-360"
+  },
+  {
+    "date": "2026-03-28",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 3878934,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-361"
+  },
+  {
+    "date": "2026-03-30",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 67224334,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-362"
+  },
+  {
+    "date": "2026-03-10",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 3034323,
+    "counterparty": "堺市健康福祉局",
+    "category": "補助金入金",
+    "txnId": "TXN-363"
+  },
+  {
+    "date": "2026-03-22",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 14489399,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-364"
+  },
+  {
+    "date": "2026-03-07",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 14269374,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-365"
+  },
+  {
+    "date": "2026-03-02",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 13388374,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-366"
+  },
+  {
+    "date": "2026-03-03",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 8450005,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-367"
+  },
+  {
+    "date": "2026-03-05",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 4027724,
+    "counterparty": "介護報酬基金",
+    "category": "その他入金",
+    "txnId": "TXN-368"
+  },
+  {
+    "date": "2026-03-11",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 12200430,
+    "counterparty": "東大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-369"
+  },
+  {
+    "date": "2026-03-31",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 10590772,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-370"
+  },
+  {
+    "date": "2026-03-29",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 10776821,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-371"
+  },
+  {
+    "date": "2026-03-30",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 7639070,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-372"
+  },
+  {
+    "date": "2026-03-18",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 9531432,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "その他入金",
+    "txnId": "TXN-373"
+  },
+  {
+    "date": "2026-03-14",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 5346866,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-374"
+  },
+  {
+    "date": "2026-03-30",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 10670149,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-375"
+  },
+  {
+    "date": "2026-03-19",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 10758628,
+    "counterparty": "大阪府健康医療部",
+    "category": "補助金入金",
+    "txnId": "TXN-376"
+  },
+  {
+    "date": "2026-03-24",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 16385397,
+    "counterparty": "厚生労働省補助金",
+    "category": "補助金入金",
+    "txnId": "TXN-377"
+  },
+  {
+    "date": "2026-03-09",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 3854502,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-378"
+  },
+  {
+    "date": "2026-03-27",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 12698895,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-379"
+  },
+  {
+    "date": "2026-03-29",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 5784571,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-380"
+  },
+  {
+    "date": "2026-03-03",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-381"
+  },
+  {
+    "date": "2026-03-18",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "水道光熱",
+    "txnId": "TXN-382"
+  },
+  {
+    "date": "2026-03-17",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "委託費",
+    "txnId": "TXN-383"
+  },
+  {
+    "date": "2026-03-30",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 4500017,
+    "counterparty": "関西電力",
+    "category": "その他支出",
+    "txnId": "TXN-384"
+  },
+  {
+    "date": "2026-03-16",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-385"
+  },
+  {
+    "date": "2026-03-06",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "委託費",
+    "txnId": "TXN-386"
+  },
+  {
+    "date": "2026-03-11",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-387"
+  },
+  {
+    "date": "2026-03-14",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-388"
+  },
+  {
+    "date": "2026-03-24",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "従業員給与",
+    "category": "委託費",
+    "txnId": "TXN-389"
+  },
+  {
+    "date": "2026-03-25",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-390"
+  },
+  {
+    "date": "2026-03-31",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "家賃・地代",
+    "txnId": "TXN-391"
+  },
+  {
+    "date": "2026-03-07",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "損保ジャパン",
+    "category": "家賃・地代",
+    "txnId": "TXN-392"
+  },
+  {
+    "date": "2026-03-12",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-393"
+  },
+  {
+    "date": "2026-03-22",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "パナソニック介護サービス",
+    "category": "その他支出",
+    "txnId": "TXN-394"
+  },
+  {
+    "date": "2026-03-04",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "従業員給与",
+    "category": "借入返済",
+    "txnId": "TXN-395"
+  },
+  {
+    "date": "2026-03-28",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 32983182,
+    "counterparty": "関西みらい銀行",
+    "category": "家賃・地代",
+    "txnId": "TXN-396"
+  },
+  {
+    "date": "2026-03-14",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 21458208,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-397"
+  },
+  {
+    "date": "2026-03-13",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 68058629,
+    "counterparty": "大阪市水道局",
+    "category": "家賃・地代",
+    "txnId": "TXN-398"
+  },
+  {
+    "date": "2026-03-26",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "その他支出",
+    "txnId": "TXN-399"
+  },
+  {
+    "date": "2026-03-20",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "給与",
+    "txnId": "TXN-400"
+  },
+  {
+    "date": "2026-03-26",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-401"
+  },
+  {
+    "date": "2026-03-28",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ABC設備株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-402"
+  },
+  {
+    "date": "2026-03-15",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "借入返済",
+    "txnId": "TXN-403"
+  },
+  {
+    "date": "2026-03-11",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "損保ジャパン",
+    "category": "委託費",
+    "txnId": "TXN-404"
+  },
+  {
+    "date": "2026-03-09",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-405"
+  },
+  {
+    "date": "2026-03-14",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "その他支出",
+    "txnId": "TXN-406"
+  },
+  {
+    "date": "2026-03-17",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-407"
+  },
+  {
+    "date": "2026-03-12",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "その他支出",
+    "txnId": "TXN-408"
+  },
+  {
+    "date": "2026-03-29",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "従業員給与",
+    "category": "給与",
+    "txnId": "TXN-409"
+  },
+  {
+    "date": "2026-03-23",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "給与",
+    "txnId": "TXN-410"
+  },
+  {
+    "date": "2026-03-30",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "借入返済",
+    "txnId": "TXN-411"
+  },
+  {
+    "date": "2026-03-02",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-412"
+  },
+  {
+    "date": "2026-03-05",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-413"
+  },
+  {
+    "date": "2026-03-17",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "給与",
+    "txnId": "TXN-414"
+  },
+  {
+    "date": "2026-03-20",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "その他支出",
+    "txnId": "TXN-415"
+  },
+  {
+    "date": "2026-03-29",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-416"
+  },
+  {
+    "date": "2026-03-12",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "委託費",
+    "txnId": "TXN-417"
+  },
+  {
+    "date": "2026-03-30",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "委託費",
+    "txnId": "TXN-418"
+  },
+  {
+    "date": "2026-03-24",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-419"
+  },
+  {
+    "date": "2026-03-15",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "水道光熱",
+    "txnId": "TXN-420"
+  },
+  {
+    "date": "2026-04-16",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "厚生労働省補助金",
+    "category": "補助金入金",
+    "txnId": "TXN-421"
+  },
+  {
+    "date": "2026-04-11",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 6090343,
+    "counterparty": "関西広域連合",
+    "category": "その他入金",
+    "txnId": "TXN-422"
+  },
+  {
+    "date": "2026-04-27",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 4217977,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-423"
+  },
+  {
+    "date": "2026-04-02",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 17037103,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-424"
+  },
+  {
+    "date": "2026-04-23",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 4961735,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-425"
+  },
+  {
+    "date": "2026-04-29",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 7131876,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-426"
+  },
+  {
+    "date": "2026-04-07",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 19568593,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-427"
+  },
+  {
+    "date": "2026-04-09",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 18069254,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-428"
+  },
+  {
+    "date": "2026-04-23",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 5278676,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-429"
+  },
+  {
+    "date": "2026-04-25",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 17786119,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-430"
+  },
+  {
+    "date": "2026-04-17",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 16605834,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-431"
+  },
+  {
+    "date": "2026-04-27",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 17337312,
+    "counterparty": "大阪府福祉部",
+    "category": "補助金入金",
+    "txnId": "TXN-432"
+  },
+  {
+    "date": "2026-04-05",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-433"
+  },
+  {
+    "date": "2026-04-13",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 4555963,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "その他入金",
+    "txnId": "TXN-434"
+  },
+  {
+    "date": "2026-04-29",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 18700269,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-435"
+  },
+  {
+    "date": "2026-04-16",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 16528982,
+    "counterparty": "大阪府健康医療部",
+    "category": "補助金入金",
+    "txnId": "TXN-436"
+  },
+  {
+    "date": "2026-04-16",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 6002196,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-437"
+  },
+  {
+    "date": "2026-04-07",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 59631119,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-438"
+  },
+  {
+    "date": "2026-04-21",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-439"
+  },
+  {
+    "date": "2026-04-25",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 11496652,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-440"
+  },
+  {
+    "date": "2026-04-23",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 5383493,
+    "counterparty": "関西電力",
+    "category": "委託費",
+    "txnId": "TXN-441"
+  },
+  {
+    "date": "2026-04-27",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 7675051,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "家賃・地代",
+    "txnId": "TXN-442"
+  },
+  {
+    "date": "2026-04-01",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 5761116,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "その他支出",
+    "txnId": "TXN-443"
+  },
+  {
+    "date": "2026-04-02",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 3978857,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "借入返済",
+    "txnId": "TXN-444"
+  },
+  {
+    "date": "2026-04-03",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 7504450,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "家賃・地代",
+    "txnId": "TXN-445"
+  },
+  {
+    "date": "2026-04-07",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 5864809,
+    "counterparty": "三和建設株式会社",
+    "category": "給与",
+    "txnId": "TXN-446"
+  },
+  {
+    "date": "2026-04-25",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-447"
+  },
+  {
+    "date": "2026-04-20",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 5002879,
+    "counterparty": "三和建設株式会社",
+    "category": "委託費",
+    "txnId": "TXN-448"
+  },
+  {
+    "date": "2026-04-22",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 5052130,
+    "counterparty": "大阪市水道局",
+    "category": "家賃・地代",
+    "txnId": "TXN-449"
+  },
+  {
+    "date": "2026-04-21",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 4599028,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-450"
+  },
+  {
+    "date": "2026-04-29",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 5152429,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "その他支出",
+    "txnId": "TXN-451"
+  },
+  {
+    "date": "2026-04-05",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-452"
+  },
+  {
+    "date": "2026-04-06",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 8565338,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "委託費",
+    "txnId": "TXN-453"
+  },
+  {
+    "date": "2026-04-03",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "水道光熱",
+    "txnId": "TXN-454"
+  },
+  {
+    "date": "2026-04-25",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 3146812,
+    "counterparty": "セコム株式会社",
+    "category": "委託費",
+    "txnId": "TXN-455"
+  },
+  {
+    "date": "2026-04-05",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 6999821,
+    "counterparty": "三和建設株式会社",
+    "category": "給与",
+    "txnId": "TXN-456"
+  },
+  {
+    "date": "2026-04-30",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "借入返済",
+    "txnId": "TXN-457"
+  },
+  {
+    "date": "2026-04-08",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 8067918,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "その他支出",
+    "txnId": "TXN-458"
+  },
+  {
+    "date": "2026-04-18",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 5830782,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-459"
+  },
+  {
+    "date": "2026-04-08",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-460"
+  },
+  {
+    "date": "2026-04-16",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "委託費",
+    "txnId": "TXN-461"
+  },
+  {
+    "date": "2026-04-19",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "その他支出",
+    "txnId": "TXN-462"
+  },
+  {
+    "date": "2026-04-13",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 5527881,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-463"
+  },
+  {
+    "date": "2026-04-29",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 5297768,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-464"
+  },
+  {
+    "date": "2026-04-18",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 5120322,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-465"
+  },
+  {
+    "date": "2026-04-07",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 3641192,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-466"
+  },
+  {
+    "date": "2026-04-23",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 4130153,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-467"
+  },
+  {
+    "date": "2026-04-18",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "家賃・地代",
+    "txnId": "TXN-468"
+  },
+  {
+    "date": "2026-04-06",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 7506436,
+    "counterparty": "大阪市水道局",
+    "category": "借入返済",
+    "txnId": "TXN-469"
+  },
+  {
+    "date": "2026-04-06",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 4200481,
+    "counterparty": "NTT西日本",
+    "category": "その他支出",
+    "txnId": "TXN-470"
+  },
+  {
+    "date": "2026-04-09",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-471"
+  },
+  {
+    "date": "2026-04-17",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-472"
+  },
+  {
+    "date": "2026-04-08",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 3352180,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-473"
+  },
+  {
+    "date": "2026-04-15",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 61924433,
+    "counterparty": "従業員給与",
+    "category": "給与",
+    "txnId": "TXN-474"
+  },
+  {
+    "date": "2026-04-27",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-475"
+  },
+  {
+    "date": "2026-04-16",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 3386335,
+    "counterparty": "日本生命保険",
+    "category": "借入返済",
+    "txnId": "TXN-476"
+  },
+  {
+    "date": "2026-04-01",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "セコム株式会社",
+    "category": "水道光熱",
+    "txnId": "TXN-477"
+  },
+  {
+    "date": "2026-04-01",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 5472609,
+    "counterparty": "大阪市水道局",
+    "category": "委託費",
+    "txnId": "TXN-478"
+  },
+  {
+    "date": "2026-04-13",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "その他支出",
+    "txnId": "TXN-479"
+  },
+  {
+    "date": "2026-04-08",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 7855310,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-480"
+  },
+  {
+    "date": "2026-05-18",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 4256633,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-481"
+  },
+  {
+    "date": "2026-05-28",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "関西広域連合",
+    "category": "補助金入金",
+    "txnId": "TXN-482"
+  },
+  {
+    "date": "2026-05-14",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 10618649,
+    "counterparty": "介護報酬基金",
+    "category": "補助金入金",
+    "txnId": "TXN-483"
+  },
+  {
+    "date": "2026-05-24",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-484"
+  },
+  {
+    "date": "2026-05-30",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-485"
+  },
+  {
+    "date": "2026-05-04",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 7295672,
+    "counterparty": "介護報酬基金",
+    "category": "補助金入金",
+    "txnId": "TXN-486"
+  },
+  {
+    "date": "2026-05-22",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "堺市健康福祉局",
+    "category": "その他入金",
+    "txnId": "TXN-487"
+  },
+  {
+    "date": "2026-05-24",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 10862890,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-488"
+  },
+  {
+    "date": "2026-05-04",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 15459822,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-489"
+  },
+  {
+    "date": "2026-05-18",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 9013725,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-490"
+  },
+  {
+    "date": "2026-05-11",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 10555984,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-491"
+  },
+  {
+    "date": "2026-05-23",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 14073016,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-492"
+  },
+  {
+    "date": "2026-05-03",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 13809420,
+    "counterparty": "介護報酬基金",
+    "category": "補助金入金",
+    "txnId": "TXN-493"
+  },
+  {
+    "date": "2026-05-29",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 12552235,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-494"
+  },
+  {
+    "date": "2026-05-16",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 17213766,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-495"
+  },
+  {
+    "date": "2026-05-15",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 13479226,
+    "counterparty": "大阪府健康医療部",
+    "category": "その他入金",
+    "txnId": "TXN-496"
+  },
+  {
+    "date": "2026-05-01",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 6236399,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-497"
+  },
+  {
+    "date": "2026-05-05",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 17654596,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-498"
+  },
+  {
+    "date": "2026-05-06",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 66234269,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-499"
+  },
+  {
+    "date": "2026-05-13",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 13683702,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-500"
+  },
+  {
+    "date": "2026-05-24",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 1793175,
+    "counterparty": "セコム株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-501"
+  },
+  {
+    "date": "2026-05-26",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 1486408,
+    "counterparty": "三和建設株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-502"
+  },
+  {
+    "date": "2026-05-01",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 1590457,
+    "counterparty": "株式会社トーカイ",
+    "category": "その他支出",
+    "txnId": "TXN-503"
+  },
+  {
+    "date": "2026-05-29",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-504"
+  },
+  {
+    "date": "2026-05-29",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-505"
+  },
+  {
+    "date": "2026-05-12",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2469055,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-506"
+  },
+  {
+    "date": "2026-05-09",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社トーカイ",
+    "category": "給与",
+    "txnId": "TXN-507"
+  },
+  {
+    "date": "2026-05-09",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2272945,
+    "counterparty": "関西みらい銀行",
+    "category": "委託費",
+    "txnId": "TXN-508"
+  },
+  {
+    "date": "2026-05-01",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 1913194,
+    "counterparty": "大阪市水道局",
+    "category": "家賃・地代",
+    "txnId": "TXN-509"
+  },
+  {
+    "date": "2026-05-28",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "社会保険料",
+    "category": "委託費",
+    "txnId": "TXN-510"
+  },
+  {
+    "date": "2026-05-19",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-511"
+  },
+  {
+    "date": "2026-05-07",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西みらい銀行",
+    "category": "給与",
+    "txnId": "TXN-512"
+  },
+  {
+    "date": "2026-05-16",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2789543,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "その他支出",
+    "txnId": "TXN-513"
+  },
+  {
+    "date": "2026-05-09",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 1566389,
+    "counterparty": "従業員給与",
+    "category": "委託費",
+    "txnId": "TXN-514"
+  },
+  {
+    "date": "2026-05-11",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "社会保険料",
+    "category": "水道光熱",
+    "txnId": "TXN-515"
+  },
+  {
+    "date": "2026-05-31",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2782683,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-516"
+  },
+  {
+    "date": "2026-05-13",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 1728537,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-517"
+  },
+  {
+    "date": "2026-05-15",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "水道光熱",
+    "txnId": "TXN-518"
+  },
+  {
+    "date": "2026-05-21",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 1527115,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-519"
+  },
+  {
+    "date": "2026-05-28",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-520"
+  },
+  {
+    "date": "2026-05-20",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-521"
+  },
+  {
+    "date": "2026-05-10",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "その他支出",
+    "txnId": "TXN-522"
+  },
+  {
+    "date": "2026-05-16",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2199571,
+    "counterparty": "医療法人清和会",
+    "category": "その他支出",
+    "txnId": "TXN-523"
+  },
+  {
+    "date": "2026-05-25",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2335946,
+    "counterparty": "社会保険料",
+    "category": "家賃・地代",
+    "txnId": "TXN-524"
+  },
+  {
+    "date": "2026-05-09",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 71770355,
+    "counterparty": "NTT西日本",
+    "category": "借入返済",
+    "txnId": "TXN-525"
+  },
+  {
+    "date": "2026-05-14",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 1998512,
+    "counterparty": "ABC設備株式会社",
+    "category": "委託費",
+    "txnId": "TXN-526"
+  },
+  {
+    "date": "2026-05-23",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "借入返済",
+    "txnId": "TXN-527"
+  },
+  {
+    "date": "2026-05-13",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西みらい銀行",
+    "category": "給与",
+    "txnId": "TXN-528"
+  },
+  {
+    "date": "2026-05-06",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2333708,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-529"
+  },
+  {
+    "date": "2026-05-03",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-530"
+  },
+  {
+    "date": "2026-05-02",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-531"
+  },
+  {
+    "date": "2026-05-16",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2390203,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-532"
+  },
+  {
+    "date": "2026-05-08",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "セコム株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-533"
+  },
+  {
+    "date": "2026-05-13",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2625517,
+    "counterparty": "関西電力",
+    "category": "委託費",
+    "txnId": "TXN-534"
+  },
+  {
+    "date": "2026-05-07",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2431825,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "委託費",
+    "txnId": "TXN-535"
+  },
+  {
+    "date": "2026-05-14",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 1697244,
+    "counterparty": "従業員給与",
+    "category": "給与",
+    "txnId": "TXN-536"
+  },
+  {
+    "date": "2026-05-30",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2258873,
+    "counterparty": "佐川急便",
+    "category": "借入返済",
+    "txnId": "TXN-537"
+  },
+  {
+    "date": "2026-05-29",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 73660571,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-538"
+  },
+  {
+    "date": "2026-05-11",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 1720512,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-539"
+  },
+  {
+    "date": "2026-05-17",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2657678,
+    "counterparty": "ABC設備株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-540"
+  },
+  {
+    "date": "2026-06-18",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 3827206,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-541"
+  },
+  {
+    "date": "2026-06-08",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 5862535,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-542"
+  },
+  {
+    "date": "2026-06-22",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 16378559,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-543"
+  },
+  {
+    "date": "2026-06-26",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 4819991,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-544"
+  },
+  {
+    "date": "2026-06-15",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 13228541,
+    "counterparty": "堺市健康福祉局",
+    "category": "補助金入金",
+    "txnId": "TXN-545"
+  },
+  {
+    "date": "2026-06-11",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 4459051,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-546"
+  },
+  {
+    "date": "2026-06-02",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "補助金入金",
+    "txnId": "TXN-547"
+  },
+  {
+    "date": "2026-06-04",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 6679414,
+    "counterparty": "介護報酬基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-548"
+  },
+  {
+    "date": "2026-06-16",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 8990059,
+    "counterparty": "関西広域連合",
+    "category": "その他入金",
+    "txnId": "TXN-549"
+  },
+  {
+    "date": "2026-06-17",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 10040395,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-550"
+  },
+  {
+    "date": "2026-06-19",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 14913576,
+    "counterparty": "大阪府福祉部",
+    "category": "補助金入金",
+    "txnId": "TXN-551"
+  },
+  {
+    "date": "2026-06-03",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府健康医療部",
+    "category": "その他入金",
+    "txnId": "TXN-552"
+  },
+  {
+    "date": "2026-06-23",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 13816493,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-553"
+  },
+  {
+    "date": "2026-06-06",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 13922856,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-554"
+  },
+  {
+    "date": "2026-06-18",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 16061965,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-555"
+  },
+  {
+    "date": "2026-06-09",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 4750447,
+    "counterparty": "関西広域連合",
+    "category": "介護報酬入金",
+    "txnId": "TXN-556"
+  },
+  {
+    "date": "2026-06-05",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 12103745,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-557"
+  },
+  {
+    "date": "2026-06-10",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 10429180,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-558"
+  },
+  {
+    "date": "2026-06-10",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 9658059,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "補助金入金",
+    "txnId": "TXN-559"
+  },
+  {
+    "date": "2026-06-07",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 74057930,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-560"
+  },
+  {
+    "date": "2026-06-26",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "従業員給与",
+    "category": "その他支出",
+    "txnId": "TXN-561"
+  },
+  {
+    "date": "2026-06-08",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 3149932,
+    "counterparty": "医療法人清和会",
+    "category": "借入返済",
+    "txnId": "TXN-562"
+  },
+  {
+    "date": "2026-06-04",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 3595216,
+    "counterparty": "関西みらい銀行",
+    "category": "給与",
+    "txnId": "TXN-563"
+  },
+  {
+    "date": "2026-06-06",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "その他支出",
+    "txnId": "TXN-564"
+  },
+  {
+    "date": "2026-06-09",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社フジタ",
+    "category": "家賃・地代",
+    "txnId": "TXN-565"
+  },
+  {
+    "date": "2026-06-04",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 7990439,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-566"
+  },
+  {
+    "date": "2026-06-20",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 8789762,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-567"
+  },
+  {
+    "date": "2026-06-17",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 5325355,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "その他支出",
+    "txnId": "TXN-568"
+  },
+  {
+    "date": "2026-06-09",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "借入返済",
+    "txnId": "TXN-569"
+  },
+  {
+    "date": "2026-06-26",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 5518073,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "その他支出",
+    "txnId": "TXN-570"
+  },
+  {
+    "date": "2026-06-02",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 10917824,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-571"
+  },
+  {
+    "date": "2026-06-20",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "水道光熱",
+    "txnId": "TXN-572"
+  },
+  {
+    "date": "2026-06-21",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 9135420,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-573"
+  },
+  {
+    "date": "2026-06-15",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "委託費",
+    "txnId": "TXN-574"
+  },
+  {
+    "date": "2026-06-23",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 15072382,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-575"
+  },
+  {
+    "date": "2026-06-05",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-576"
+  },
+  {
+    "date": "2026-06-19",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "借入返済",
+    "txnId": "TXN-577"
+  },
+  {
+    "date": "2026-06-03",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-578"
+  },
+  {
+    "date": "2026-06-02",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 7654291,
+    "counterparty": "三菱UFJ銀行",
+    "category": "借入返済",
+    "txnId": "TXN-579"
+  },
+  {
+    "date": "2026-06-13",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 30103804,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "委託費",
+    "txnId": "TXN-580"
+  },
+  {
+    "date": "2026-06-06",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪リース株式会社",
+    "category": "給与",
+    "txnId": "TXN-581"
+  },
+  {
+    "date": "2026-06-10",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 3635362,
+    "counterparty": "株式会社フジタ",
+    "category": "その他支出",
+    "txnId": "TXN-582"
+  },
+  {
+    "date": "2026-06-11",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "社会保険料",
+    "category": "委託費",
+    "txnId": "TXN-583"
+  },
+  {
+    "date": "2026-06-16",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 4690114,
+    "counterparty": "株式会社フジタ",
+    "category": "水道光熱",
+    "txnId": "TXN-584"
+  },
+  {
+    "date": "2026-06-13",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 7077198,
+    "counterparty": "従業員給与",
+    "category": "その他支出",
+    "txnId": "TXN-585"
+  },
+  {
+    "date": "2026-06-17",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 10496484,
+    "counterparty": "大阪ガス",
+    "category": "家賃・地代",
+    "txnId": "TXN-586"
+  },
+  {
+    "date": "2026-06-30",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 4627367,
+    "counterparty": "社会保険料",
+    "category": "給与",
+    "txnId": "TXN-587"
+  },
+  {
+    "date": "2026-06-21",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 6878739,
+    "counterparty": "セコム株式会社",
+    "category": "委託費",
+    "txnId": "TXN-588"
+  },
+  {
+    "date": "2026-06-22",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社トーカイ",
+    "category": "家賃・地代",
+    "txnId": "TXN-589"
+  },
+  {
+    "date": "2026-06-15",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 3243744,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-590"
+  },
+  {
+    "date": "2026-06-12",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 4059177,
+    "counterparty": "佐川急便",
+    "category": "その他支出",
+    "txnId": "TXN-591"
+  },
+  {
+    "date": "2026-06-11",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-592"
+  },
+  {
+    "date": "2026-06-11",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 9442654,
+    "counterparty": "従業員給与",
+    "category": "給与",
+    "txnId": "TXN-593"
+  },
+  {
+    "date": "2026-06-19",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 5924602,
+    "counterparty": "社会保険料",
+    "category": "委託費",
+    "txnId": "TXN-594"
+  },
+  {
+    "date": "2026-06-01",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 9555513,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-595"
+  },
+  {
+    "date": "2026-06-27",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "委託費",
+    "txnId": "TXN-596"
+  },
+  {
+    "date": "2026-06-14",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 8691970,
+    "counterparty": "パナソニック介護サービス",
+    "category": "給与",
+    "txnId": "TXN-597"
+  },
+  {
+    "date": "2026-06-20",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 11424594,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "その他支出",
+    "txnId": "TXN-598"
+  },
+  {
+    "date": "2026-06-10",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西電力",
+    "category": "家賃・地代",
+    "txnId": "TXN-599"
+  },
+  {
+    "date": "2026-06-09",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪市水道局",
+    "category": "給与",
+    "txnId": "TXN-600"
+  },
+  {
+    "date": "2026-07-28",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪府国民健康保険団体連合会",
+    "category": "補助金入金",
+    "txnId": "TXN-601"
+  },
+  {
+    "date": "2026-07-13",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 20137022,
+    "counterparty": "地域包括支援センター",
+    "category": "補助金入金",
+    "txnId": "TXN-602"
+  },
+  {
+    "date": "2026-07-13",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 5720869,
+    "counterparty": "介護報酬基金",
+    "category": "その他入金",
+    "txnId": "TXN-603"
+  },
+  {
+    "date": "2026-07-27",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 4394531,
+    "counterparty": "大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-604"
+  },
+  {
+    "date": "2026-07-24",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 16908575,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-605"
+  },
+  {
+    "date": "2026-07-20",
+    "accountId": "A07",
+    "direction": "in",
+    "amount": 5960849,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-606"
+  },
+  {
+    "date": "2026-07-31",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 7816443,
+    "counterparty": "関西広域連合",
+    "category": "その他入金",
+    "txnId": "TXN-607"
+  },
+  {
+    "date": "2026-07-28",
+    "accountId": "A06",
+    "direction": "in",
+    "amount": 18814862,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-608"
+  },
+  {
+    "date": "2026-07-28",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 6009088,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-609"
+  },
+  {
+    "date": "2026-07-31",
+    "accountId": "A09",
+    "direction": "in",
+    "amount": 14230862,
+    "counterparty": "大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-610"
+  },
+  {
+    "date": "2026-07-20",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 41138388,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-611"
+  },
+  {
+    "date": "2026-07-08",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 10321340,
+    "counterparty": "大阪府福祉部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-612"
+  },
+  {
+    "date": "2026-07-02",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 14630539,
+    "counterparty": "東大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-613"
+  },
+  {
+    "date": "2026-07-04",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 6572478,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-614"
+  },
+  {
+    "date": "2026-07-06",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 11371945,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-615"
+  },
+  {
+    "date": "2026-07-21",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 18992757,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-616"
+  },
+  {
+    "date": "2026-07-21",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 13107059,
+    "counterparty": "堺市健康福祉局",
+    "category": "介護報酬入金",
+    "txnId": "TXN-617"
+  },
+  {
+    "date": "2026-07-02",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 12343653,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-618"
+  },
+  {
+    "date": "2026-07-19",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "地域包括支援センター",
+    "category": "介護報酬入金",
+    "txnId": "TXN-619"
+  },
+  {
+    "date": "2026-07-02",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 10528742,
+    "counterparty": "堺市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-620"
+  },
+  {
+    "date": "2026-07-17",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 262952,
+    "counterparty": "関西電力",
+    "category": "借入返済",
+    "txnId": "TXN-621"
+  },
+  {
+    "date": "2026-07-31",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 1619381,
+    "counterparty": "医療法人清和会",
+    "category": "その他支出",
+    "txnId": "TXN-622"
+  },
+  {
+    "date": "2026-07-21",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2803252,
+    "counterparty": "パナソニック介護サービス",
+    "category": "家賃・地代",
+    "txnId": "TXN-623"
+  },
+  {
+    "date": "2026-07-14",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 1742598,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-624"
+  },
+  {
+    "date": "2026-07-03",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 1784086,
+    "counterparty": "NTT西日本",
+    "category": "その他支出",
+    "txnId": "TXN-625"
+  },
+  {
+    "date": "2026-07-23",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 1116451,
+    "counterparty": "関西電力",
+    "category": "その他支出",
+    "txnId": "TXN-626"
+  },
+  {
+    "date": "2026-07-28",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 440612,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "家賃・地代",
+    "txnId": "TXN-627"
+  },
+  {
+    "date": "2026-07-03",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2003220,
+    "counterparty": "従業員給与",
+    "category": "その他支出",
+    "txnId": "TXN-628"
+  },
+  {
+    "date": "2026-07-05",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2184998,
+    "counterparty": "りそな銀行",
+    "category": "借入返済",
+    "txnId": "TXN-629"
+  },
+  {
+    "date": "2026-07-23",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2122146,
+    "counterparty": "関西みらい銀行",
+    "category": "その他支出",
+    "txnId": "TXN-630"
+  },
+  {
+    "date": "2026-07-25",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2812055,
+    "counterparty": "大阪リース株式会社",
+    "category": "委託費",
+    "txnId": "TXN-631"
+  },
+  {
+    "date": "2026-07-10",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 48453847,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-632"
+  },
+  {
+    "date": "2026-07-30",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2953758,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "家賃・地代",
+    "txnId": "TXN-633"
+  },
+  {
+    "date": "2026-07-30",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 461772,
+    "counterparty": "株式会社トーカイ",
+    "category": "委託費",
+    "txnId": "TXN-634"
+  },
+  {
+    "date": "2026-07-23",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 1001588,
+    "counterparty": "ABC設備株式会社",
+    "category": "委託費",
+    "txnId": "TXN-635"
+  },
+  {
+    "date": "2026-07-20",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 1631826,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-636"
+  },
+  {
+    "date": "2026-07-17",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 1610769,
+    "counterparty": "セコム株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-637"
+  },
+  {
+    "date": "2026-07-06",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 1787802,
+    "counterparty": "社会保険料",
+    "category": "その他支出",
+    "txnId": "TXN-638"
+  },
+  {
+    "date": "2026-07-18",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 115790,
+    "counterparty": "パナソニック介護サービス",
+    "category": "委託費",
+    "txnId": "TXN-639"
+  },
+  {
+    "date": "2026-07-16",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 1397663,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-640"
+  },
+  {
+    "date": "2026-07-16",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 46581108,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-641"
+  },
+  {
+    "date": "2026-07-18",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 763630,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-642"
+  },
+  {
+    "date": "2026-07-10",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 783167,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-643"
+  },
+  {
+    "date": "2026-07-06",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2994406,
+    "counterparty": "社会保険料",
+    "category": "家賃・地代",
+    "txnId": "TXN-644"
+  },
+  {
+    "date": "2026-07-09",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 341210,
+    "counterparty": "ヤマト運輸",
+    "category": "給与",
+    "txnId": "TXN-645"
+  },
+  {
+    "date": "2026-07-30",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "従業員給与",
+    "category": "水道光熱",
+    "txnId": "TXN-646"
+  },
+  {
+    "date": "2026-07-17",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 1064507,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "借入返済",
+    "txnId": "TXN-647"
+  },
+  {
+    "date": "2026-07-01",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2323600,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-648"
+  },
+  {
+    "date": "2026-07-15",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 1881242,
+    "counterparty": "日本生命保険",
+    "category": "その他支出",
+    "txnId": "TXN-649"
+  },
+  {
+    "date": "2026-07-19",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 1720755,
+    "counterparty": "医療法人清和会",
+    "category": "給与",
+    "txnId": "TXN-650"
+  },
+  {
+    "date": "2026-07-09",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 24658830,
+    "counterparty": "NTT西日本",
+    "category": "給与",
+    "txnId": "TXN-651"
+  },
+  {
+    "date": "2026-07-16",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 918955,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-652"
+  },
+  {
+    "date": "2026-07-28",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 401761,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-653"
+  },
+  {
+    "date": "2026-07-31",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 1275803,
+    "counterparty": "損保ジャパン",
+    "category": "給与",
+    "txnId": "TXN-654"
+  },
+  {
+    "date": "2026-07-24",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 65582177,
+    "counterparty": "三菱UFJ銀行",
+    "category": "給与",
+    "txnId": "TXN-655"
+  },
+  {
+    "date": "2026-07-05",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 1107632,
+    "counterparty": "セコム株式会社",
+    "category": "水道光熱",
+    "txnId": "TXN-656"
+  },
+  {
+    "date": "2026-07-05",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2477977,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "給与",
+    "txnId": "TXN-657"
+  },
+  {
+    "date": "2026-07-10",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 702199,
+    "counterparty": "ABC設備株式会社",
+    "category": "委託費",
+    "txnId": "TXN-658"
+  },
+  {
+    "date": "2026-07-12",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2326576,
+    "counterparty": "りそな銀行",
+    "category": "委託費",
+    "txnId": "TXN-659"
+  },
+  {
+    "date": "2026-07-08",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 787900,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-660"
+  },
+  {
+    "date": "2026-08-17",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 20256368,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-661"
+  },
+  {
+    "date": "2026-08-15",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 5370378,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-662"
+  },
+  {
+    "date": "2026-08-03",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 23290173,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-663"
+  },
+  {
+    "date": "2026-08-17",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 18334926,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-664"
+  },
+  {
+    "date": "2026-08-16",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 8427356,
+    "counterparty": "介護報酬基金",
+    "category": "その他入金",
+    "txnId": "TXN-665"
+  },
+  {
+    "date": "2026-08-02",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "介護報酬基金",
+    "category": "補助金入金",
+    "txnId": "TXN-666"
+  },
+  {
+    "date": "2026-08-11",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 8700283,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-667"
+  },
+  {
+    "date": "2026-08-27",
+    "accountId": "A04",
+    "direction": "in",
+    "amount": 5697499,
+    "counterparty": "東大阪市介護保険課",
+    "category": "介護報酬入金",
+    "txnId": "TXN-668"
+  },
+  {
+    "date": "2026-08-20",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 18921337,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-669"
+  },
+  {
+    "date": "2026-08-31",
+    "accountId": "A03",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-670"
+  },
+  {
+    "date": "2026-08-24",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 19881196,
+    "counterparty": "大阪市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-671"
+  },
+  {
+    "date": "2026-08-12",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 25370816,
+    "counterparty": "堺市介護保険課",
+    "category": "補助金入金",
+    "txnId": "TXN-672"
+  },
+  {
+    "date": "2026-08-01",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 26529301,
+    "counterparty": "社会保険診療報酬支払基金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-673"
+  },
+  {
+    "date": "2026-08-31",
+    "accountId": "A01",
+    "direction": "in",
+    "amount": 7310442,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-674"
+  },
+  {
+    "date": "2026-08-19",
+    "accountId": "A10",
+    "direction": "in",
+    "amount": 14434887,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-675"
+  },
+  {
+    "date": "2026-08-09",
+    "accountId": "A08",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "大阪市社会福祉協議会",
+    "category": "介護報酬入金",
+    "txnId": "TXN-676"
+  },
+  {
+    "date": "2026-08-01",
+    "accountId": "A02",
+    "direction": "in",
+    "amount": 18438320,
+    "counterparty": "大阪府健康医療部",
+    "category": "介護報酬入金",
+    "txnId": "TXN-677"
+  },
+  {
+    "date": "2026-08-24",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 9773817,
+    "counterparty": "地域包括支援センター",
+    "category": "補助金入金",
+    "txnId": "TXN-678"
+  },
+  {
+    "date": "2026-08-17",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 17262905,
+    "counterparty": "厚生労働省補助金",
+    "category": "介護報酬入金",
+    "txnId": "TXN-679"
+  },
+  {
+    "date": "2026-08-30",
+    "accountId": "A05",
+    "direction": "in",
+    "amount": 2999999,
+    "counterparty": "東大阪市介護保険課",
+    "category": "その他入金",
+    "txnId": "TXN-680"
+  },
+  {
+    "date": "2026-08-24",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 9708732,
+    "counterparty": "日本生命保険",
+    "category": "借入返済",
+    "txnId": "TXN-681"
+  },
+  {
+    "date": "2026-08-15",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "その他支出",
+    "txnId": "TXN-682"
+  },
+  {
+    "date": "2026-08-09",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 45534698,
+    "counterparty": "パナソニック介護サービス",
+    "category": "給与",
+    "txnId": "TXN-683"
+  },
+  {
+    "date": "2026-08-10",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-684"
+  },
+  {
+    "date": "2026-08-30",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "委託費",
+    "txnId": "TXN-685"
+  },
+  {
+    "date": "2026-08-26",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 8430643,
+    "counterparty": "従業員給与",
+    "category": "借入返済",
+    "txnId": "TXN-686"
+  },
+  {
+    "date": "2026-08-11",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 7371857,
+    "counterparty": "セコム株式会社",
+    "category": "給与",
+    "txnId": "TXN-687"
+  },
+  {
+    "date": "2026-08-25",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 3744438,
+    "counterparty": "損保ジャパン",
+    "category": "その他支出",
+    "txnId": "TXN-688"
+  },
+  {
+    "date": "2026-08-19",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三菱UFJ銀行",
+    "category": "給与",
+    "txnId": "TXN-689"
+  },
+  {
+    "date": "2026-08-18",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 3837024,
+    "counterparty": "株式会社フジタ",
+    "category": "給与",
+    "txnId": "TXN-690"
+  },
+  {
+    "date": "2026-08-14",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "佐川急便",
+    "category": "家賃・地代",
+    "txnId": "TXN-691"
+  },
+  {
+    "date": "2026-08-14",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 3841660,
+    "counterparty": "りそな銀行",
+    "category": "その他支出",
+    "txnId": "TXN-692"
+  },
+  {
+    "date": "2026-08-24",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 7281036,
+    "counterparty": "三和建設株式会社",
+    "category": "給与",
+    "txnId": "TXN-693"
+  },
+  {
+    "date": "2026-08-01",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "関西みらい銀行",
+    "category": "家賃・地代",
+    "txnId": "TXN-694"
+  },
+  {
+    "date": "2026-08-18",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "NTT西日本",
+    "category": "委託費",
+    "txnId": "TXN-695"
+  },
+  {
+    "date": "2026-08-21",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 5987295,
+    "counterparty": "NTT西日本",
+    "category": "水道光熱",
+    "txnId": "TXN-696"
+  },
+  {
+    "date": "2026-08-06",
+    "accountId": "A07",
+    "direction": "out",
+    "amount": 9241999,
+    "counterparty": "関西電力",
+    "category": "給与",
+    "txnId": "TXN-697"
+  },
+  {
+    "date": "2026-08-29",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 3294443,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-698"
+  },
+  {
+    "date": "2026-08-04",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "給与",
+    "txnId": "TXN-699"
+  },
+  {
+    "date": "2026-08-21",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 13952059,
+    "counterparty": "株式会社ニチイ学館",
+    "category": "その他支出",
+    "txnId": "TXN-700"
+  },
+  {
+    "date": "2026-08-26",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 7747701,
+    "counterparty": "りそな銀行",
+    "category": "給与",
+    "txnId": "TXN-701"
+  },
+  {
+    "date": "2026-08-29",
+    "accountId": "A03",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "ABC設備株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-702"
+  },
+  {
+    "date": "2026-08-31",
+    "accountId": "A10",
+    "direction": "out",
+    "amount": 9262538,
+    "counterparty": "株式会社ワタキューセイモア",
+    "category": "その他支出",
+    "txnId": "TXN-703"
+  },
+  {
+    "date": "2026-08-25",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 4646143,
+    "counterparty": "パナソニック介護サービス",
+    "category": "給与",
+    "txnId": "TXN-704"
+  },
+  {
+    "date": "2026-08-24",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "給与",
+    "txnId": "TXN-705"
+  },
+  {
+    "date": "2026-08-29",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 7077745,
+    "counterparty": "株式会社フジタ",
+    "category": "委託費",
+    "txnId": "TXN-706"
+  },
+  {
+    "date": "2026-08-18",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 5076777,
+    "counterparty": "関西みらい銀行",
+    "category": "借入返済",
+    "txnId": "TXN-707"
+  },
+  {
+    "date": "2026-08-19",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "りそな銀行",
+    "category": "委託費",
+    "txnId": "TXN-708"
+  },
+  {
+    "date": "2026-08-01",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 3936015,
+    "counterparty": "大阪リース株式会社",
+    "category": "家賃・地代",
+    "txnId": "TXN-709"
+  },
+  {
+    "date": "2026-08-06",
+    "accountId": "A06",
+    "direction": "out",
+    "amount": 8626530,
+    "counterparty": "佐川急便",
+    "category": "給与",
+    "txnId": "TXN-710"
+  },
+  {
+    "date": "2026-08-05",
+    "accountId": "A09",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "大阪ガス",
+    "category": "委託費",
+    "txnId": "TXN-711"
+  },
+  {
+    "date": "2026-08-16",
+    "accountId": "A04",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "日本生命保険",
+    "category": "給与",
+    "txnId": "TXN-712"
+  },
+  {
+    "date": "2026-08-25",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 4256510,
+    "counterparty": "ヤマト運輸",
+    "category": "委託費",
+    "txnId": "TXN-713"
+  },
+  {
+    "date": "2026-08-25",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 8626425,
+    "counterparty": "従業員給与",
+    "category": "水道光熱",
+    "txnId": "TXN-714"
+  },
+  {
+    "date": "2026-08-24",
+    "accountId": "A01",
+    "direction": "out",
+    "amount": 7447484,
+    "counterparty": "関西みらい銀行",
+    "category": "その他支出",
+    "txnId": "TXN-715"
+  },
+  {
+    "date": "2026-08-14",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "三和建設株式会社",
+    "category": "その他支出",
+    "txnId": "TXN-716"
+  },
+  {
+    "date": "2026-08-21",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 2999999,
+    "counterparty": "株式会社メディカルサプライ",
+    "category": "給与",
+    "txnId": "TXN-717"
+  },
+  {
+    "date": "2026-08-15",
+    "accountId": "A02",
+    "direction": "out",
+    "amount": 3639346,
+    "counterparty": "ABC設備株式会社",
+    "category": "給与",
+    "txnId": "TXN-718"
+  },
+  {
+    "date": "2026-08-25",
+    "accountId": "A05",
+    "direction": "out",
+    "amount": 8251896,
+    "counterparty": "大阪リース株式会社",
+    "category": "借入返済",
+    "txnId": "TXN-719"
+  },
+  {
+    "date": "2026-08-15",
+    "accountId": "A08",
+    "direction": "out",
+    "amount": 4179021,
+    "counterparty": "大阪ガス",
+    "category": "その他支出",
+    "txnId": "TXN-720"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  { "accountId": "A01", "accountName": "本社 普通預金", "type": "ordinary", "displayOrder": 1 },
+  { "accountId": "A02", "accountName": "本社 当座預金", "type": "current", "displayOrder": 2 },
+  { "accountId": "A03", "accountName": "晴れる家1号館 普通預金", "type": "ordinary", "displayOrder": 3 },
+  { "accountId": "A04", "accountName": "晴れる家2号館 普通預金", "type": "ordinary", "displayOrder": 4 },
+  { "accountId": "A05", "accountName": "晴れる家3号館 普通預金", "type": "ordinary", "displayOrder": 5 },
+  { "accountId": "A06", "accountName": "デイサービス事業 普通預金", "type": "ordinary", "displayOrder": 6 },
+  { "accountId": "A07", "accountName": "訪問介護事業 普通預金", "type": "ordinary", "displayOrder": 7 },
+  { "accountId": "A08", "accountName": "不動産事業 普通預金", "type": "ordinary", "displayOrder": 8 },
+  { "accountId": "A09", "accountName": "福祉用具事業 普通預金", "type": "ordinary", "displayOrder": 9 },
+  { "accountId": "A10", "accountName": "予備口座", "type": "savings", "displayOrder": 10 }
+]

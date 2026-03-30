@@ -1,0 +1,6 @@
+{
+  "baseMonth": "2026-03",
+  "horizonMonths": 6,
+  "forecastBalances": [215000000, 230000000, 235000000, 240000000, 250000000, 260000000],
+  "runwayMonths": -1
+}

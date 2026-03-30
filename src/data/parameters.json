@@ -1,0 +1,7 @@
+{
+  "dangerThreshold": 200000000,
+  "bigTxnThreshold": 3000000,
+  "cautionBandPercent": 10,
+  "fiscalYearStart": "09",
+  "currentMonth": "2026-03"
+}
