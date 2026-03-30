@@ -68,10 +68,10 @@ export function RunwayDisplay({ runwayMonths, currentBalance, dangerThreshold, c
 
         {/* ラベル */}
         <div className={styles.gaugeLabels}>
-          <span className={styles.gaugeLabel} style={{ left: `${dangerPct}%` }}>
+          <span className={styles.gaugeLabel}>
             危険水準 {formatAmount(dangerThreshold)}
           </span>
-          <span className={styles.gaugeLabel} style={{ left: `${cautionPct}%` }}>
+          <span className={styles.gaugeLabel}>
             安全ライン
           </span>
         </div>
