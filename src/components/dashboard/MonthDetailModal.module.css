@@ -141,3 +141,6 @@
 }
 
 .accountTable td:last-child { text-align: right; font-weight: 600; }
+
+.chartSection { margin-bottom: 1.5rem; }
+.chartTitle { font-size: 0.875rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--foreground); }
