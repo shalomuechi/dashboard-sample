@@ -13,6 +13,10 @@
   margin-bottom: 0.5rem;
 }
 
+.safe { background: #f0fdf4; }
+.caution { background: #fffbeb; }
+.danger { background: #fef2f2; }
+
 .safe .statusIcon { color: var(--success); }
 .caution .statusIcon { color: var(--warning); }
 .danger .statusIcon { color: var(--danger); }
