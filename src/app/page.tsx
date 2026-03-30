@@ -23,7 +23,8 @@ import { RiskTimeline } from '@/components/dashboard/RiskTimeline';
 import { ServiceHeatmap } from '@/components/dashboard/ServiceHeatmap';
 import { getMonthlySummary, getParameters, getBigTransactions, getAccountBalances } from '@/lib/api';
 import { runSimulation } from '@/lib/simulation';
-import { generateBriefing, calculateHealthScore } from '@/lib/insights';
+import { generateBriefing, calculateHealthScore, generateActionItems } from '@/lib/insights';
+import { ActionRecommendations } from '@/components/dashboard/ActionRecommendations';
 import type { SimulationInput } from '@/lib/types';
 import styles from './page.module.css';
 
@@ -55,6 +56,7 @@ export default function DashboardPage() {
 
   const briefing = useMemo(() => generateBriefing(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
   const healthScore = useMemo(() => calculateHealthScore(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
+  const actionItems = useMemo(() => generateActionItems(monthlySummary, params.currentMonth, params), [monthlySummary, params]);
 
   const [highlightedMonth, setHighlightedMonth] = useState<string | null>(null);
   const [selectedMonth, setSelectedMonth] = useState<string | null>(null);
@@ -108,11 +110,12 @@ export default function DashboardPage() {
 
       <FundFlowDiagram current={currentMonth} />
 
+      <ActionRecommendations actions={actionItems} />
       <EventFeed events={events} />
 
       {/* Layer 2: 年次トレンド */}
       <div className={styles.trendSection}>
-        <RevenueTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
+        <RevenueTrend monthlySummary={monthlySummary} params={params} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
         <ExpenseTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
         <ProfitTrend monthlySummary={monthlySummary} onMonthClick={setSelectedMonth} highlightedMonth={highlightedMonth} onMonthHover={setHighlightedMonth} />
 
