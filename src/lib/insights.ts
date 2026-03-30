@@ -92,18 +92,18 @@ export function calculateHealthScore(
   params: Parameters
 ): { current: HealthScore; previous: HealthScore | null } {
   function calc(m: MonthlySummary): HealthScore {
-    const profitability = Math.min(100, Math.max(0, m.operatingMargin * 16));
+    const profitability = Math.round(Math.min(100, Math.max(0, m.operatingMargin * 16)));
     const safetyRatio = m.monthEndBalance / params.dangerThreshold;
-    const safety = Math.min(100, Math.max(0, (safetyRatio - 0.5) * 100));
+    const safety = Math.round(Math.min(100, Math.max(0, (safetyRatio - 0.5) * 100)));
     const personnelRate = m.expenses.personnel / m.revenue.total * 100;
-    const efficiency = Math.min(100, Math.max(0, (70 - personnelRate) * 5));
+    const efficiency = Math.round(Math.min(100, Math.max(0, (70 - personnelRate) * 5)));
 
     const idx = monthlySummary.findIndex(ms => ms.month === m.month);
     let growth = 50;
     if (idx > 0) {
       const prev = monthlySummary[idx - 1];
       const growthRate = (m.revenue.total - prev.revenue.total) / prev.revenue.total * 100;
-      growth = Math.min(100, Math.max(0, 50 + growthRate * 5));
+      growth = Math.round(Math.min(100, Math.max(0, 50 + growthRate * 5)));
     }
 
     const serviceCount = m.revenue.byService.length;

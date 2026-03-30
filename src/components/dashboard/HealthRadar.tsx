@@ -56,10 +56,10 @@ export function HealthRadar({ current, previous }: HealthRadarProps) {
           return (
             <div key={key} className={styles.axisItem}>
               <span className={styles.axisName}>{LABELS[key]}</span>
-              <span className={`${styles.axisValue} ${val >= 60 ? styles.good : val >= 40 ? styles.mid : styles.bad}`}>{val}</span>
-              {previous && diff !== 0 && (
+              <span className={`${styles.axisValue} ${val >= 60 ? styles.good : val >= 40 ? styles.mid : styles.bad}`}>{Math.round(val)}</span>
+              {previous && Math.round(diff) !== 0 && (
                 <span className={`${styles.axisDiff} ${diff > 0 ? styles.up : styles.down}`}>
-                  {diff > 0 ? '↑' : '↓'}{Math.abs(diff)}
+                  {diff > 0 ? '↑' : '↓'}{Math.abs(Math.round(diff))}
                 </span>
               )}
             </div>
