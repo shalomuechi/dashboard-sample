@@ -124,7 +124,12 @@ export default function DashboardPage() {
         />
 
         <div className={styles.annualControls}>
-          <RunwayDisplay runwayMonths={simResult.runwayMonths} />
+          <RunwayDisplay
+            runwayMonths={simResult.runwayMonths}
+            currentBalance={currentMonth.monthEndBalance}
+            dangerThreshold={params.dangerThreshold}
+            cautionThreshold={params.dangerThreshold * (1 + params.cautionBandPercent / 100)}
+          />
           <SimulationPanel input={simInput} onChange={setSimInput} />
         </div>
       </div>
