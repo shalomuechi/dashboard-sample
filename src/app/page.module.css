@@ -35,3 +35,13 @@
 @media (max-width: 1024px) {
   .insightRow { grid-template-columns: 1fr; }
 }
+
+.twoColumnRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .twoColumnRow { grid-template-columns: 1fr; }
+}

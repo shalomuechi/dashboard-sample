@@ -25,6 +25,10 @@ import { getMonthlySummary, getParameters, getBigTransactions, getAccountBalance
 import { runSimulation } from '@/lib/simulation';
 import { generateBriefing, calculateHealthScore, generateActionItems } from '@/lib/insights';
 import { ActionRecommendations } from '@/components/dashboard/ActionRecommendations';
+import { YearOverYear } from '@/components/dashboard/YearOverYear';
+import { FacilityRanking } from '@/components/dashboard/FacilityRanking';
+import { CashCalendar } from '@/components/dashboard/CashCalendar';
+import { BreakevenAnalysis } from '@/components/dashboard/BreakevenAnalysis';
 import type { SimulationInput } from '@/lib/types';
 import styles from './page.module.css';
 
@@ -111,6 +115,17 @@ export default function DashboardPage() {
       <FundFlowDiagram current={currentMonth} />
 
       <ActionRecommendations actions={actionItems} />
+
+      <div className={styles.twoColumnRow}>
+        <YearOverYear current={currentMonth} />
+        <FacilityRanking current={currentMonth} />
+      </div>
+
+      <div className={styles.twoColumnRow}>
+        <CashCalendar monthlySummary={monthlySummary} params={params} />
+        <BreakevenAnalysis current={currentMonth} />
+      </div>
+
       <EventFeed events={events} />
 
       {/* Layer 2: 年次トレンド */}
