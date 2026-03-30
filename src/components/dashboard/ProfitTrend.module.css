@@ -1,0 +1,28 @@
+.container {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+}
+
+.chartWrapper { width: 100%; cursor: pointer; }
+
+.tooltip {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.tooltipMonth { font-size: 0.75rem; color: var(--secondary); margin-bottom: 0.25rem; }
+.tooltipProfit { font-size: 1.125rem; font-weight: 700; color: var(--foreground); margin-bottom: 0.125rem; }
+.tooltipMargin { font-size: 0.75rem; color: var(--secondary); }

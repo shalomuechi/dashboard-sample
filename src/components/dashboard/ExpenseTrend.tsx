@@ -1,0 +1,90 @@
+'use client';
+
+import {
+  BarChart, Bar, XAxis, YAxis, Tooltip, Legend,
+  ResponsiveContainer, CartesianGrid
+} from 'recharts';
+import type { MonthlySummary } from '@/lib/types';
+import { formatAmount } from '@/lib/simulation';
+import styles from './ExpenseTrend.module.css';
+
+interface ExpenseTrendProps {
+  monthlySummary: MonthlySummary[];
+  onMonthClick: (month: string) => void;
+}
+
+const EXPENSE_ITEMS = [
+  { key: '人件費', color: '#ef4444' },
+  { key: '委託費', color: '#f97316' },
+  { key: '家賃・地代', color: '#f59e0b' },
+  { key: '水道光熱', color: '#84cc16' },
+  { key: '設備投資', color: '#06b6d4' },
+  { key: '借入返済', color: '#8b5cf6' },
+  { key: 'その他', color: '#64748b' },
+] as const;
+
+interface TooltipPayload {
+  active?: boolean;
+  label?: string;
+  payload?: { name: string; value: number; color: string; payload: { fullMonth: string } }[];
+}
+
+function CustomTooltip({ active, payload }: TooltipPayload) {
+  if (!active || !payload?.length) return null;
+  const { fullMonth } = payload[0].payload;
+  const visible = payload.filter((entry) => entry.value > 0);
+  if (!visible.length) return null;
+  return (
+    <div className={styles.tooltip}>
+      <div className={styles.tooltipMonth}>{fullMonth}</div>
+      {visible.map((entry) => (
+        <div key={entry.name} className={styles.tooltipItem} style={{ color: entry.color }}>
+          {entry.name}: {formatAmount(entry.value)}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export default function ExpenseTrend({ monthlySummary, onMonthClick }: ExpenseTrendProps) {
+  const data = monthlySummary.map((m) => {
+    const mm = m.month.slice(5);
+    return {
+      month: `${mm}月`,
+      fullMonth: m.month,
+      人件費: m.expenses.personnel,
+      委託費: m.expenses.outsourcing,
+      '家賃・地代': m.expenses.rent,
+      水道光熱: m.expenses.utilities,
+      設備投資: m.expenses.capex,
+      借入返済: m.expenses.loanRepayment,
+      その他: m.expenses.other,
+    };
+  });
+
+  return (
+    <div className={styles.container}>
+      <h3 className={styles.title}>経費推移</h3>
+      <div className={styles.chartWrapper}>
+        <ResponsiveContainer width="100%" height={200}>
+          <BarChart
+            data={data}
+            onClick={(e) => {
+              const payload = (e as { activePayload?: { payload: { fullMonth: string } }[] })?.activePayload?.[0]?.payload;
+              if (payload) onMonthClick(payload.fullMonth);
+            }}
+          >
+            <CartesianGrid strokeDasharray="3 3" stroke="var(--card-border)" />
+            <XAxis dataKey="month" tick={{ fontSize: 12 }} />
+            <YAxis tickFormatter={formatAmount} tick={{ fontSize: 12 }} width={70} />
+            <Tooltip content={<CustomTooltip />} />
+            <Legend />
+            {EXPENSE_ITEMS.map((item) => (
+              <Bar key={item.key} dataKey={item.key} stackId="expenses" fill={item.color} />
+            ))}
+          </BarChart>
+        </ResponsiveContainer>
+      </div>
+    </div>
+  );
+}
